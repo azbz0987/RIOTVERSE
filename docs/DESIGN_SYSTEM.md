@@ -111,6 +111,7 @@ tokens.css (CSS 변수)  →  tailwind.config.ts (클래스 이름)  →  컴포
 | 헤더 높이 | 60px (모바일·태블릿) / 72px (PC) | `h-header`, 본문 `pt-header` |
 | 카드 그리드 | 2 / 3 / 4 / 5열 (모바일 / 태블릿 / 노트북 / 데스크톱) | `.grid-cards` |
 | 카드 간격 | 12 / 16 / 20 / 24px | `.grid-cards`에 포함 |
+| 와이드 이미지 그리드 (스킨) | 1 / 2 / 3 / 4열 (모바일 / 480px+ / 1024px+ / 1440px+) | `.grid-skins` |
 
 ### 브레이크포인트
 
@@ -151,7 +152,7 @@ tokens.css (CSS 변수)  →  tailwind.config.ts (클래스 이름)  →  컴포
 | Search Bar | `components/ui/SearchBar.tsx` | 제어 컴포넌트. 지우기 버튼, Esc로 초기화, 결과 수 스크린리더 안내. 포커스 시 금색 테두리 + 글로우 |
 | Select | `components/ui/Select.tsx` | 스타일만 입힌 네이티브 `<select>`. 모바일 기본 선택창 유지, 왼쪽 아이콘 선택. 정렬에 사용 |
 | Filter Tab | `components/ui/FilterTab.tsx` | 단일 선택 `radiogroup`. 활성 알약이 `layoutId`로 이동, 개수 표시, 모바일 가로 스크롤 |
-| Modal | `components/ui/Modal.tsx` | Portal, Esc·배경 클릭 닫기, 포커스 트랩, 닫으면 트리거로 포커스 복귀, 스크롤 잠금. `md` / `lg` / `full` |
+| Modal | `components/ui/Modal.tsx` | Portal, Esc·배경 클릭 닫기, 포커스 트랩, 닫으면 트리거로 포커스 복귀, 스크롤 잠금. `md` / `lg` / `full`(최대 1440px, 높이는 내용만큼). `onClose`는 `useCallback`으로 고정해서 넘길 것 |
 | Loading | `components/ui/Loading.tsx` | `Spinner`(회전 마름모 시길), `PageLoader`, `Skeleton`(금빛 시머), `ChampionCardSkeleton` |
 | Empty State | `components/ui/EmptyState.tsx` | 점선 박스 + 마름모 아이콘 + 제목·설명·행동 버튼 |
 | (DifficultyMeter) | `components/ui/DifficultyMeter.tsx` | 3칸 막대, 난이도 색상 |

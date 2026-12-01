@@ -57,8 +57,9 @@ function toChoseong(text: string): string {
   }).join('');
 }
 
-const normalize = (text: string) => text.toLowerCase().replace(/[\s'.]/g, '');
-const isChoseongOnly = (text: string) => /^[ㄱ-ㅎ]+$/.test(text);
+export const normalize = (text: string) => text.toLowerCase().replace(/[\s'.]/g, '');
+export const isChoseongOnly = (text: string) => /^[ㄱ-ㅎ]+$/.test(text);
+export { toChoseong };
 
 /** Precomputed search keys per champion: Korean name, English id, title, initials. */
 const searchIndex = new Map(

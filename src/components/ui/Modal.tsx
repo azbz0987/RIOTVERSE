@@ -21,7 +21,8 @@ const FOCUSABLE = 'a[href], button:not([disabled]), input:not([disabled]), selec
 const sizes = {
   md: 'max-w-lg',
   lg: 'max-w-4xl',
-  full: 'max-w-[min(1440px,100%)] h-full md:h-auto',
+  // Wide viewer: as wide as the page allows, as tall as its content (centered).
+  full: 'max-w-[min(1440px,100%)]',
 };
 
 /**

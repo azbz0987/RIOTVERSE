@@ -46,6 +46,11 @@
     @apply grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 md:gap-5 lg:grid-cols-4 xl:grid-cols-5 xl:gap-6;
   }
 
+  /* Wide splash-art grid (skins): mobile 1 → large phone / tablet 2 → laptop 3 → desktop 4 columns. */
+  .grid-skins {
+    @apply grid grid-cols-1 gap-4 sm:grid-cols-2 md:gap-5 lg:grid-cols-3 xl:grid-cols-4 xl:gap-6;
+  }
+
   /* Section overline label ("01 — Featured"): gold, uppercase, wide tracking. */
   .eyebrow {
     @apply font-sans text-overline uppercase text-primary;
