@@ -8,7 +8,7 @@ import { loadingArt, splashArt } from '@/lib/ddragon';
 import type { ChampionDetail } from '@/types/champion';
 
 /** Time each skin stays on the stage before sliding to the next (the slide animation itself is 0.75 s). */
-const SLIDE_MS = 5000;
+const SLIDE_MS = 3000;
 /** After the user swipes the thumbnail strip by touch, autoplay waits this long so it does not fight the swipe. */
 const IDLE_AFTER_STRIP_TOUCH_MS = 3000;
 /** Share of the stage that must be on screen for the timer to run. */
@@ -55,7 +55,7 @@ interface SkinGalleryProps {
 }
 
 /**
- * Skin slideshow: the stage slides to the next skin every 5 s (with a timer bar),
+ * Skin slideshow: the stage slides to the next skin every 3 s (with a timer bar),
  * can be swiped / dragged, and stays in sync with the hero art.
  * The thumbnail strip scrolls with its scrollbar, the wheel, touch, or mouse drag.
  *
@@ -170,7 +170,7 @@ export function SkinGallery({ champion, selected, onSelect }: SkinGalleryProps) 
       <SectionTitle
         eyebrow="03 — Skins"
         title="Skin Gallery"
-        description={`${champion.name}의 스킨 ${count}종. 5초마다 다음 스킨으로 넘어가고, 선택한 스킨은 페이지 상단 이미지에도 적용돼요.`}
+        description={`${champion.name}의 스킨 ${count}종. 3초마다 다음 스킨으로 넘어가고, 선택한 스킨은 페이지 상단 이미지에도 적용돼요.`}
       />
 
       {/* Moving the mouse over the photo or the strip pauses; scrolling the page does not count. */}
