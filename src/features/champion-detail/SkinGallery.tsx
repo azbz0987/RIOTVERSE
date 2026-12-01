@@ -189,20 +189,27 @@ export function SkinGallery({ champion, selected, onSelect }: SkinGalleryProps) 
           }}
           className="relative mt-10 aspect-[1215/717] cursor-grab select-none overflow-hidden rounded-lg border border-border bg-surface active:cursor-grabbing"
         >
-          <AnimatePresence initial={false} custom={direction}>
-            <motion.img
-              key={skin.num}
-              src={splashArt(champion.id, skin.num)}
-              alt={`${skin.name} 스플래시 아트`}
-              draggable={false}
-              custom={direction}
-              variants={slide}
-              initial="enter"
-              animate="center"
-              exit="exit"
-              className="pointer-events-none absolute inset-0 h-full w-full object-cover"
-            />
-          </AnimatePresence>
+          {/*
+            The slides use z-index to put the incoming image over the outgoing one.
+            `isolate` keeps those z-indexes inside this layer, so the scrim, name,
+            buttons and timer bar below always stay on top of the photos.
+          */}
+          <div className="absolute inset-0 isolate">
+            <AnimatePresence initial={false} custom={direction}>
+              <motion.img
+                key={skin.num}
+                src={splashArt(champion.id, skin.num)}
+                alt={`${skin.name} 스플래시 아트`}
+                draggable={false}
+                custom={direction}
+                variants={slide}
+                initial="enter"
+                animate="center"
+                exit="exit"
+                className="pointer-events-none absolute inset-0 h-full w-full object-cover"
+              />
+            </AnimatePresence>
+          </div>
           <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-scrim-bottom" />
 
           <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-4 md:p-7">
