@@ -1,14 +1,15 @@
 import { motion } from 'framer-motion';
 import { Heart } from 'lucide-react';
-import { useState } from 'react';
+import { memo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { cn } from '@/lib/cn';
+import { loadingArt } from '@/lib/ddragon';
 import { transition } from '@/components/motion/tokens';
 import { DifficultyMeter } from '@/components/ui/DifficultyMeter';
-import { ROLE_LABEL, type ChampionCardData } from '@/types/champion';
+import { ROLE_LABEL, ROLE_LABEL_KO, type Champion } from '@/types/champion';
 
 interface ChampionCardProps {
-  champion: ChampionCardData;
+  champion: Champion;
   isFavorite?: boolean;
   onToggleFavorite?: (id: string) => void;
   /** Eager-load images for cards above the fold. */
@@ -19,21 +20,31 @@ interface ChampionCardProps {
 /**
  * Portrait champion card (loading-screen art, 11:20).
  * Hover / focus: art zooms, gold frame and corner ornaments light up.
+ * The whole card links to /champions/:id; the heart is a separate button.
  */
-export function ChampionCard({ champion, isFavorite = false, onToggleFavorite, priority, className }: ChampionCardProps) {
+export const ChampionCard = memo(function ChampionCard({
+  champion,
+  isFavorite = false,
+  onToggleFavorite,
+  priority,
+  className,
+}: ChampionCardProps) {
   const [loaded, setLoaded] = useState(false);
-  const { id, name, title, roles, difficulty, imageUrl } = champion;
+  const { id, name, title, roles, difficulty } = champion;
 
   return (
     <article className={cn('group relative', className)}>
       <Link
         to={`/champions/${id}`}
+        aria-label={`${name}, ${title}, ${roles.map((r) => ROLE_LABEL_KO[r]).join('·')}`}
         className="relative block aspect-[11/20] overflow-hidden rounded-lg border border-border bg-surface shadow-card transition-[border-color,box-shadow] duration-base ease-cinematic hover:border-primary/70 hover:shadow-glow-primary focus-visible:border-primary"
       >
         {/* Art */}
         <img
-          src={imageUrl}
+          src={loadingArt(id)}
           alt=""
+          width={308}
+          height={560}
           loading={priority ? 'eager' : 'lazy'}
           decoding="async"
           onLoad={() => setLoaded(true)}
@@ -59,21 +70,22 @@ export function ChampionCard({ champion, isFavorite = false, onToggleFavorite, p
         </span>
 
         {/* Caption */}
-        <div className="absolute inset-x-0 bottom-0 flex flex-col gap-1.5 p-3 md:p-4">
+        <div aria-hidden className="absolute inset-x-0 bottom-0 flex flex-col gap-1 p-3 md:p-4">
           <p className="truncate text-caption text-primary/90">{title}</p>
           <h3 className="truncate text-heading-sm text-text">{name}</h3>
-          <div className="mt-1 flex items-center justify-between gap-2">
-            <ul className="flex min-w-0 gap-1" aria-label="포지션">
+          <div className="mt-1.5 flex items-center justify-between gap-2">
+            <ul className="flex min-w-0 gap-1 overflow-hidden">
               {roles.map((role) => (
                 <li
                   key={role}
-                  className="rounded-sm border border-text/15 bg-bg/50 px-1.5 py-0.5 text-[11px] leading-none text-text-secondary"
+                  className="rounded-sm border border-text/15 bg-bg/50 px-1.5 py-[3px] font-data text-[10px] font-semibold leading-none tracking-wider text-text-secondary"
                 >
                   {ROLE_LABEL[role]}
                 </li>
               ))}
             </ul>
-            <DifficultyMeter level={difficulty} />
+            {/* Hidden on small phones so two position chips fit on one line */}
+            <DifficultyMeter level={difficulty} className="hidden shrink-0 sm:inline-flex" />
           </div>
         </div>
       </Link>
@@ -107,4 +119,4 @@ export function ChampionCard({ champion, isFavorite = false, onToggleFavorite, p
       )}
     </article>
   );
-}
+});

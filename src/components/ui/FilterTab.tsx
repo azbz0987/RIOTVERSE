@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { useId, type ReactNode } from 'react';
+import { useEffect, useId, useRef, type ReactNode } from 'react';
 import { cn } from '@/lib/cn';
 import { transition } from '@/components/motion/tokens';
 
@@ -25,13 +25,25 @@ interface FilterTabProps<T extends string> {
  */
 export function FilterTab<T extends string>({ options, value, onChange, label, className }: FilterTabProps<T>) {
   const groupId = useId();
+  const scrollerRef = useRef<HTMLDivElement>(null);
+
+  // On narrow screens the tabs scroll sideways: keep the active one in view.
+  // Only the horizontal scroll position changes, never the page's.
+  useEffect(() => {
+    const scroller = scrollerRef.current;
+    const active = scroller?.querySelector<HTMLElement>('[aria-checked="true"]');
+    if (!scroller || !active || scroller.scrollWidth <= scroller.clientWidth) return;
+    const target = active.offsetLeft - (scroller.clientWidth - active.offsetWidth) / 2;
+    scroller.scrollTo({ left: Math.max(0, target), behavior: 'smooth' });
+  }, [value]);
 
   return (
     <div
+      ref={scrollerRef}
       role="radiogroup"
       aria-label={label}
       className={cn(
-        '-mx-gutter flex gap-1 overflow-x-auto px-gutter [scrollbar-width:none] md:mx-0 md:px-0 [&::-webkit-scrollbar]:hidden',
+        'relative -mx-gutter flex gap-1 overflow-x-auto px-gutter [scrollbar-width:none] md:mx-0 md:px-0 [&::-webkit-scrollbar]:hidden',
         className,
       )}
     >

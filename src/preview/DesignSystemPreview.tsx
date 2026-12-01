@@ -8,7 +8,8 @@ import { ChampionCardSkeleton, Spinner } from '@/components/ui/Loading';
 import { Modal } from '@/components/ui/Modal';
 import { SearchBar } from '@/components/ui/SearchBar';
 import { SectionTitle } from '@/components/ui/SectionTitle';
-import type { ChampionCardData, Role } from '@/types/champion';
+import { getChampion } from '@/lib/champions';
+import type { Champion, Role } from '@/types/champion';
 
 /*
  * Temporary design-system preview (STEP 02).
@@ -16,16 +17,9 @@ import type { ChampionCardData, Role } from '@/types/champion';
  * behind a dev-only route once real pages exist.
  */
 
-const loading = (id: string) => `https://ddragon.leagueoflegends.com/cdn/img/champion/loading/${id}_0.jpg`;
-
-const SAMPLE: ChampionCardData[] = [
-  { id: 'Ahri', name: '아리', title: '구미호', roles: ['mid'], difficulty: 2, imageUrl: loading('Ahri') },
-  { id: 'Garen', name: '가렌', title: '데마시아의 힘', roles: ['top'], difficulty: 1, imageUrl: loading('Garen') },
-  { id: 'LeeSin', name: '리 신', title: '눈먼 수도승', roles: ['jungle'], difficulty: 3, imageUrl: loading('LeeSin') },
-  { id: 'Jinx', name: '징크스', title: '난폭한 말괄량이', roles: ['bot'], difficulty: 2, imageUrl: loading('Jinx') },
-  { id: 'Thresh', name: '쓰레쉬', title: '지옥의 간수', roles: ['support'], difficulty: 3, imageUrl: loading('Thresh') },
-  { id: 'Yasuo', name: '야스오', title: '용서받지 못한 자', roles: ['mid', 'top'], difficulty: 3, imageUrl: loading('Yasuo') },
-];
+const SAMPLE: Champion[] = ['Ahri', 'Garen', 'LeeSin', 'Jinx', 'Thresh', 'Yasuo']
+  .map((id) => getChampion(id))
+  .filter((c): c is Champion => Boolean(c));
 
 const COLORS: { group: string; items: { name: string; token: string; hex: string; className: string }[] }[] = [
   {
@@ -87,12 +81,12 @@ const TYPE_SCALE: { token: string; spec: string; sample: string; className: stri
 ];
 
 const ROLE_FILTERS: FilterOption<'all' | Role>[] = [
-  { value: 'all', label: '전체', count: 6 },
-  { value: 'top', label: '탑', count: 2 },
-  { value: 'jungle', label: '정글', count: 1 },
-  { value: 'mid', label: '미드', count: 2 },
-  { value: 'bot', label: '원딜', count: 1 },
-  { value: 'support', label: '서포터', count: 1 },
+  { value: 'all', label: 'ALL' },
+  { value: 'top', label: 'TOP' },
+  { value: 'jungle', label: 'JUNGLE' },
+  { value: 'mid', label: 'MID' },
+  { value: 'adc', label: 'ADC' },
+  { value: 'support', label: 'SUPPORT' },
 ];
 
 function Block({ id, title, children }: { id: string; title: string; children: ReactNode }) {
@@ -186,7 +180,7 @@ export function DesignSystemPreview() {
             ['Max width', '1440px', '.container-page'],
             ['Side gutter', '20 / 32 / 48 / 64px', 'px-gutter'],
             ['Section gap', '72 / 96 / 128 / 160px', 'py-section'],
-            ['Card grid', '2 / 3 / 4 / 5 / 6 cols', '.grid-cards'],
+            ['Card grid', '2 / 3 / 4 / 5 cols', '.grid-cards'],
           ].map(([label, value, cls]) => (
             <div key={label} className="rounded-lg border border-border bg-surface p-5">
               <p className="text-caption text-text-muted">{label}</p>

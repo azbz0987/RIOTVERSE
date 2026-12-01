@@ -41,9 +41,9 @@
     @apply py-section;
   }
 
-  /* Champion / skin card grid: 2 → 3 → 4 → 5 → 6 columns. */
+  /* Champion / skin card grid: mobile 2 → tablet 3 → laptop 4 → desktop 5 columns. */
   .grid-cards {
-    @apply grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 md:grid-cols-4 lg:grid-cols-5 lg:gap-5 xl:grid-cols-6 xl:gap-6;
+    @apply grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 md:gap-5 lg:grid-cols-4 xl:grid-cols-5 xl:gap-6;
   }
 
   /* Section overline label ("01 — Featured"): gold, uppercase, wide tracking. */

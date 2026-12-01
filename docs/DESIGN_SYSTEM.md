@@ -109,7 +109,7 @@ tokens.css (CSS 변수)  →  tailwind.config.ts (클래스 이름)  →  컴포
 | 좌우 여백 (gutter) | 20 / 32 / **48** / **64**px | `px-gutter` (PC는 1024px 이상 48, 1440px 이상 64) |
 | 섹션 간격 | 72 / 96 / 128 / 160px | `.section` 또는 `py-section` |
 | 헤더 높이 | 60px (모바일·태블릿) / 72px (PC) | `h-header`, 본문 `pt-header` |
-| 카드 그리드 | 2 / 3 / 4 / 5 / 6열 | `.grid-cards` |
+| 카드 그리드 | 2 / 3 / 4 / 5열 (모바일 / 태블릿 / 노트북 / 데스크톱) | `.grid-cards` |
 | 카드 간격 | 12 / 16 / 20 / 24px | `.grid-cards`에 포함 |
 
 ### 브레이크포인트
@@ -117,10 +117,10 @@ tokens.css (CSS 변수)  →  tailwind.config.ts (클래스 이름)  →  컴포
 | 이름 | 최소 너비 | 기기 | 챔피언 그리드 |
 | --- | --- | --- | --- |
 | (기본) | 0 | 모바일 | 2열 |
-| `sm` | 480px | 큰 모바일 | 3열 |
-| `md` | 768px | 태블릿 | 4열 |
-| `lg` | 1024px | 노트북 (GNB 노출) | 5열 |
-| `xl` | 1440px | 데스크톱 | 6열 |
+| `sm` | 480px | 큰 모바일 | 2열 (간격 16px) |
+| `md` | 768px | 태블릿 | 3열 |
+| `lg` | 1024px | 노트북 (GNB 노출) | 4열 |
+| `xl` | 1440px | 데스크톱 | 5열 |
 
 ### 기타 토큰
 
@@ -149,6 +149,7 @@ tokens.css (CSS 변수)  →  tailwind.config.ts (클래스 이름)  →  컴포
 | Champion Card | `components/champion/ChampionCard.tsx` | 11:20 로딩 아트, 하단 스크림 + 칭호·이름·포지션·난이도. 호버 시 아트 확대 + 금색 테두리 + 코너 장식. 하트는 링크 바깥 형제 요소 |
 | Section Title | `components/ui/SectionTitle.tsx` | 눈썹(overline) → 영문 Cinzel 제목 → 한글 설명. `align` left/center, 우측 `action` |
 | Search Bar | `components/ui/SearchBar.tsx` | 제어 컴포넌트. 지우기 버튼, Esc로 초기화, 결과 수 스크린리더 안내. 포커스 시 금색 테두리 + 글로우 |
+| Select | `components/ui/Select.tsx` | 스타일만 입힌 네이티브 `<select>`. 모바일 기본 선택창 유지, 왼쪽 아이콘 선택. 정렬에 사용 |
 | Filter Tab | `components/ui/FilterTab.tsx` | 단일 선택 `radiogroup`. 활성 알약이 `layoutId`로 이동, 개수 표시, 모바일 가로 스크롤 |
 | Modal | `components/ui/Modal.tsx` | Portal, Esc·배경 클릭 닫기, 포커스 트랩, 닫으면 트리거로 포커스 복귀, 스크롤 잠금. `md` / `lg` / `full` |
 | Loading | `components/ui/Loading.tsx` | `Spinner`(회전 마름모 시길), `PageLoader`, `Skeleton`(금빛 시머), `ChampionCardSkeleton` |
