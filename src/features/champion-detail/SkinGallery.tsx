@@ -1,5 +1,5 @@
 import { AnimatePresence, motion, type PanInfo } from 'framer-motion';
-import { ChevronLeft, ChevronRight, Pause, Play } from 'lucide-react';
+import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { useEffect, useRef, useState, type FocusEvent, type ReactNode } from 'react';
 import { SectionTitle } from '@/components/ui/SectionTitle';
 import { useDragScroll } from '@/hooks/useDragScroll';
@@ -9,8 +9,10 @@ import type { ChampionDetail } from '@/types/champion';
 
 /** Time each skin stays on the stage before sliding to the next. */
 const SLIDE_MS = 5000;
-/** After the user touches / drags / clicks the gallery, autoplay waits this long. */
-const IDLE_AFTER_INTERACTION_MS = 6000;
+/** After the user swipes the thumbnail strip by touch, autoplay waits this long so it does not fight the swipe. */
+const IDLE_AFTER_STRIP_TOUCH_MS = 3000;
+/** Share of the stage that must be on screen for the timer to run. */
+const IN_VIEW_THRESHOLD = 0.3;
 /** Horizontal swipe distance (px) on the stage that changes the slide. */
 const SWIPE_PX = 60;
 
@@ -30,16 +32,16 @@ const slide = {
     scale: 1,
     zIndex: 1,
     transition: {
-      x: { duration: 1.2, ease: EASE_SOFT },
-      scale: { duration: 1.4, ease: EASE_SOFT },
-      opacity: { duration: 0.9, ease: 'easeOut' },
+      x: { duration: 0.75, ease: EASE_SOFT },
+      scale: { duration: 0.9, ease: EASE_SOFT },
+      opacity: { duration: 0.6, ease: 'easeOut' },
     },
   },
   exit: (dir: number) => ({
     x: dir > 0 ? '-6%' : '6%',
     opacity: 1,
     zIndex: 0,
-    transition: { x: { duration: 1.2, ease: EASE_SOFT }, opacity: { duration: 1.2 } },
+    transition: { x: { duration: 0.75, ease: EASE_SOFT }, opacity: { duration: 0.75 } },
   }),
 };
 
@@ -53,12 +55,13 @@ interface SkinGalleryProps {
 }
 
 /**
- * Skin slideshow: the stage slides to the next skin every 5 s (with a timer bar and a
- * pause button), can be swiped / dragged, and stays in sync with the hero art.
+ * Skin slideshow: the stage slides to the next skin every 5 s (with a timer bar),
+ * can be swiped / dragged, and stays in sync with the hero art.
  * The thumbnail strip scrolls with its scrollbar, the wheel, touch, or mouse drag.
  *
- * Autoplay pauses while: hovered, keyboard-focused, off screen, the tab is hidden,
- * the user paused it, or shortly after any interaction. Reduced-motion users start paused.
+ * The timer starts as soon as the stage scrolls into view. It pauses while the mouse is
+ * moved over the photo, while the gallery has keyboard focus, off screen, in a hidden tab,
+ * and briefly after a touch swipe on the strip. Reduced-motion users get no autoplay.
  */
 export function SkinGallery({ champion, selected, onSelect }: SkinGalleryProps) {
   const { skins } = champion;
@@ -66,40 +69,43 @@ export function SkinGallery({ champion, selected, onSelect }: SkinGalleryProps) 
   const skin = skins[selected] ?? skins[0]!;
 
   const [direction, setDirection] = useState(1);
-  const [userPaused, setUserPaused] = useState(prefersReducedMotion);
+  const [reducedMotion] = useState(prefersReducedMotion);
   const [hovered, setHovered] = useState(false);
   const [keyboardFocus, setKeyboardFocus] = useState(false);
   const [inView, setInView] = useState(false);
   const [pageVisible, setPageVisible] = useState(true);
 
-  const rootRef = useRef<HTMLElement>(null);
+  const stageRef = useRef<HTMLDivElement>(null);
   const barRef = useRef<HTMLSpanElement>(null);
   const elapsedRef = useRef(0);
-  const lastInteractionRef = useRef(0);
+  const stripTouchRef = useRef(0);
   const { ref: stripRef, dragging } = useDragScroll<HTMLUListElement>();
 
-  const playing = !userPaused && !hovered && !keyboardFocus && inView && pageVisible && count > 1;
+  const playing = !reducedMotion && !hovered && !keyboardFocus && inView && pageVisible && count > 1;
 
   const select = (index: number, dir: number) => {
     setDirection(dir);
     onSelect(index);
   };
   const go = (delta: number) => select((selected + delta + count) % count, delta);
-  const markInteraction = () => {
-    lastInteractionRef.current = performance.now();
-  };
 
-  // Visibility of the gallery and of the browser tab.
+  // Stage visibility, tab visibility, and "scrolling is not hovering".
   useEffect(() => {
-    const el = rootRef.current;
+    const el = stageRef.current;
     if (!el) return;
-    const io = new IntersectionObserver(([entry]) => setInView(Boolean(entry?.isIntersecting)), { threshold: 0.35 });
+    const io = new IntersectionObserver(([entry]) => setInView(Boolean(entry?.isIntersecting)), {
+      threshold: IN_VIEW_THRESHOLD,
+    });
     io.observe(el);
     const onVisibility = () => setPageVisible(document.visibilityState === 'visible');
+    // When the page scrolls, the photo may slide under a resting cursor: that is not a hover.
+    const onScroll = () => setHovered(false);
     document.addEventListener('visibilitychange', onVisibility);
+    window.addEventListener('scroll', onScroll, { passive: true });
     return () => {
       io.disconnect();
       document.removeEventListener('visibilitychange', onVisibility);
+      window.removeEventListener('scroll', onScroll);
     };
   }, []);
 
@@ -119,7 +125,7 @@ export function SkinGallery({ champion, selected, onSelect }: SkinGalleryProps) 
     const tick = (now: number) => {
       const dt = now - last;
       last = now;
-      if (now - lastInteractionRef.current > IDLE_AFTER_INTERACTION_MS) {
+      if (now - stripTouchRef.current > IDLE_AFTER_STRIP_TOUCH_MS) {
         elapsedRef.current += dt;
         if (barRef.current) barRef.current.style.transform = `scaleX(${Math.min(elapsedRef.current / SLIDE_MS, 1)})`;
         if (elapsedRef.current >= SLIDE_MS) {
@@ -134,7 +140,7 @@ export function SkinGallery({ champion, selected, onSelect }: SkinGalleryProps) 
   }, [playing, selected]);
 
   // Keep the selected thumbnail centred in the strip (horizontal scroll only, never the page).
-  // Autoplay is idle while the user browses the strip, so this never fights a drag.
+  // Autoplay waits while the strip is being browsed (hover on desktop, a short pause after touch).
   useEffect(() => {
     const strip = stripRef.current;
     const thumb = strip?.children[selected] as HTMLElement | undefined;
@@ -144,10 +150,7 @@ export function SkinGallery({ champion, selected, onSelect }: SkinGalleryProps) 
 
   const onPanEnd = (_: PointerEvent, info: PanInfo) => {
     const { x, y } = info.offset;
-    if (Math.abs(x) > SWIPE_PX && Math.abs(x) > Math.abs(y)) {
-      markInteraction();
-      go(x < 0 ? 1 : -1);
-    }
+    if (Math.abs(x) > SWIPE_PX && Math.abs(x) > Math.abs(y)) go(x < 0 ? 1 : -1);
   };
 
   const onFocus = (e: FocusEvent) => setKeyboardFocus((e.target as HTMLElement).matches(':focus-visible'));
@@ -158,7 +161,6 @@ export function SkinGallery({ champion, selected, onSelect }: SkinGalleryProps) 
   return (
     <section
       id="skins"
-      ref={rootRef}
       aria-label="스킨"
       aria-roledescription="carousel"
       className="container-page section scroll-mt-header"
@@ -171,9 +173,14 @@ export function SkinGallery({ champion, selected, onSelect }: SkinGalleryProps) 
         description={`${champion.name}의 스킨 ${count}종. 5초마다 다음 스킨으로 넘어가고, 선택한 스킨은 페이지 상단 이미지에도 적용돼요.`}
       />
 
-      <div onMouseEnter={() => setHovered(true)} onMouseLeave={() => setHovered(false)} onPointerDown={markInteraction}>
+      {/* Moving the mouse over the photo or the strip pauses; scrolling the page does not count. */}
+      <div
+        onPointerMove={(e) => e.pointerType === 'mouse' && !hovered && setHovered(true)}
+        onPointerLeave={() => setHovered(false)}
+      >
         {/* Stage */}
         <motion.div
+          ref={stageRef}
           onPanEnd={onPanEnd}
           style={{ touchAction: 'pan-y' }}
           onKeyDown={(e) => {
@@ -208,9 +215,6 @@ export function SkinGallery({ champion, selected, onSelect }: SkinGalleryProps) 
             </div>
             {count > 1 && (
               <div className="flex shrink-0 gap-2">
-                <StageButton label={userPaused ? '자동 넘김 재생' : '자동 넘김 일시정지'} onClick={() => setUserPaused((p) => !p)}>
-                  {userPaused ? <Play className="h-4 w-4" /> : <Pause className="h-4 w-4" />}
-                </StageButton>
                 <StageButton label="이전 스킨" onClick={() => go(-1)}>
                   <ChevronLeft className="h-5 w-5" />
                 </StageButton>
@@ -238,6 +242,9 @@ export function SkinGallery({ champion, selected, onSelect }: SkinGalleryProps) 
           <ul
             ref={stripRef}
             aria-label="스킨 선택"
+            onPointerDown={(e) => {
+              if (e.pointerType === 'touch') stripTouchRef.current = performance.now();
+            }}
             className={cn(
               'scrollbar-gold relative -mx-gutter mt-4 flex gap-3 overflow-x-auto px-gutter pb-3',
               dragging ? 'cursor-grabbing' : 'cursor-grab',
