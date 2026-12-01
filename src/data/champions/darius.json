@@ -1,0 +1,202 @@
+{
+  "id": "Darius",
+  "key": "122",
+  "name": "다리우스",
+  "title": "녹서스의 실력자",
+  "roles": [
+    "top"
+  ],
+  "difficulty": 1,
+  "difficultyScore": 2,
+  "tags": [
+    "Fighter",
+    "Tank"
+  ],
+  "lore": "녹서스 그 자체를 상징하는 인물로 다리우스만큼 어울리는 사람도 없을 것이다. 실전에서 단련된 사령관이자 녹서스 내에서조차도 두려움의 대상이니까. 다리우스는 미천한 집안에서 태어났으나 녹서스 제국의 적들을 파죽지세로 베어넘기면서 트리파르 군단 사령관이라는 지금의 자리와 권력을 획득했다. 문제는 그 적들 다수가 녹서스 인이었다는 사실이다. 다리우스는 자신의 명분이 정당하다는 것을 한 번도 의심한 적이 없으며, 도끼를 치켜들 때에도 망설임이 없다. 그러니 다리우스에게 맞서는 자는 자비를 바랄 수 없다.",
+  "resource": "마나",
+  "info": {
+    "attack": 9,
+    "defense": 5,
+    "magic": 1,
+    "difficulty": 2
+  },
+  "stats": {
+    "hp": 652,
+    "hpperlevel": 114,
+    "mp": 263,
+    "mpperlevel": 58,
+    "movespeed": 340,
+    "armor": 37,
+    "armorperlevel": 5.2,
+    "spellblock": 32,
+    "spellblockperlevel": 2.05,
+    "attackrange": 175,
+    "hpregen": 10,
+    "hpregenperlevel": 0.95,
+    "mpregen": 6.6,
+    "mpregenperlevel": 0.35,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 64,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 1,
+    "attackspeed": 0.625
+  },
+  "passive": {
+    "name": "과다출혈",
+    "description": "다리우스의 기본 공격과 스킬 공격은 적에게 출혈을 일으켜 5초 동안 물리 피해를 입힙니다. 최대 5회까지 중첩됩니다. 최대 중첩 시 다리우스가 분노하며 공격력이 크게 증가합니다.",
+    "image": "Darius_Icon_Hemorrhage.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "학살",
+      "description": "다리우스가 도끼를 큰 원의 형태로 휘두릅니다. 도끼날에 맞은 적들은 도끼자루에 맞은 적들보다 더 큰 피해를 입습니다. 다리우스는 도끼날에 맞은 적 챔피언과 대형 몬스터의 수에 비례하여 체력이 회복됩니다.",
+      "cooldown": "9/7.75/6.5/5.25/4",
+      "cost": {
+        "amount": "25/30/35/40/45",
+        "resource": "마나"
+      },
+      "range": "1",
+      "maxRank": 5,
+      "image": "DariusCleave.png"
+    },
+    {
+      "slot": "W",
+      "name": "마비의 일격",
+      "description": "다리우스의 다음 공격은 적의 대동맥을 가격합니다. 적들이 출혈을 일으키면서 이동 속도가 감소합니다.",
+      "cooldown": "5",
+      "cost": {
+        "amount": "40",
+        "resource": "마나"
+      },
+      "range": "300",
+      "maxRank": 5,
+      "image": "DariusNoxianTacticsONH.png"
+    },
+    {
+      "slot": "E",
+      "name": "포획",
+      "description": "다리우스가 도끼날을 날카롭게 세워, 물리 피해를 가할 때 대상의 방어력 중 일정 비율을 무시합니다. 스킬을 사용하면 다리우스가 도끼의 갈고리 부분으로 적들을 휘감아 자기 쪽으로 끌어당깁니다.",
+      "cooldown": "26/23.5/21/18.5/16",
+      "cost": {
+        "amount": "70/60/50/40/30",
+        "resource": "마나"
+      },
+      "range": "535",
+      "maxRank": 5,
+      "image": "DariusAxeGrabCone.png"
+    },
+    {
+      "slot": "R",
+      "name": "녹서스의 단두대",
+      "description": "다리우스가 적 챔피언에게 뛰어올라 치명적 타격을 가해 고정 피해를 입힙니다. 대상에 중첩된 과다출혈에 비례하여 피해량이 증가합니다. 녹서스의 단두대로 적을 처치하는 경우, 잠시 동안 재사용 대기시간이 초기화됩니다.",
+      "cooldown": "120/100/80",
+      "cost": {
+        "amount": "100/100/0",
+        "resource": "마나"
+      },
+      "range": "460",
+      "maxRank": 3,
+      "image": "DariusExecute.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "122000",
+      "num": 0,
+      "name": "다리우스",
+      "hasChromas": true
+    },
+    {
+      "id": "122001",
+      "num": 1,
+      "name": "다리우스 경",
+      "hasChromas": false
+    },
+    {
+      "id": "122002",
+      "num": 2,
+      "name": "생체공학 다리우스",
+      "hasChromas": false
+    },
+    {
+      "id": "122003",
+      "num": 3,
+      "name": "북방의 왕 다리우스",
+      "hasChromas": false
+    },
+    {
+      "id": "122004",
+      "num": 4,
+      "name": "덩크왕 다리우스",
+      "hasChromas": true
+    },
+    {
+      "id": "122008",
+      "num": 8,
+      "name": "반항아 다리우스",
+      "hasChromas": false
+    },
+    {
+      "id": "122014",
+      "num": 14,
+      "name": "행성 파괴자 다리우스",
+      "hasChromas": false
+    },
+    {
+      "id": "122015",
+      "num": 15,
+      "name": "반역왕 다리우스",
+      "hasChromas": false
+    },
+    {
+      "id": "122016",
+      "num": 16,
+      "name": "하이 눈 다리우스",
+      "hasChromas": true
+    },
+    {
+      "id": "122024",
+      "num": 24,
+      "name": "새해 야수 다리우스",
+      "hasChromas": true
+    },
+    {
+      "id": "122033",
+      "num": 33,
+      "name": "범죄 도시 악몽 다리우스",
+      "hasChromas": false
+    },
+    {
+      "id": "122043",
+      "num": 43,
+      "name": "영혼의 꽃 다리우스",
+      "hasChromas": false
+    },
+    {
+      "id": "122054",
+      "num": 54,
+      "name": "도자기 다리우스",
+      "hasChromas": false
+    },
+    {
+      "id": "122064",
+      "num": 64,
+      "name": "거룩한 반역왕 다리우스",
+      "hasChromas": false
+    },
+    {
+      "id": "122065",
+      "num": 65,
+      "name": "프레스티지 개선장군 다리우스",
+      "hasChromas": false
+    },
+    {
+      "id": "122067",
+      "num": 67,
+      "name": "메카 삼국 다리우스",
+      "hasChromas": false
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "id": "Braum",
+  "key": "201",
+  "name": "브라움",
+  "title": "프렐요드의 심장",
+  "roles": [
+    "support"
+  ],
+  "difficulty": 1,
+  "difficultyScore": 3,
+  "tags": [
+    "Tank",
+    "Support"
+  ],
+  "lore": "축복받은 거대 이두박근과 그보다도 더 크고 호방한 마음을 지닌 브라움은 프렐요드 주민들이 사랑해 마지않는 영웅이다. 프로스텔드 북방에서 연회가 열리면 빠지지 않는 순서가 바로 브라움의 팔힘에 건배를 하는 것이다. 전설에 따르면 브라움은 단 하룻밤에 오크나무 숲 전체를 베어버렸고, 산 하나를 주먹으로 부수어 돌무더기로 만들어 버렸다고 한다. 마법이 깃든 동굴 문짝을 방패 삼아 들고, 근육만큼이나 커다란 콧수염 아래 사람 좋은 미소를 활짝 띤 브라움은 얼어붙은 북방을 배회한다. 도움이 필요한 이들의 진정한 친구가 되기 위해.",
+  "resource": "마나",
+  "info": {
+    "attack": 3,
+    "defense": 9,
+    "magic": 4,
+    "difficulty": 3
+  },
+  "stats": {
+    "hp": 610,
+    "hpperlevel": 112,
+    "mp": 311,
+    "mpperlevel": 45,
+    "movespeed": 335,
+    "armor": 35,
+    "armorperlevel": 5,
+    "spellblock": 32,
+    "spellblockperlevel": 2.05,
+    "attackrange": 125,
+    "hpregen": 8.5,
+    "hpregenperlevel": 1,
+    "mpregen": 7,
+    "mpregenperlevel": 0.8,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 55,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 3.5,
+    "attackspeed": 0.644
+  },
+  "passive": {
+    "name": "뇌진탕 펀치",
+    "description": "브라움의 기본 공격은 뇌진탕 펀치를 적용시킵니다. 첫 번째 중첩이 적용된 후에는 아군의 기본 공격 역시 뇌진탕 펀치 중첩을 적용합니다.\n\n중첩이 4번 쌓이면 대상은 기절하며 마법 피해를 입습니다. 다음 몇 초 동안은 중첩이 새로 쌓이지 않는 대신 브라움의 공격으로부터 추가 마법 피해를 입습니다.",
+    "image": "Braum_Passive.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "동상",
+      "description": "브라움이 방패에서 빙결을 뿜어내 둔화를 적용하고 마법 피해를 입힙니다.\n\n뇌진탕 펀치 중첩이 1회 쌓입니다.",
+      "cooldown": "8/7.5/7/6.5/6",
+      "cost": {
+        "amount": "45/50/55/60/65",
+        "resource": "마나"
+      },
+      "range": "1000",
+      "maxRank": 5,
+      "image": "BraumQ.png"
+    },
+    {
+      "slot": "W",
+      "name": "내가 지킨다",
+      "description": "브라움이 대상 아군 챔피언이나 미니언에게 도약합니다. 대상에게 다다르면 브라움과 아군은 몇 초 동안 방어력과 마법 저항력이 오릅니다.",
+      "cooldown": "12/11/10/9/8",
+      "cost": {
+        "amount": "40",
+        "resource": "마나"
+      },
+      "range": "650",
+      "maxRank": 5,
+      "image": "BraumW.png"
+    },
+    {
+      "slot": "E",
+      "name": "불굴",
+      "description": "브라움이 몇 초 동안 한 방향으로 방패를 들어 올려, 날아오는 투사체를 대신 맞고 파괴합니다. 첫 번째 공격은 아무 피해도 주지 않고, 이후 해당 방향에서 오는 공격은 피해량이 줄어듭니다.",
+      "cooldown": "16/14/12/10/8",
+      "cost": {
+        "amount": "30/35/40/45/50",
+        "resource": "마나"
+      },
+      "range": "전역",
+      "maxRank": 5,
+      "image": "BraumE.png"
+    },
+    {
+      "slot": "R",
+      "name": "빙하 균열",
+      "description": "브라움이 지면을 내리쳐 부근과 전방 직선상의 적들을 띄워올립니다. 이 직선을 따라 균열이 가며 적들을 둔화시킵니다.",
+      "cooldown": "130/115/100",
+      "cost": {
+        "amount": "100",
+        "resource": "마나"
+      },
+      "range": "1250",
+      "maxRank": 3,
+      "image": "BraumRWrapper.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "201000",
+      "num": 0,
+      "name": "브라움",
+      "hasChromas": false
+    },
+    {
+      "id": "201001",
+      "num": 1,
+      "name": "용 사냥꾼 브라움",
+      "hasChromas": true
+    },
+    {
+      "id": "201002",
+      "num": 2,
+      "name": "프로레슬러 브라움",
+      "hasChromas": false
+    },
+    {
+      "id": "201003",
+      "num": 3,
+      "name": "용맹한 브라움",
+      "hasChromas": false
+    },
+    {
+      "id": "201010",
+      "num": 10,
+      "name": "산타 브라움",
+      "hasChromas": false
+    },
+    {
+      "id": "201011",
+      "num": 11,
+      "name": "범죄 도시 브라움",
+      "hasChromas": true
+    },
+    {
+      "id": "201024",
+      "num": 24,
+      "name": "달콤 가득 브라움",
+      "hasChromas": true
+    },
+    {
+      "id": "201033",
+      "num": 33,
+      "name": "수영장 파티 브라움",
+      "hasChromas": true
+    },
+    {
+      "id": "201042",
+      "num": 42,
+      "name": "바비큐 마스터 브라움",
+      "hasChromas": true
+    },
+    {
+      "id": "201051",
+      "num": 51,
+      "name": "승리의 브라움",
+      "hasChromas": true
+    }
+  ]
+}

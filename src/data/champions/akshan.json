@@ -1,0 +1,137 @@
+{
+  "id": "Akshan",
+  "key": "166",
+  "name": "아크샨",
+  "title": "떠도는 감시자",
+  "roles": [
+    "mid",
+    "top"
+  ],
+  "difficulty": 1,
+  "difficultyScore": 0,
+  "tags": [
+    "Marksman",
+    "Assassin"
+  ],
+  "lore": "상반신을 드러낸 아크샨은 위험에 직면하면 눈썹을 치켜올리며 당당한 카리스마, 정의로운 복수심으로 악과 맞서 싸운다. 전투에서 뛰어난 은신술을 발휘하며 적의 눈을 피한 후 제일 예기치 못한 순간 다시 모습을 드러낸다. 불타는 정의감과 죽음을 되돌리는 전설적인 무기로 룬테라의 수많은 악한들이 저지른 잘못을 바로잡으며 '멍청이가 되지 말자'라는 자신만의 도덕적 기준에 따라 살아간다.",
+  "resource": "마나",
+  "info": {
+    "attack": 0,
+    "defense": 0,
+    "magic": 0,
+    "difficulty": 0
+  },
+  "stats": {
+    "hp": 610,
+    "hpperlevel": 107,
+    "mp": 350,
+    "mpperlevel": 40,
+    "movespeed": 330,
+    "armor": 26,
+    "armorperlevel": 4.7,
+    "spellblock": 33,
+    "spellblockperlevel": 1.1,
+    "attackrange": 500,
+    "hpregen": 3.75,
+    "hpregenperlevel": 0.65,
+    "mpregen": 8.2,
+    "mpregenperlevel": 0.7,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 52,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 4,
+    "attackspeed": 0.638
+  },
+  "passive": {
+    "name": "비열한 싸움",
+    "description": "아크샨의 기본 공격 및 스킬이 세 번 적중할 때마다 추가 물리 피해를 입힙니다. 대상이 챔피언인 경우 아크샨이 보호막을 얻습니다.\n\n아크샨이 기본 공격 후 피해량이 감소한 두 번째 공격을 발사합니다. 추가 공격을 도중에 취소하면 대신 이동 속도가 증가합니다.",
+    "image": "akshan_p.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "복수의 부메랑",
+      "description": "아크샨이 날아가고 돌아오며 피해를 입히는 부메랑을 던집니다. 적에게 적중할 때마다 부메랑의 사거리가 증가합니다.",
+      "cooldown": "9/8/7/6/5",
+      "cost": {
+        "amount": "60/65/70/75/80",
+        "resource": "마나"
+      },
+      "range": "850",
+      "maxRank": 5,
+      "image": "AkshanQ.png"
+    },
+    {
+      "slot": "W",
+      "name": "악당 처단",
+      "description": "아크샨이 아군 챔피언을 처치한 적 챔피언에게 악당 표식을 남깁니다. 아크샨이 악당을 처치하면 해당 적이 처치한 아군들을 부활시키고 추가 골드를 얻으며 모든 악당 표식을 없앱니다.\n\n활성화 시 아크샨이 위장 상태에 들어가며 악당에게 다가갈 때 이동 속도와 마나 재생량이 증가합니다. 아크샨이 지형 근처나 수풀 안에 있지 않으면 위장 상태가 금방 풀립니다.",
+      "cooldown": "18/14/10/6/2",
+      "cost": {
+        "amount": "40/30/20/10/0",
+        "resource": "마나"
+      },
+      "range": "5500",
+      "maxRank": 5,
+      "image": "AkshanW.png"
+    },
+    {
+      "slot": "E",
+      "name": "영웅의 비상",
+      "description": "아크샨이 갈고리총을 발사해 지형에 고정시킨 후, 갈고리에 매달린 채 가장 가까운 적을 연속으로 공격하며 이동합니다. 기동 중 챔피언이나 지형에 충돌하면 땅으로 떨어지며, 도중에 스스로 뛰어내릴 수도 있습니다.",
+      "cooldown": "18/16.5/15/13.5/12",
+      "cost": {
+        "amount": "70",
+        "resource": "마나"
+      },
+      "range": "800",
+      "maxRank": 5,
+      "image": "AkshanE.png"
+    },
+    {
+      "slot": "R",
+      "name": "인과응보",
+      "description": "아크샨이 적 챔피언을 조준하고 탄환을 저장합니다. 사격을 개시하면 저장한 탄환을 모두 발사해 처음으로 적중하는 챔피언이나 미니언이나 구조물에 잃은 체력에 비례하는 피해를 입힙니다.",
+      "cooldown": "100/85/70",
+      "cost": {
+        "amount": "100",
+        "resource": "마나"
+      },
+      "range": "2500",
+      "maxRank": 3,
+      "image": "AkshanR.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "166000",
+      "num": 0,
+      "name": "아크샨",
+      "hasChromas": false
+    },
+    {
+      "id": "166001",
+      "num": 1,
+      "name": "알록달록 해커 아크샨",
+      "hasChromas": true
+    },
+    {
+      "id": "166010",
+      "num": 10,
+      "name": "수정 장미 아크샨",
+      "hasChromas": true
+    },
+    {
+      "id": "166020",
+      "num": 20,
+      "name": "세 가지 명예 아크샨",
+      "hasChromas": false
+    },
+    {
+      "id": "166021",
+      "num": 21,
+      "name": "하이 눈 아크샨",
+      "hasChromas": true
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "id": "Kalista",
+  "key": "429",
+  "name": "칼리스타",
+  "title": "복수의 화신",
+  "roles": [
+    "adc"
+  ],
+  "difficulty": 2,
+  "difficultyScore": 7,
+  "tags": [
+    "Marksman"
+  ],
+  "lore": "칼리스타, 영원불멸하는 복수의 화신이자 분노에 찬 응징의 혼. 그림자 군도에서 소환되는 칼리스타는 배신자와 반역자들에겐 악몽이 그 자체로 갑옷을 두르고 현실화한 듯한 존재이다. 배신당한 이들이 피맺힌 외침으로 복수를 갈망할 때, 영혼도 기꺼이 내놓겠다는 자들에겐 칼리스타의 응답이 들린다. 그 분노의 표적이 된 자는 결코 무사할 수 없다. 칼리스타는 무자비한 추격자이며, 복수의 계약을 끝낼 수 있는 것은 영혼을 꿰뚫는 창날의 차가운 불꽃뿐이기 때문이다.",
+  "resource": "마나",
+  "info": {
+    "attack": 8,
+    "defense": 2,
+    "magic": 4,
+    "difficulty": 7
+  },
+  "stats": {
+    "hp": 560,
+    "hpperlevel": 114,
+    "mp": 300,
+    "mpperlevel": 45,
+    "movespeed": 330,
+    "armor": 24,
+    "armorperlevel": 5.2,
+    "spellblock": 33,
+    "spellblockperlevel": 1.1,
+    "attackrange": 525,
+    "hpregen": 4,
+    "hpregenperlevel": 0.75,
+    "mpregen": 6.3,
+    "mpregenperlevel": 0.8,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 57,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 4.5,
+    "attackspeed": 0.694
+  },
+  "passive": {
+    "name": "전투 태세",
+    "description": "칼리스타가 기본 공격이나 꿰뚫는 창의 준비 동작을 하는 동안 이동 명령을 하면, 칼리스타가 기본 공격과 함께 해당 위치로 도약합니다.",
+    "image": "Kalista_Passive.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "꿰뚫는 창",
+      "description": "칼리스타가 빠르게 날아가는 창을 던집니다. 적이 처치될 경우 관통해 날아갑니다.",
+      "cooldown": "9",
+      "cost": {
+        "amount": "60/65/70/75/80",
+        "resource": "마나"
+      },
+      "range": "1150",
+      "maxRank": 5,
+      "image": "KalistaMysticShot.png"
+    },
+    {
+      "slot": "W",
+      "name": "감시하는 혼",
+      "description": "칼리스타와 계약을 맺은 아군이 같은 대상을 공격하면 추가 피해를 입힙니다.\n\n사용 시 혼이 일정한 경로를 순찰하며 자기 앞의 지역을 드러냅니다.",
+      "cooldown": "30",
+      "cost": null,
+      "range": "5000",
+      "maxRank": 5,
+      "image": "KalistaW.png"
+    },
+    {
+      "slot": "E",
+      "name": "뽑아 찢기",
+      "description": "공격 시 대상을 창으로 꿰뚫습니다. 재시전하면 대상에 박힌 창을 뜯어내서 둔화시키며, 주는 피해량이 증가합니다.",
+      "cooldown": null,
+      "cost": {
+        "amount": "30",
+        "resource": "마나"
+      },
+      "range": "1000",
+      "maxRank": 5,
+      "image": "KalistaExpungeWrapper.png"
+    },
+    {
+      "slot": "R",
+      "name": "운명의 부름",
+      "description": "칼리스타가 계약을 맺은 아군을 자신에게로 순간 이동시킵니다. 계약자는 지정한 위치로 돌진하여 적 챔피언을 뒤로 밀어내는 스킬을 사용할 수 있습니다.",
+      "cooldown": "160/140/120",
+      "cost": {
+        "amount": "100",
+        "resource": "마나"
+      },
+      "range": "1000",
+      "maxRank": 3,
+      "image": "KalistaRx.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "429000",
+      "num": 0,
+      "name": "칼리스타",
+      "hasChromas": false
+    },
+    {
+      "id": "429001",
+      "num": 1,
+      "name": "핏빛달 칼리스타",
+      "hasChromas": false
+    },
+    {
+      "id": "429002",
+      "num": 2,
+      "name": "2015 월드 챔피언십 칼리스타",
+      "hasChromas": true
+    },
+    {
+      "id": "429003",
+      "num": 3,
+      "name": "SKT T1 칼리스타",
+      "hasChromas": false
+    },
+    {
+      "id": "429005",
+      "num": 5,
+      "name": "습격자 칼리스타",
+      "hasChromas": true
+    },
+    {
+      "id": "429014",
+      "num": 14,
+      "name": "요정 왕국 칼리스타",
+      "hasChromas": true
+    },
+    {
+      "id": "429024",
+      "num": 24,
+      "name": "빛의 인도자 칼리스타",
+      "hasChromas": true
+    }
+  ]
+}

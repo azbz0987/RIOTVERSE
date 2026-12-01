@@ -2,6 +2,7 @@ import { motion } from 'framer-motion';
 import { Heart } from 'lucide-react';
 import { memo, useState } from 'react';
 import { Link } from 'react-router-dom';
+import { championPath } from '@/lib/champions';
 import { cn } from '@/lib/cn';
 import { loadingArt } from '@/lib/ddragon';
 import { transition } from '@/components/motion/tokens';
@@ -35,7 +36,7 @@ export const ChampionCard = memo(function ChampionCard({
   return (
     <article className={cn('group relative', className)}>
       <Link
-        to={`/champions/${id}`}
+        to={championPath(id)}
         aria-label={`${name}, ${title}, ${roles.map((r) => ROLE_LABEL_KO[r]).join('·')}`}
         className="relative block aspect-[11/20] overflow-hidden rounded-lg border border-border bg-surface shadow-card transition-[border-color,box-shadow] duration-base ease-cinematic hover:border-primary/70 hover:shadow-glow-primary focus-visible:border-primary"
       >

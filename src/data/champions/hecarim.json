@@ -1,0 +1,184 @@
+{
+  "id": "Hecarim",
+  "key": "120",
+  "name": "헤카림",
+  "title": "전쟁의 전조",
+  "roles": [
+    "jungle"
+  ],
+  "difficulty": 2,
+  "difficultyScore": 6,
+  "tags": [
+    "Fighter",
+    "Tank"
+  ],
+  "lore": "헤카림은 말과 인간이 한 몸인 반인반수 유령으로, 산 자들의 영혼을 끝없이 추적하는 저주를 받았다. 원래는 자존심 강한 기사로 자신의 기사단을 이끌었으나, 축복의 빛 군도에 그림자가 드리울 때 대몰락의 파괴 에너지에 휩쓸려 최후를 맞았다. 그 이후 헤카림과 기사단은 타고 있던 말과 한 몸이 되어, 검은 안개가 룬테라에 깔릴 때면 무자비한 돌격을 일삼는다. 이제 그에게 남은 쾌락이란 적을 학살하고 철갑을 두른 말발굽 아래 그 시체를 깔아뭉개는 것뿐이다.",
+  "resource": "마나",
+  "info": {
+    "attack": 8,
+    "defense": 6,
+    "magic": 4,
+    "difficulty": 6
+  },
+  "stats": {
+    "hp": 625,
+    "hpperlevel": 106,
+    "mp": 280,
+    "mpperlevel": 40,
+    "movespeed": 345,
+    "armor": 32,
+    "armorperlevel": 5.45,
+    "spellblock": 32,
+    "spellblockperlevel": 2.05,
+    "attackrange": 175,
+    "hpregen": 7,
+    "hpregenperlevel": 0.75,
+    "mpregen": 7,
+    "mpregenperlevel": 0.8,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 66,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 2.5,
+    "attackspeed": 0.67
+  },
+  "passive": {
+    "name": "출정",
+    "description": "헤카림의 공격력이 추가 이동 속도의 일정 비율만큼 증가합니다.",
+    "image": "Hecarim_Passive.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "회오리 베기",
+      "description": "헤카림이 주변 적을 베어 물리 피해를 입힙니다. 한 명의 적이라도 적중 시 다음 회오리 베기의 피해량이 증가하며 재사용 대기시간이 감소합니다.",
+      "cooldown": "4",
+      "cost": {
+        "amount": "28/26/24/22/20",
+        "resource": "마나"
+      },
+      "range": "350",
+      "maxRank": 5,
+      "image": "HecarimRapidSlash.png"
+    },
+    {
+      "slot": "W",
+      "name": "공포의 망령",
+      "description": "헤카림이 방어력과 마법 저항력을 얻습니다. 주변 적들에게 마법 피해를 입히고, 적들이 입은 피해의 일정 비율에 해당하는 체력을 회복합니다.",
+      "cooldown": "14",
+      "cost": {
+        "amount": "50/55/60/65/70",
+        "resource": "마나"
+      },
+      "range": "525",
+      "maxRank": 5,
+      "image": "HecarimW.png"
+    },
+    {
+      "slot": "E",
+      "name": "파멸의 돌격",
+      "description": "잠깐 동안 헤카림의 이동 속도가 빨라지고 다른 유닛을 통과해 이동할 수 있습니다. 다음번 공격은 대상을 뒤로 밀어내고, 스킬을 사용한 후 이동한 거리에 비례하여 추가 물리 피해를 입힙니다.",
+      "cooldown": "20/19/18/17/16",
+      "cost": {
+        "amount": "60",
+        "resource": "마나"
+      },
+      "range": "300",
+      "maxRank": 5,
+      "image": "HecarimRamp.png"
+    },
+    {
+      "slot": "R",
+      "name": "그림자의 맹습",
+      "description": "헤카림이 유령 기수들을 소환하며 전방으로 돌진해 일직선 상에 마법 피해를 입힙니다. 헤카림이 돌격을 멈추면 충격파가 발생하여, 주변 적들이 공포에 사로잡혀 달아납니다.",
+      "cooldown": "140/120/100",
+      "cost": {
+        "amount": "100",
+        "resource": "마나"
+      },
+      "range": "전역",
+      "maxRank": 3,
+      "image": "HecarimUlt.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "120000",
+      "num": 0,
+      "name": "헤카림",
+      "hasChromas": false
+    },
+    {
+      "id": "120001",
+      "num": 1,
+      "name": "피의 기사 헤카림",
+      "hasChromas": false
+    },
+    {
+      "id": "120002",
+      "num": 2,
+      "name": "사신 헤카림",
+      "hasChromas": false
+    },
+    {
+      "id": "120003",
+      "num": 3,
+      "name": "호박머리 헤카림",
+      "hasChromas": false
+    },
+    {
+      "id": "120004",
+      "num": 4,
+      "name": "아케이드 헤카림",
+      "hasChromas": false
+    },
+    {
+      "id": "120005",
+      "num": 5,
+      "name": "나무정령 헤카림",
+      "hasChromas": false
+    },
+    {
+      "id": "120006",
+      "num": 6,
+      "name": "파괴의 신 헤카림",
+      "hasChromas": false
+    },
+    {
+      "id": "120007",
+      "num": 7,
+      "name": "빛의 창기병 헤카림",
+      "hasChromas": false
+    },
+    {
+      "id": "120008",
+      "num": 8,
+      "name": "하이 눈 헤카림",
+      "hasChromas": true
+    },
+    {
+      "id": "120014",
+      "num": 14,
+      "name": "우주 돌격대 헤카림",
+      "hasChromas": true
+    },
+    {
+      "id": "120022",
+      "num": 22,
+      "name": "아르카나 헤카림",
+      "hasChromas": true
+    },
+    {
+      "id": "120031",
+      "num": 31,
+      "name": "겨울의 축복 헤카림",
+      "hasChromas": true
+    },
+    {
+      "id": "120041",
+      "num": 41,
+      "name": "어둠의 인도자 헤카림",
+      "hasChromas": true
+    }
+  ]
+}

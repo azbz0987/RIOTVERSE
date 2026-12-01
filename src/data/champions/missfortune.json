@@ -1,0 +1,250 @@
+{
+  "id": "MissFortune",
+  "key": "21",
+  "name": "미스 포츈",
+  "title": "현상금 사냥꾼",
+  "roles": [
+    "adc"
+  ],
+  "difficulty": 1,
+  "difficultyScore": 1,
+  "tags": [
+    "Marksman",
+    "Mage"
+  ],
+  "lore": "빌지워터의 선장 사라 포츈은 미모로도 유명하지만 무자비한 일처리 때문에 공포의 대상이기도 하다. 틀로 찍어낸 듯 똑같은 빌지워터의 범죄자들 사이에서 그녀는 단연 돋보이는 존재다. 어릴 적 자신의 가족이 해적왕 갱플랭크에게 살해당하는 것을 목격했고, 세월이 흐른 후 갱플랭크가 타고 있던 기함을 불태우는 것으로 잔혹한 복수극을 완성했다. 사라 포츈을 과소평가했다가는 그 매력에 가려진 예측불허의 실력에 기겁을 하거나... 배에 총알 구멍이 날 수도 있다.",
+  "resource": "마나",
+  "info": {
+    "attack": 8,
+    "defense": 2,
+    "magic": 5,
+    "difficulty": 1
+  },
+  "stats": {
+    "hp": 625,
+    "hpperlevel": 100,
+    "mp": 300,
+    "mpperlevel": 40,
+    "movespeed": 325,
+    "armor": 25,
+    "armorperlevel": 4,
+    "spellblock": 33,
+    "spellblockperlevel": 1.1,
+    "attackrange": 550,
+    "hpregen": 3.75,
+    "hpregenperlevel": 0.65,
+    "mpregen": 8,
+    "mpregenperlevel": 0.8,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 55,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 3,
+    "attackspeed": 0.656
+  },
+  "passive": {
+    "name": "사랑의 한 방",
+    "description": "미스 포츈은 새로운 대상에게 기본 공격을 가할 때마다 추가 물리 피해를 입힙니다.",
+    "image": "MissFortune_W.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "한 발에 두 놈",
+      "description": "미스 포츈이 하나의 대상에게 총알을 쏘아 대상과 대상 뒤에 있는 적에게 피해를 입힙니다. 두 번 모두에 사랑의 한 방이 적용될 수 있습니다.",
+      "cooldown": "7/6/5/4/3",
+      "cost": {
+        "amount": "40",
+        "resource": "마나"
+      },
+      "range": "650",
+      "maxRank": 5,
+      "image": "MissFortuneRicochetShot.png"
+    },
+    {
+      "slot": "W",
+      "name": "활보",
+      "description": "미스 포츈은 얼마 동안 피해를 입지 않으면 이동 속도가 점점 올라갑니다. 이 스킬을 활성화하면 잠깐 동안 미스 포츈의 공격 속도가 높아집니다. 재사용 대기 중일 때는 사랑의 한 방을 활용해 활보의 재사용 대기시간을 줄일 수 있습니다.",
+      "cooldown": "12",
+      "cost": {
+        "amount": "45",
+        "resource": "마나"
+      },
+      "range": "600",
+      "maxRank": 5,
+      "image": "MissFortuneViciousStrikes.png"
+    },
+    {
+      "slot": "E",
+      "name": "총알은 비를 타고",
+      "description": "미스 포츈이 총알을 퍼부어 지정 지역의 시야를 밝힙니다. 해당 위치에 있는 적은 여러 차례 피해를 입고 이동 속도가 느려집니다.",
+      "cooldown": "18/17/16/15/14",
+      "cost": {
+        "amount": "80",
+        "resource": "마나"
+      },
+      "range": "1000",
+      "maxRank": 5,
+      "image": "MissFortuneScattershot.png"
+    },
+    {
+      "slot": "R",
+      "name": "쌍권총 난사",
+      "description": "미스 포츈이 정면에 원뿔 형태로 수백 발의 총알을 난사해 적에게 대량의 피해를 입힙니다. 쌍권총 난사는 매회 발사 시 각각 치명타가 적용될 수 있습니다.",
+      "cooldown": "120/110/100",
+      "cost": {
+        "amount": "100",
+        "resource": "마나"
+      },
+      "range": "전역",
+      "maxRank": 3,
+      "image": "MissFortuneBulletTime.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "21000",
+      "num": 0,
+      "name": "미스 포츈",
+      "hasChromas": false
+    },
+    {
+      "id": "21001",
+      "num": 1,
+      "name": "카우걸 미스 포츈",
+      "hasChromas": false
+    },
+    {
+      "id": "21002",
+      "num": 2,
+      "name": "워털루 미스 포츈",
+      "hasChromas": false
+    },
+    {
+      "id": "21003",
+      "num": 3,
+      "name": "비밀요원 미스 포츈",
+      "hasChromas": false
+    },
+    {
+      "id": "21004",
+      "num": 4,
+      "name": "막대사탕 미스 포츈",
+      "hasChromas": false
+    },
+    {
+      "id": "21005",
+      "num": 5,
+      "name": "로드워리어 미스 포츈",
+      "hasChromas": false
+    },
+    {
+      "id": "21006",
+      "num": 6,
+      "name": "범죄 도시 미스 포츈",
+      "hasChromas": false
+    },
+    {
+      "id": "21007",
+      "num": 7,
+      "name": "아케이드 미스 포츈",
+      "hasChromas": true
+    },
+    {
+      "id": "21008",
+      "num": 8,
+      "name": "캡틴 미스 포츈",
+      "hasChromas": false
+    },
+    {
+      "id": "21009",
+      "num": 9,
+      "name": "수영장 파티 미스 포츈",
+      "hasChromas": false
+    },
+    {
+      "id": "21015",
+      "num": 15,
+      "name": "별 수호자 미스 포츈",
+      "hasChromas": false
+    },
+    {
+      "id": "21016",
+      "num": 16,
+      "name": "기동총격여신 미스 포츈",
+      "hasChromas": false
+    },
+    {
+      "id": "21017",
+      "num": 17,
+      "name": "파자마 수호자 미스 포츈",
+      "hasChromas": false
+    },
+    {
+      "id": "21018",
+      "num": 18,
+      "name": "마녀 미스 포츈",
+      "hasChromas": false
+    },
+    {
+      "id": "21020",
+      "num": 20,
+      "name": "프레스티지 마녀 미스 포츈",
+      "hasChromas": false
+    },
+    {
+      "id": "21021",
+      "num": 21,
+      "name": "몰락한 미스 포츈",
+      "hasChromas": true
+    },
+    {
+      "id": "21031",
+      "num": 31,
+      "name": "전투 토끼 미스 포츈",
+      "hasChromas": true
+    },
+    {
+      "id": "21032",
+      "num": 32,
+      "name": "제독 전투 토끼 미스 포츈",
+      "hasChromas": false
+    },
+    {
+      "id": "21033",
+      "num": 33,
+      "name": "프레스티지 마녀 미스 포츈 (2022)",
+      "hasChromas": false
+    },
+    {
+      "id": "21040",
+      "num": 40,
+      "name": "깨진 언약 미스 포츈",
+      "hasChromas": true
+    },
+    {
+      "id": "21041",
+      "num": 41,
+      "name": "프레스티지 깨진 언약 미스 포츈",
+      "hasChromas": false
+    },
+    {
+      "id": "21050",
+      "num": 50,
+      "name": "도자기 미스 포츈",
+      "hasChromas": true
+    },
+    {
+      "id": "21060",
+      "num": 60,
+      "name": "전투 여왕 미스 포츈",
+      "hasChromas": true
+    },
+    {
+      "id": "21069",
+      "num": 69,
+      "name": "MVP T1 미스 포츈",
+      "hasChromas": true
+    }
+  ]
+}

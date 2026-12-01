@@ -1,0 +1,176 @@
+{
+  "id": "Olaf",
+  "key": "2",
+  "name": "올라프",
+  "title": "광전사",
+  "roles": [
+    "top",
+    "jungle"
+  ],
+  "difficulty": 1,
+  "difficultyScore": 3,
+  "tags": [
+    "Fighter",
+    "Tank"
+  ],
+  "lore": "그 누구도 막지 못할 파괴력으로 도끼를 휘두르는 올라프가 바라는 것은 딱 한 가지, 전장에서 영광스럽게 전사하는 것이다. 프렐요드에서도 가혹한 환경으로 유명한 록파르 반도 출신인 올라프는 어느 날 자신이 무병장수하다가 평온하게 숨을 거둘 것이라는 예언을 들었다. 록파르에서는 침상에서 편안하게 죽는 것은 겁쟁이뿐이므로, 이는 더할 나위 없이 모욕적인 운명이었다. 분노가 치민 올라프는 오로지 싸우다 죽기만을 바라며 프렐요드를 종횡무진했다. 하지만 위대한 전사와 전설의 야수를 수십, 수백 쓰러뜨려도 죽음은 찾아오지 않았다. 이제 올라프는 겨울 발톱 부족의 포악한 집행자가 되어, 대규모 전쟁에서 전사할 수 있는 날만을 학수고대하고 있다.",
+  "resource": "마나",
+  "info": {
+    "attack": 9,
+    "defense": 5,
+    "magic": 3,
+    "difficulty": 3
+  },
+  "stats": {
+    "hp": 645,
+    "hpperlevel": 119,
+    "mp": 316,
+    "mpperlevel": 50,
+    "movespeed": 350,
+    "armor": 35,
+    "armorperlevel": 4.2,
+    "spellblock": 32,
+    "spellblockperlevel": 2.05,
+    "attackrange": 125,
+    "hpregen": 6.5,
+    "hpregenperlevel": 0.6,
+    "mpregen": 7.5,
+    "mpregenperlevel": 0.6,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 68,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 2.7,
+    "attackspeed": 0.72
+  },
+  "passive": {
+    "name": "광전사의 분노",
+    "description": "올라프가 잃은 체력에 비례해 공격 속도와 생명력 흡수를 얻습니다.",
+    "image": "Olaf_Passive.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "역류",
+      "description": "올라프가 지정한 곳에 도끼를 던져 맞은 적에게 피해를 입히고 방어력과 이동 속도를 감소시킵니다. 올라프가 도끼를 다시 집으면 이 스킬의 재사용 대기시간이 초기화됩니다.",
+      "cooldown": "9",
+      "cost": {
+        "amount": "50/55/60/65/70",
+        "resource": "마나"
+      },
+      "range": "1000",
+      "maxRank": 5,
+      "image": "OlafAxeThrowCast.png"
+    },
+    {
+      "slot": "W",
+      "name": "버티기",
+      "description": "올라프의 공격 속도가 증가하고 보호막을 얻습니다.",
+      "cooldown": "16/15/14/13/12",
+      "cost": {
+        "amount": "50",
+        "resource": "마나"
+      },
+      "range": "700",
+      "maxRank": 5,
+      "image": "OlafFrenziedStrikes.png"
+    },
+    {
+      "slot": "E",
+      "name": "무모한 강타",
+      "description": "올라프가 강력한 공격을 가하여 자신과 공격 대상에게 고정 피해를 입힙니다. 대상을 파괴한 경우 소모한 체력이 회복됩니다.",
+      "cooldown": "11/10/9/8/7",
+      "cost": null,
+      "range": "325",
+      "maxRank": 5,
+      "image": "OlafRecklessStrike.png"
+    },
+    {
+      "slot": "R",
+      "name": "라그나로크",
+      "description": "기본 지속 효과로 올라프의 방어력과 마법 저항력이 증가합니다. 올라프가 이 스킬을 사용하면 공격을 하는 동안 이동 방해 효과에 면역이 됩니다.",
+      "cooldown": "100/90/80",
+      "cost": {
+        "amount": "100",
+        "resource": "마나"
+      },
+      "range": "400",
+      "maxRank": 3,
+      "image": "OlafRagnarok.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "2000",
+      "num": 0,
+      "name": "올라프",
+      "hasChromas": false
+    },
+    {
+      "id": "2001",
+      "num": 1,
+      "name": "악에 물든 올라프",
+      "hasChromas": false
+    },
+    {
+      "id": "2002",
+      "num": 2,
+      "name": "빙하의 올라프",
+      "hasChromas": false
+    },
+    {
+      "id": "2003",
+      "num": 3,
+      "name": "올라프 형씨",
+      "hasChromas": true
+    },
+    {
+      "id": "2004",
+      "num": 4,
+      "name": "펜타킬 올라프",
+      "hasChromas": false
+    },
+    {
+      "id": "2005",
+      "num": 5,
+      "name": "습격자 올라프",
+      "hasChromas": false
+    },
+    {
+      "id": "2006",
+      "num": 6,
+      "name": "푸줏간 올라프",
+      "hasChromas": false
+    },
+    {
+      "id": "2015",
+      "num": 15,
+      "name": "SKT T1 올라프",
+      "hasChromas": false
+    },
+    {
+      "id": "2016",
+      "num": 16,
+      "name": "용 사냥꾼 올라프",
+      "hasChromas": true
+    },
+    {
+      "id": "2025",
+      "num": 25,
+      "name": "감시자 올라프",
+      "hasChromas": true
+    },
+    {
+      "id": "2035",
+      "num": 35,
+      "name": "펜타킬 III: 사라진 양피지 올라프",
+      "hasChromas": true
+    },
+    {
+      "id": "2044",
+      "num": 44,
+      "name": "지옥의 올라프",
+      "hasChromas": true
+    }
+  ]
+}

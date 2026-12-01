@@ -1,0 +1,244 @@
+{
+  "id": "Akali",
+  "key": "84",
+  "name": "아칼리",
+  "title": "섬기는 이 없는 암살자",
+  "roles": [
+    "mid",
+    "top"
+  ],
+  "difficulty": 2,
+  "difficultyScore": 7,
+  "tags": [
+    "Assassin"
+  ],
+  "lore": "킨코우 결사단과 그림자의 권이라는 지위를 버린 아칼리는 아이오니아인들에게 필요한 강력한 무기가 되어 홀로 싸우고 있다. 스승 쉔의 가르침을 잊지 않은 채 아이오니아의 적을 하나씩 암살하기로 맹세했다. 아칼리의 살행은 은밀할지 모르나 그녀의 메시지는 대륙 전체를 뒤흔든다. ''경외하라. 나는 섬기는 이 없는 암살자다.''",
+  "resource": "기력",
+  "info": {
+    "attack": 5,
+    "defense": 3,
+    "magic": 8,
+    "difficulty": 7
+  },
+  "stats": {
+    "hp": 600,
+    "hpperlevel": 119,
+    "mp": 200,
+    "mpperlevel": 0,
+    "movespeed": 345,
+    "armor": 23,
+    "armorperlevel": 4.7,
+    "spellblock": 37,
+    "spellblockperlevel": 2.05,
+    "attackrange": 125,
+    "hpregen": 9,
+    "hpregenperlevel": 0.9,
+    "mpregen": 50,
+    "mpregenperlevel": 0,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 62,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 3.2,
+    "attackspeed": 0.625
+  },
+  "passive": {
+    "name": "암살자의 표식",
+    "description": "스킬 공격으로 챔피언에게 피해를 입히면 해당 챔피언의 주변에 원이 생깁니다. 이 원의 경계를 넘어가면 다음 기본 공격의 사거리가 길어지고 추가 피해를 입힙니다.",
+    "image": "Akali_P.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "오연투척검",
+      "description": "아칼리가 단검 다섯 개를 던져 추가 공격력과 주문력에 비례하여 피해를 입히고 둔화시킵니다.",
+      "cooldown": "1.5",
+      "cost": {
+        "amount": "110/100/90/80/70",
+        "resource": "기력"
+      },
+      "range": "550",
+      "maxRank": 5,
+      "image": "AkaliQ.png"
+    },
+    {
+      "slot": "W",
+      "name": "황혼의 장막",
+      "description": "아칼리가 연막을 퍼뜨린 후 이동 속도가 잠시 상승합니다. 연막 안에 있는 동안 아칼리는 투명 상태가 되어 적이 스킬이나 공격 대상으로 지정할 수 없습니다. 아칼리가 공격하거나 스킬을 사용하면 순간적으로 아칼리의 모습이 드러납니다.",
+      "cooldown": "20/19/18/17/16",
+      "cost": null,
+      "range": "350",
+      "maxRank": 5,
+      "image": "AkaliW.png"
+    },
+    {
+      "slot": "E",
+      "name": "표창곡예",
+      "description": "뒤로 공중제비를 돌며 전방으로 표창을 던져 마법 피해를 입힙니다. 처음으로 적중한 적이나 연막에 표식을 남깁니다. 스킬을 다시 사용하면 표식을 남긴 대상에게 돌진해 추가 피해를 입힙니다.",
+      "cooldown": "16/14.5/13/11.5/10",
+      "cost": {
+        "amount": "30",
+        "resource": "기력"
+      },
+      "range": "825",
+      "maxRank": 5,
+      "image": "AkaliE.png"
+    },
+    {
+      "slot": "R",
+      "name": "무결처형",
+      "description": "아칼리가 지정한 방향으로 도약해 공격이 적중한 적들에게 피해를 입힙니다. 재사용 시: 아칼리가 지정한 방향으로 돌진해 공격이 적중한 모든 적들에게 피해를 입힙니다.",
+      "cooldown": "120/90/60",
+      "cost": null,
+      "range": "675",
+      "maxRank": 3,
+      "image": "AkaliR.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "84000",
+      "num": 0,
+      "name": "아칼리",
+      "hasChromas": false
+    },
+    {
+      "id": "84001",
+      "num": 1,
+      "name": "독침 아칼리",
+      "hasChromas": false
+    },
+    {
+      "id": "84002",
+      "num": 2,
+      "name": "지옥의 아칼리",
+      "hasChromas": false
+    },
+    {
+      "id": "84003",
+      "num": 3,
+      "name": "국가대표 아칼리",
+      "hasChromas": false
+    },
+    {
+      "id": "84004",
+      "num": 4,
+      "name": "간호사 아칼리",
+      "hasChromas": true
+    },
+    {
+      "id": "84005",
+      "num": 5,
+      "name": "핏빛달 아칼리",
+      "hasChromas": false
+    },
+    {
+      "id": "84006",
+      "num": 6,
+      "name": "은빛 송곳니 아칼리",
+      "hasChromas": false
+    },
+    {
+      "id": "84007",
+      "num": 7,
+      "name": "인간사냥꾼 아칼리",
+      "hasChromas": true
+    },
+    {
+      "id": "84008",
+      "num": 8,
+      "name": "횟집 아칼리",
+      "hasChromas": false
+    },
+    {
+      "id": "84009",
+      "num": 9,
+      "name": "K/DA 아칼리",
+      "hasChromas": false
+    },
+    {
+      "id": "84013",
+      "num": 13,
+      "name": "프레스티지 K/DA 아칼리",
+      "hasChromas": false
+    },
+    {
+      "id": "84014",
+      "num": 14,
+      "name": "프로젝트: 아칼리",
+      "hasChromas": true
+    },
+    {
+      "id": "84015",
+      "num": 15,
+      "name": "True Damage 아칼리",
+      "hasChromas": true
+    },
+    {
+      "id": "84032",
+      "num": 32,
+      "name": "K/DA ALL OUT 아칼리",
+      "hasChromas": true
+    },
+    {
+      "id": "84050",
+      "num": 50,
+      "name": "범죄 도시 악몽 아칼리",
+      "hasChromas": false
+    },
+    {
+      "id": "84060",
+      "num": 60,
+      "name": "프레스티지 K/DA 아칼리 (2022)",
+      "hasChromas": false
+    },
+    {
+      "id": "84061",
+      "num": 61,
+      "name": "별 수호자 아칼리",
+      "hasChromas": false
+    },
+    {
+      "id": "84068",
+      "num": 68,
+      "name": "DRX 아칼리",
+      "hasChromas": false
+    },
+    {
+      "id": "84070",
+      "num": 70,
+      "name": "악의 여단 아칼리",
+      "hasChromas": false
+    },
+    {
+      "id": "84071",
+      "num": 71,
+      "name": "프레스티지 악의 여단 아칼리",
+      "hasChromas": true
+    },
+    {
+      "id": "84082",
+      "num": 82,
+      "name": "창공 아칼리",
+      "hasChromas": false
+    },
+    {
+      "id": "84092",
+      "num": 92,
+      "name": "영혼의 꽃 아칼리",
+      "hasChromas": false
+    },
+    {
+      "id": "84102",
+      "num": 102,
+      "name": "K/DA FIRESTARTER 점화 아칼리",
+      "hasChromas": false
+    },
+    {
+      "id": "84103",
+      "num": 103,
+      "name": "True Damage Know My Name 아칼리",
+      "hasChromas": false
+    }
+  ]
+}

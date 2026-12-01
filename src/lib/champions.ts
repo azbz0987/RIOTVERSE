@@ -1,5 +1,5 @@
 import data from '@/data/champions.json';
-import type { Champion, Role } from '@/types/champion';
+import type { Champion, ChampionDetail, Role } from '@/types/champion';
 
 export const DATA_VERSION: string = data.version;
 export const CHAMPIONS = data.champions as Champion[];
@@ -8,6 +8,33 @@ const byId = new Map(CHAMPIONS.map((c) => [c.id.toLowerCase(), c]));
 
 /** Case-insensitive lookup by Data Dragon id ("ahri" or "Ahri"). */
 export const getChampion = (id: string | undefined) => (id ? byId.get(id.toLowerCase()) : undefined);
+
+/** Canonical detail URL: /champions/ahri */
+export const championPath = (id: string) => `/champions/${id.toLowerCase()}`;
+
+// ---------- Detail data (one JSON file per champion, loaded on demand) ----------
+
+const detailLoaders = import.meta.glob<ChampionDetail>('../data/champions/*.json', { import: 'default' });
+
+/** Loads src/data/champions/<id>.json. Resolves to undefined for unknown ids. */
+export async function loadChampionDetail(id: string): Promise<ChampionDetail | undefined> {
+  const loader = detailLoaders[`../data/champions/${id.toLowerCase()}.json`];
+  return loader ? loader() : undefined;
+}
+
+/**
+ * "다른 챔피언 추천": champions sharing the main position, ranked by how many
+ * class tags (Mage, Assassin …) they share, then by name. Fully data-driven.
+ */
+export function getRelatedChampions(champion: Champion, limit = 5): Champion[] {
+  const mainRole = champion.roles[0];
+  return CHAMPIONS.filter((c) => c.id !== champion.id && mainRole && c.roles.includes(mainRole))
+    .map((c) => ({ c, shared: c.tags.filter((t) => champion.tags.includes(t)).length }))
+    .filter(({ shared }) => shared > 0)
+    .sort((a, b) => b.shared - a.shared || collator.compare(a.c.name, b.c.name))
+    .slice(0, limit)
+    .map(({ c }) => c);
+}
 
 export type RoleFilter = 'all' | Role;
 export type SortKey = 'name' | 'difficulty-asc' | 'difficulty-desc';

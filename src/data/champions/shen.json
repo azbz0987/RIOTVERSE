@@ -1,0 +1,186 @@
+{
+  "id": "Shen",
+  "key": "98",
+  "name": "쉔",
+  "title": "황혼의 눈",
+  "roles": [
+    "top"
+  ],
+  "difficulty": 2,
+  "difficultyScore": 4,
+  "tags": [
+    "Tank"
+  ],
+  "lore": "쉔은 '킨코우'라고 하는 아이오니아 비밀결사단의 수장이자, '황혼의 눈'이다. 감정, 편견, 아집에서 벗어나는 자유로운 정신을 유지하려 노력하며, 영적 세계와 현실 세계 사이에서 감정에 흔들리지 않는 공명정대함을 실현하기 위해 그 누구도 걷지 않았던 길을 걷는다. 두 세계 사이의 균형을 맞추는 임무를 맡았기에, 그 균형을 위협하려는 자에게 강철검을 휘두르고 신비한 기운을 사용한다.",
+  "resource": "기력",
+  "info": {
+    "attack": 3,
+    "defense": 9,
+    "magic": 3,
+    "difficulty": 4
+  },
+  "stats": {
+    "hp": 610,
+    "hpperlevel": 99,
+    "mp": 400,
+    "mpperlevel": 0,
+    "movespeed": 340,
+    "armor": 34,
+    "armorperlevel": 4.2,
+    "spellblock": 32,
+    "spellblockperlevel": 2.05,
+    "attackrange": 125,
+    "hpregen": 8.5,
+    "hpregenperlevel": 0.75,
+    "mpregen": 50,
+    "mpregenperlevel": 0,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 64,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 3,
+    "attackspeed": 0.751
+  },
+  "passive": {
+    "name": "기 보호막",
+    "description": "스킬을 사용하면 쉔이 보호막을 얻습니다. 다른 챔피언에게 스킬로 영향을 주면 이 효과의 재사용 대기시간이 감소합니다.",
+    "image": "Shen_Passive.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "황혼 강습",
+      "description": "쉔이 기의 검을 불러들여 공격해 대상의 최대 체력에 비례한 피해를 입힙니다. 기의 검이 적 챔피언과 충돌하면 이 공격이 크게 강화되며, 기의 검에 부딪힌 적들은 쉔으로부터 달아날 때 둔화됩니다.",
+      "cooldown": "8/7.25/6.5/5.75/5",
+      "cost": {
+        "amount": "140/130/120/110/100",
+        "resource": "기력"
+      },
+      "range": "400",
+      "maxRank": 5,
+      "image": "ShenQ.png"
+    },
+    {
+      "slot": "W",
+      "name": "의지의 결계",
+      "description": "쉔이나 기의 검 근처 아군에 대한 공격이 차단됩니다.",
+      "cooldown": "16/14.5/13/11.5/10",
+      "cost": {
+        "amount": "40",
+        "resource": "기력"
+      },
+      "range": "400",
+      "maxRank": 5,
+      "image": "ShenW.png"
+    },
+    {
+      "slot": "E",
+      "name": "그림자 돌진",
+      "description": "쉔이 지정한 방향으로 돌진해, 경로상의 적들을 도발합니다.",
+      "cooldown": "18/16/14/12/10",
+      "cost": {
+        "amount": "150",
+        "resource": "기력"
+      },
+      "range": "600",
+      "maxRank": 5,
+      "image": "ShenE.png"
+    },
+    {
+      "slot": "R",
+      "name": "단결된 의지",
+      "description": "쉔이 공격 받는 아군을 포착하여 해당 위치로 순간 이동하며 아군에게 보호막을 쳐 줍니다.",
+      "cooldown": "200/180/160",
+      "cost": null,
+      "range": "전역",
+      "maxRank": 3,
+      "image": "ShenR.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "98000",
+      "num": 0,
+      "name": "쉔",
+      "hasChromas": false
+    },
+    {
+      "id": "98001",
+      "num": 1,
+      "name": "얼어붙은 쉔",
+      "hasChromas": false
+    },
+    {
+      "id": "98002",
+      "num": 2,
+      "name": "황색자켓 쉔",
+      "hasChromas": false
+    },
+    {
+      "id": "98003",
+      "num": 3,
+      "name": "외과의사 쉔",
+      "hasChromas": true
+    },
+    {
+      "id": "98004",
+      "num": 4,
+      "name": "핏빛달 쉔",
+      "hasChromas": false
+    },
+    {
+      "id": "98005",
+      "num": 5,
+      "name": "무사 쉔",
+      "hasChromas": true
+    },
+    {
+      "id": "98006",
+      "num": 6,
+      "name": "TPA 쉔",
+      "hasChromas": false
+    },
+    {
+      "id": "98015",
+      "num": 15,
+      "name": "펄스 건 쉔",
+      "hasChromas": true
+    },
+    {
+      "id": "98016",
+      "num": 16,
+      "name": "지옥의 쉔",
+      "hasChromas": true
+    },
+    {
+      "id": "98022",
+      "num": 22,
+      "name": "초능력특공대 쉔",
+      "hasChromas": true
+    },
+    {
+      "id": "98040",
+      "num": 40,
+      "name": "칼날폭풍 쉔",
+      "hasChromas": true
+    },
+    {
+      "id": "98049",
+      "num": 49,
+      "name": "재의 수호자 쉔",
+      "hasChromas": true
+    },
+    {
+      "id": "98051",
+      "num": 51,
+      "name": "세 가지 명예 쉔",
+      "hasChromas": false
+    },
+    {
+      "id": "98054",
+      "num": 54,
+      "name": "깨진 언약 쉔",
+      "hasChromas": false
+    }
+  ]
+}

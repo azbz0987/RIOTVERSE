@@ -1,0 +1,142 @@
+{
+  "id": "Viego",
+  "key": "234",
+  "name": "비에고",
+  "title": "몰락한 왕",
+  "roles": [
+    "jungle"
+  ],
+  "difficulty": 2,
+  "difficultyScore": 5,
+  "tags": [
+    "Fighter",
+    "Assassin"
+  ],
+  "lore": "비에고는 오래전 잊힌 왕국의 지배자였다. 천년도 전에, 그는 아내 이졸데를 죽음에서 되찾고자 시도한 끝에 현재 대몰락으로 불리는 마법 재해를 일으켰다. 그 안에서 죽음을 맞은 비에고는 강력한 언데드 망령이 되었으나, 죽은 지 수백 년은 지난 왕비를 향한 집착에 여전히 고통받았다. 이제 비에고는 몰락한 왕으로 군림하여 죽음의 해로윙을 지배한다. 이졸데를 치유할 가망이 있는 것이라면 무엇이든 찾아 룬테라를 뒤지며, 잔혹한 심장의 상처에서 끝없이 쏟아지는 검은 안개로 그 앞길을 가로막는 이를 남김없이 처단한다.",
+  "resource": null,
+  "info": {
+    "attack": 6,
+    "defense": 4,
+    "magic": 2,
+    "difficulty": 5
+  },
+  "stats": {
+    "hp": 630,
+    "hpperlevel": 109,
+    "mp": 10000,
+    "mpperlevel": 0,
+    "movespeed": 345,
+    "armor": 34,
+    "armorperlevel": 4.6,
+    "spellblock": 32,
+    "spellblockperlevel": 2.05,
+    "attackrange": 200,
+    "hpregen": 7,
+    "hpregenperlevel": 0.7,
+    "mpregen": 0,
+    "mpregenperlevel": 0,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 57,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 2.75,
+    "attackspeed": 0.658
+  },
+  "passive": {
+    "name": "군주의 지배",
+    "description": "비에고 앞에서 쓰러지는 적은 망령이 됩니다. 망령을 공격하면 비에고가 일시적으로 죽은 적의 몸을 지배하며 대상 최대 체력의 일부만큼 체력을 회복하고 대상의 기본 스킬과 아이템을 사용할 수 있습니다. 적의 궁극기는 제외되는 대신 자신의 궁극기를 비용 소모 없이 한 번 사용할 수 있습니다.",
+    "image": "Viego_Passive.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "몰락한 왕의 검",
+      "description": "비에고의 유령 칼날이 적중 시 현재 체력에 비례한 추가 피해를 입히고 최근 비에고의 스킬에 적중당한 적들을 두 번 공격하여 체력을 훔칩니다.\n\n비에고는 이 스킬을 사용해 양손검을 찔러 전방의 적을 꿰뚫을 수 있습니다.",
+      "cooldown": "5/4.5/4/3.5/3",
+      "cost": null,
+      "range": "600",
+      "maxRank": 5,
+      "image": "ViegoQ.png"
+    },
+    {
+      "slot": "W",
+      "name": "망령의 나락",
+      "description": "비에고가 충전한 다음 전방으로 돌진하여 응축된 검은 안개 구체를 발사하고 처음으로 적중한 적을 기절시킵니다.",
+      "cooldown": "8",
+      "cost": null,
+      "range": "400",
+      "maxRank": 5,
+      "image": "ViegoW.png"
+    },
+    {
+      "slot": "E",
+      "name": "안개의 길",
+      "description": "비에고가 명령을 내려 검은 안개가 지형을 맴돕니다. 비에고가 망령이 되어 안개 속에 숨고 위장 효과, 이동 속도, 공격 속도를 얻습니다.",
+      "cooldown": "14/12/10/8/6",
+      "cost": null,
+      "range": "750",
+      "maxRank": 5,
+      "image": "ViegoE.png"
+    },
+    {
+      "slot": "R",
+      "name": "심장 파괴자",
+      "description": "비에고가 근처로 순간이동하여 적 챔피언에게 다다르면 심장을 공격하고 파괴적인 충격파를 일으켜 대상 주변의 적을 밀어냅니다.",
+      "cooldown": "120/100/80",
+      "cost": null,
+      "range": "500",
+      "maxRank": 3,
+      "image": "ViegoR.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "234000",
+      "num": 0,
+      "name": "비에고",
+      "hasChromas": false
+    },
+    {
+      "id": "234001",
+      "num": 1,
+      "name": "새해 야수 비에고",
+      "hasChromas": true
+    },
+    {
+      "id": "234010",
+      "num": 10,
+      "name": "펜타킬의 불협화음 비에고",
+      "hasChromas": false
+    },
+    {
+      "id": "234019",
+      "num": 19,
+      "name": "EDG 비에고",
+      "hasChromas": false
+    },
+    {
+      "id": "234021",
+      "num": 21,
+      "name": "왕 비에고",
+      "hasChromas": false
+    },
+    {
+      "id": "234030",
+      "num": 30,
+      "name": "소울 파이터 비에고",
+      "hasChromas": false
+    },
+    {
+      "id": "234037",
+      "num": 37,
+      "name": "2024 월드 챔피언십 비에고",
+      "hasChromas": false
+    },
+    {
+      "id": "234043",
+      "num": 43,
+      "name": "망령의 지배자 비에고",
+      "hasChromas": false
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "Belveth",
+  "key": "200",
+  "name": "벨베스",
+  "title": "공허의 여제",
+  "roles": [
+    "jungle"
+  ],
+  "difficulty": 3,
+  "difficultyScore": 10,
+  "tags": [
+    "Fighter"
+  ],
+  "lore": "잡아먹힌 도시를 재료로 만들어진 사악한 여제 벨베스는 룬테라의 종말이자, 자신이 만든 끔찍한 현실의 시작이기도 하다. 그녀는 지상 세계의 바뀐 역사와 지식, 기억의 시대에 힘입어 새로운 경험과 감정에 대한 갈망을 채우고, 마주치는 모든 것을 집어삼킨다. 하지만 하나의 세계만으로 굶주림을 채우지 못한 벨베스는 공허의 옛 주인들에게 눈을 돌린다...",
+  "resource": null,
+  "info": {
+    "attack": 4,
+    "defense": 2,
+    "magic": 7,
+    "difficulty": 10
+  },
+  "stats": {
+    "hp": 580,
+    "hpperlevel": 105,
+    "mp": 45,
+    "mpperlevel": 0,
+    "movespeed": 340,
+    "armor": 28,
+    "armorperlevel": 5,
+    "spellblock": 32,
+    "spellblockperlevel": 2.05,
+    "attackrange": 150,
+    "hpregen": 6,
+    "hpregenperlevel": 0.6,
+    "mpregen": 0,
+    "mpregenperlevel": 0,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 55,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 0,
+    "attackspeed": 0.67
+  },
+  "passive": {
+    "name": "연보랏빛 죽음 ",
+    "description": "벨베스가 대형 미니언과 몬스터 및 챔피언 처치에 관여한 후 공격 속도 영구 중첩을 얻습니다. 또한 스킬을 사용한 후 일시적인 추가 공격 속도를 얻습니다.",
+    "image": "Belveth_Passive.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "공허 쇄도",
+      "description": "벨베스가 선택한 방향으로 돌진해 경로상의 모든 적에게 피해를 입힙니다.",
+      "cooldown": "4/3.25/2.5/1.75/1",
+      "cost": null,
+      "range": "450",
+      "maxRank": 5,
+      "image": "BelvethQ.png"
+    },
+    {
+      "slot": "W",
+      "name": "위와 아래",
+      "description": "벨베스가 지면에 꼬리를 내리쳐 적에게 피해를 입히며 공중으로 띄워 올리고 둔화시킵니다.",
+      "cooldown": "12/11/10/9/8",
+      "cost": null,
+      "range": "715",
+      "maxRank": 5,
+      "image": "BelvethW.png"
+    },
+    {
+      "slot": "E",
+      "name": "여제의 소용돌이",
+      "description": "벨베스가 제자리에 가만히 서서 정신을 집중하며 가장 체력이 낮은 적을 노리고 생명력 흡수와 피해량 감소 효과를 부여하는 칼바람 소용돌이를 일으킵니다.",
+      "cooldown": "24/21/18/15/12",
+      "cost": null,
+      "range": "500",
+      "maxRank": 5,
+      "image": "BelvethE.png"
+    },
+    {
+      "slot": "R",
+      "name": "끝없는 연회",
+      "description": "벨베스가 공허 산호 잔해를 소모해 본모습으로 변신하며 최대 체력, 공격 사거리, 공격 속도가 증가합니다. 공허 에픽 몬스터의 공허 산호 잔해를 소모하면 공허 빨판상어를 소환할 힘이 생깁니다.",
+      "cooldown": "1",
+      "cost": null,
+      "range": "450",
+      "maxRank": 3,
+      "image": "BelvethR.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "200000",
+      "num": 0,
+      "name": "벨베스",
+      "hasChromas": false
+    },
+    {
+      "id": "200001",
+      "num": 1,
+      "name": "중간보스 벨베스",
+      "hasChromas": true
+    },
+    {
+      "id": "200010",
+      "num": 10,
+      "name": "우주 여제 벨베스",
+      "hasChromas": true
+    },
+    {
+      "id": "200019",
+      "num": 19,
+      "name": "태고족 벨베스",
+      "hasChromas": true
+    },
+    {
+      "id": "200029",
+      "num": 29,
+      "name": "요정 왕국 벨베스",
+      "hasChromas": true
+    }
+  ]
+}

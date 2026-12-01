@@ -1,0 +1,178 @@
+{
+  "id": "Corki",
+  "key": "42",
+  "name": "코르키",
+  "title": "대담한 폭격수",
+  "roles": [
+    "mid"
+  ],
+  "difficulty": 2,
+  "difficultyScore": 6,
+  "tags": [
+    "Marksman",
+    "Mage"
+  ],
+  "lore": "요들 비행기 조종사 코르키는 다른 어떤 것보다 좋아하는 두 가지가 있다. 바로 비행과 멋들어진 콧수염이다. 좋아하는 순서대로 나열한 것은 아니지만. 코르키는 밴들 시티를 떠난 후 필트오버에 정착하며 찾아낸 경이로운 비행기와 사랑에 빠졌다. 코르키는 비행장치를 개발하기 위해 혼신의 노력을 쏟았고, 시끄러운 뱀 편대라 불리는 베테랑 공군 정예 부대를 이끌게 되었다. 포화 속에서도 평정심을 잃지 않으며 제2의 고향의 창공을 누비는 코르키에게 마음껏 미사일 포화를 퍼부어 해결하지 못했던 문제는 하나도 없다.",
+  "resource": "마나",
+  "info": {
+    "attack": 8,
+    "defense": 3,
+    "magic": 6,
+    "difficulty": 6
+  },
+  "stats": {
+    "hp": 610,
+    "hpperlevel": 100,
+    "mp": 350,
+    "mpperlevel": 40,
+    "movespeed": 325,
+    "armor": 27,
+    "armorperlevel": 4.5,
+    "spellblock": 33,
+    "spellblockperlevel": 1.1,
+    "attackrange": 550,
+    "hpregen": 5.5,
+    "hpregenperlevel": 0.55,
+    "mpregen": 7.4,
+    "mpregenperlevel": 0.7,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 52,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 2.8,
+    "attackspeed": 0.644
+  },
+  "passive": {
+    "name": "마법공학 탄약",
+    "description": "코르키의 기본 공격 피해량의 일부가 추가 고정 피해로 전환됩니다.",
+    "image": "Corki_RapidReload.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "인광탄",
+      "description": "코르키가 지정한 위치에 인광탄을 던져, 해당 지역 안의 적들에게 마법 피해를 입힙니다. 또한, 이 공격은 지속시간 동안 해당 지역의 유닛들을 드러내 줍니다.",
+      "cooldown": "9/8.5/8/7.5/7",
+      "cost": {
+        "amount": "60/65/70/75/80",
+        "resource": "마나"
+      },
+      "range": "825",
+      "maxRank": 5,
+      "image": "PhosphorusBomb.png"
+    },
+    {
+      "slot": "W",
+      "name": "발키리",
+      "description": "코르키가 목표 위치로 비행하며 폭탄을 투하하여 불타는 흔적을 남겨, 그 안에 있는 적에게 피해를 입힙니다.",
+      "cooldown": "20/18/16/14/12",
+      "cost": {
+        "amount": "80/85/90/95/100",
+        "resource": "마나"
+      },
+      "range": "600",
+      "maxRank": 5,
+      "image": "CarpetBomb.png"
+    },
+    {
+      "slot": "E",
+      "name": "개틀링 건",
+      "description": "코르키가 정면에 원뿔 형태로 개틀링 건을 발사하여 적의 방어력과 마법 저항력을 낮추고 피해를 입힙니다.",
+      "cooldown": "12",
+      "cost": {
+        "amount": "50/55/60/65/70",
+        "resource": "마나"
+      },
+      "range": "600",
+      "maxRank": 5,
+      "image": "GGun.png"
+    },
+    {
+      "slot": "R",
+      "name": "미사일 폭격",
+      "description": "코르키가 목표 지점에 충돌 시 폭발하는 미사일을 발사하여 해당 지역에 있는 적들에게 피해를 입힙니다. 코르키는 시간이 지날수록 미사일을 저장하여 최대치까지 장전해 둘 수 있습니다. 3번째 발사하는 미사일은 '큰 놈'으로, 추가 피해를 입힙니다.",
+      "cooldown": "2",
+      "cost": {
+        "amount": "35",
+        "resource": "마나"
+      },
+      "range": "1225",
+      "maxRank": 3,
+      "image": "MissileBarrage.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "42000",
+      "num": 0,
+      "name": "코르키",
+      "hasChromas": false
+    },
+    {
+      "id": "42001",
+      "num": 1,
+      "name": "UFO 코르키",
+      "hasChromas": false
+    },
+    {
+      "id": "42002",
+      "num": 2,
+      "name": "얼음 썰매 코르키",
+      "hasChromas": false
+    },
+    {
+      "id": "42003",
+      "num": 3,
+      "name": "붉은 남작 코르키",
+      "hasChromas": false
+    },
+    {
+      "id": "42004",
+      "num": 4,
+      "name": "스피드광 코르키",
+      "hasChromas": false
+    },
+    {
+      "id": "42005",
+      "num": 5,
+      "name": "우르프 라이더 코르키",
+      "hasChromas": false
+    },
+    {
+      "id": "42006",
+      "num": 6,
+      "name": "불꽃놀이 코르키",
+      "hasChromas": true
+    },
+    {
+      "id": "42007",
+      "num": 7,
+      "name": "Fnatic 코르키",
+      "hasChromas": false
+    },
+    {
+      "id": "42008",
+      "num": 8,
+      "name": "아케이드 코르키",
+      "hasChromas": true
+    },
+    {
+      "id": "42018",
+      "num": 18,
+      "name": "웰시 코르키",
+      "hasChromas": true
+    },
+    {
+      "id": "42026",
+      "num": 26,
+      "name": "우주비행사 코르키",
+      "hasChromas": true
+    },
+    {
+      "id": "42036",
+      "num": 36,
+      "name": "블록 장난감 코르키",
+      "hasChromas": true
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "id": "Kennen",
+  "key": "85",
+  "name": "케넨",
+  "title": "폭풍의 심장",
+  "roles": [
+    "top"
+  ],
+  "difficulty": 2,
+  "difficultyScore": 4,
+  "tags": [
+    "Mage"
+  ],
+  "lore": "케넨은 아이오니아의 균형을 수호하는 번개같이 빠른 집행자이기도 하지만, 킨코우 결사단에서 유일한 요들이기도 하다. 작고 복실복실한 외모와는 달리 케넨은 수리검으로 일으키는 소용돌이 폭풍과 끝없는 열정으로 그 어떤 위협도 극복할 준비가 되어있다. 케넨은 사부인 쉔과 함께 영적인 영역을 순찰하며 엄청난 번개의 힘으로 적을 쓰러뜨린다.",
+  "resource": "기력",
+  "info": {
+    "attack": 6,
+    "defense": 4,
+    "magic": 7,
+    "difficulty": 4
+  },
+  "stats": {
+    "hp": 580,
+    "hpperlevel": 98,
+    "mp": 200,
+    "mpperlevel": 0,
+    "movespeed": 335,
+    "armor": 29,
+    "armorperlevel": 4.95,
+    "spellblock": 30,
+    "spellblockperlevel": 1.3,
+    "attackrange": 550,
+    "hpregen": 5.5,
+    "hpregenperlevel": 0.65,
+    "mpregen": 50,
+    "mpregenperlevel": 0,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 48,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 3.4,
+    "attackspeed": 0.625
+  },
+  "passive": {
+    "name": "폭풍의 표식",
+    "description": "케넨의 스킬에 3번 적중당한 적은 기절합니다.",
+    "image": "Kennen_Passive.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "천둥의 표창",
+      "description": "케넨이 빠르게 날아가는 수리검을 날려 맞은 대상에게 피해를 입히고 폭풍의 표식을 남깁니다.",
+      "cooldown": "7/6.25/5.5/4.75/4",
+      "cost": {
+        "amount": "60/55/50/45/40",
+        "resource": "기력"
+      },
+      "range": "950",
+      "maxRank": 5,
+      "image": "KennenShurikenHurlMissile1.png"
+    },
+    {
+      "slot": "W",
+      "name": "전류 방출",
+      "description": "케넨이 기본 공격을 몇 번 하면 힘을 충전하여 다음 기본 공격 대상에게 폭풍의 표식을 남깁니다. 스킬 활성화시 이미 표식이 있는 대상에게 피해를 주며 또 다른 폭풍의 표식을 남길 수 있습니다.",
+      "cooldown": "13/11.25/9.5/7.75/6",
+      "cost": {
+        "amount": "40",
+        "resource": "기력"
+      },
+      "range": "725",
+      "maxRank": 5,
+      "image": "KennenBringTheLight.png"
+    },
+    {
+      "slot": "E",
+      "name": "번개 질주",
+      "description": "케넨이 번개로 변신하여 유닛을 뚫고 지나가며 폭풍의 표식을 남깁니다. 번개로 변신하면 이동 속도가 증가하며, 원래 모습으로 돌아오면 공격 속도가 증가합니다.",
+      "cooldown": "10/9/8/7/6",
+      "cost": {
+        "amount": "80",
+        "resource": "기력"
+      },
+      "range": "170",
+      "maxRank": 5,
+      "image": "KennenLightningRush.png"
+    },
+    {
+      "slot": "R",
+      "name": "날카로운 소용돌이",
+      "description": "케넨이 번개의 폭풍을 소환하여 근처 적 챔피언을 공격하고 마법 피해를 입힙니다.",
+      "cooldown": "120",
+      "cost": null,
+      "range": "550",
+      "maxRank": 3,
+      "image": "KennenShurikenStorm.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "85000",
+      "num": 0,
+      "name": "케넨",
+      "hasChromas": false
+    },
+    {
+      "id": "85001",
+      "num": 1,
+      "name": "무시무시한 케넨",
+      "hasChromas": false
+    },
+    {
+      "id": "85002",
+      "num": 2,
+      "name": "늪지의 은둔자 케넨",
+      "hasChromas": false
+    },
+    {
+      "id": "85003",
+      "num": 3,
+      "name": "공수도 케넨",
+      "hasChromas": false
+    },
+    {
+      "id": "85004",
+      "num": 4,
+      "name": "의사선생님 케넨",
+      "hasChromas": true
+    },
+    {
+      "id": "85005",
+      "num": 5,
+      "name": "설원 특공대 케넨",
+      "hasChromas": false
+    },
+    {
+      "id": "85006",
+      "num": 6,
+      "name": "핏빛달 케넨",
+      "hasChromas": false
+    },
+    {
+      "id": "85007",
+      "num": 7,
+      "name": "백만볼트 케넨",
+      "hasChromas": false
+    },
+    {
+      "id": "85008",
+      "num": 8,
+      "name": "지옥의 케넨",
+      "hasChromas": true
+    },
+    {
+      "id": "85023",
+      "num": 23,
+      "name": "DWG 케넨",
+      "hasChromas": true
+    },
+    {
+      "id": "85025",
+      "num": 25,
+      "name": "우주비행사 케넨",
+      "hasChromas": true
+    }
+  ]
+}

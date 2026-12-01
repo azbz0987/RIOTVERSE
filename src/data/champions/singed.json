@@ -1,0 +1,181 @@
+{
+  "id": "Singed",
+  "key": "27",
+  "name": "신지드",
+  "title": "미친 화학자",
+  "roles": [
+    "top"
+  ],
+  "difficulty": 2,
+  "difficultyScore": 5,
+  "tags": [
+    "Tank",
+    "Mage"
+  ],
+  "lore": "뛰어나지만 도의를 모르는 화학자 신지드의 실험은 가장 극악무도한 범죄자조차 역겨워할 정도다. 최고 입찰자에게 자신의 기술을 팔아넘기는 그는 자신이 만든 유독한 혼합물이 어떻게 쓰이든 거의 신경 쓰지 않으며 그로 인한 혼돈마저 하나의 실험으로 여긴다. 신지드의 가장 악명 높은 작품 '시머' 덕분에 화공 남작들이 자운을 제멋대로 주무를 수 있게 됐지만, 광기에 사로잡힌 신지드는 늘 새로운 것을 연구하며 그때마다 이전보다 더 끔찍한 실험을 진행한다...",
+  "resource": "마나",
+  "info": {
+    "attack": 4,
+    "defense": 8,
+    "magic": 7,
+    "difficulty": 5
+  },
+  "stats": {
+    "hp": 650,
+    "hpperlevel": 96,
+    "mp": 330,
+    "mpperlevel": 45,
+    "movespeed": 345,
+    "armor": 34,
+    "armorperlevel": 4.2,
+    "spellblock": 32,
+    "spellblockperlevel": 2.05,
+    "attackrange": 125,
+    "hpregen": 9.5,
+    "hpregenperlevel": 0.55,
+    "mpregen": 7.5,
+    "mpregenperlevel": 0.55,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 63,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 1.9,
+    "attackspeed": 0.7
+  },
+  "passive": {
+    "name": "독성 급류",
+    "description": "신지드가 근처 챔피언을 회피하며 일시적으로 이동 속도가 증가합니다.",
+    "image": "Singed_Passive.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "맹독의 자취",
+      "description": "신지드 뒤로 독구름을 남겨 구름에 들어가는 적에게 피해를 입힙니다.",
+      "cooldown": null,
+      "cost": null,
+      "range": "20",
+      "maxRank": 5,
+      "image": "PoisonTrail.png"
+    },
+    {
+      "slot": "W",
+      "name": "초강력 접착제",
+      "description": "초강력 접착제가 든 시험관을 바닥에 던져 그 위를 지나가는 적을 둔화시키고 이동 스킬을 사용할 수 없게 합니다.",
+      "cooldown": "17/16/15/14/13",
+      "cost": {
+        "amount": "60/70/80/90/100",
+        "resource": "마나"
+      },
+      "range": "1000",
+      "maxRank": 5,
+      "image": "MegaAdhesive.png"
+    },
+    {
+      "slot": "E",
+      "name": "던져넘기기",
+      "description": "적을 신지드 뒤편으로 높이 던지며 피해를 줍니다. 신지드가 뒤로 던진 대상이 초강력 접착제 위에 착지하면 속박 효과가 적용됩니다.",
+      "cooldown": "10/9.5/9/8.5/8",
+      "cost": {
+        "amount": "60/70/80/90/100",
+        "resource": "마나"
+      },
+      "range": "125",
+      "maxRank": 5,
+      "image": "Fling.png"
+    },
+    {
+      "slot": "R",
+      "name": "광기의 물약",
+      "description": "신지드가 조합된 화학 물질을 마시고 향상된 전투 능력을 얻으며 맹독의 자취로 고통스러운 상처를 남깁니다.",
+      "cooldown": "100",
+      "cost": {
+        "amount": "100",
+        "resource": "마나"
+      },
+      "range": "20",
+      "maxRank": 3,
+      "image": "InsanityPotion.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "27000",
+      "num": 0,
+      "name": "신지드",
+      "hasChromas": false
+    },
+    {
+      "id": "27001",
+      "num": 1,
+      "name": "라이엇 전경 신지드",
+      "hasChromas": false
+    },
+    {
+      "id": "27002",
+      "num": 2,
+      "name": "마법공학 신지드",
+      "hasChromas": false
+    },
+    {
+      "id": "27003",
+      "num": 3,
+      "name": "서퍼 신지드",
+      "hasChromas": false
+    },
+    {
+      "id": "27004",
+      "num": 4,
+      "name": "미친 과학자 신지드",
+      "hasChromas": false
+    },
+    {
+      "id": "27005",
+      "num": 5,
+      "name": "강화형 신지드",
+      "hasChromas": false
+    },
+    {
+      "id": "27006",
+      "num": 6,
+      "name": "눈싸움 달인 신지드",
+      "hasChromas": false
+    },
+    {
+      "id": "27007",
+      "num": 7,
+      "name": "삼성 화이트 신지드",
+      "hasChromas": false
+    },
+    {
+      "id": "27008",
+      "num": 8,
+      "name": "암흑의 무법자 신지드",
+      "hasChromas": false
+    },
+    {
+      "id": "27009",
+      "num": 9,
+      "name": "벌 수호자 신지드",
+      "hasChromas": false
+    },
+    {
+      "id": "27010",
+      "num": 10,
+      "name": "저항군 신지드",
+      "hasChromas": true
+    },
+    {
+      "id": "27019",
+      "num": 19,
+      "name": "우주비행사 신지드",
+      "hasChromas": true
+    },
+    {
+      "id": "27028",
+      "num": 28,
+      "name": "아케인 시머 실험실 신지드",
+      "hasChromas": false
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "id": "Gragas",
+  "key": "79",
+  "name": "그라가스",
+  "title": "술취한 난동꾼",
+  "roles": [
+    "jungle",
+    "top"
+  ],
+  "difficulty": 2,
+  "difficultyScore": 5,
+  "tags": [
+    "Fighter",
+    "Mage"
+  ],
+  "lore": "그라가스는 몸집이 크고 소란스러워서 한 번 보면 잊기 힘든 쾌활한 주조가로, 언제나 모두의 기운을 북돋울 새로운 방법을 찾고 있습니다. 그라가스가 어디서 왔는지는 아무도 모르지만, 프렐요드의 때 묻지 않은 불모지를 뒤지며 희귀한 재료를 찾아 완벽한 최신 혼합물을 만듭니다. 그라가스는 완고하고, 충동적이며, 소동을 일으키는 것으로 유명한데, 그 소동은 밤샘 파티와 엄청난 기물 파손으로 이어지곤 합니다. 그라가스를 보게 된다면 곧 즐거움, 그리고 파괴가 잇따를 것이라고 생각해도 좋습니다.",
+  "resource": "마나",
+  "info": {
+    "attack": 4,
+    "defense": 7,
+    "magic": 6,
+    "difficulty": 5
+  },
+  "stats": {
+    "hp": 640,
+    "hpperlevel": 115,
+    "mp": 400,
+    "mpperlevel": 47,
+    "movespeed": 330,
+    "armor": 38,
+    "armorperlevel": 5,
+    "spellblock": 32,
+    "spellblockperlevel": 2.05,
+    "attackrange": 125,
+    "hpregen": 5.5,
+    "hpregenperlevel": 0.5,
+    "mpregen": 6,
+    "mpregenperlevel": 0.8,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 64,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 2.05,
+    "attackspeed": 0.675
+  },
+  "passive": {
+    "name": "서비스 시간",
+    "description": "그라가스가 스킬을 사용하면 주기적으로 체력을 회복합니다.",
+    "image": "GragasPassiveHeal.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "술통 굴리기",
+      "description": "그라가스가 술통을 굴려 폭발시킵니다. 술통은 4초 뒤 자동으로 폭발하며 스킬을 다시 사용하여 직접 폭발시킬 수도 있습니다. 술통이 오래 남아 있을수록 위력이 증가하며, 폭발에 맞은 적은 둔화됩니다.",
+      "cooldown": "10/9/8/7/6",
+      "cost": {
+        "amount": "80",
+        "resource": "마나"
+      },
+      "range": "850",
+      "maxRank": 5,
+      "image": "GragasQ.png"
+    },
+    {
+      "slot": "W",
+      "name": "취중 분노",
+      "description": "그라가스가 1초 동안 가장 최근에 주조한 술을 맛봅니다. 술을 맛본 그라가스는 요란하고 난폭해져 받는 피해가 줄어들고 다음번 기본 공격 시 근처의 모든 대상에게 추가 마법 피해를 입힙니다.",
+      "cooldown": "5",
+      "cost": {
+        "amount": "30",
+        "resource": "마나"
+      },
+      "range": "20",
+      "maxRank": 5,
+      "image": "GragasW.png"
+    },
+    {
+      "slot": "E",
+      "name": "몸통 박치기",
+      "description": "그라가스가 지정한 위치로 몸을 날려 가장 먼저 부딪히는 적과 그 주변의 다른 적 유닛에게 피해를 주며 기절시킵니다.",
+      "cooldown": "14/13.5/13/12.5/12",
+      "cost": {
+        "amount": "50",
+        "resource": "마나"
+      },
+      "range": "600",
+      "maxRank": 5,
+      "image": "GragasE.png"
+    },
+    {
+      "slot": "R",
+      "name": "술통 폭발",
+      "description": "그라가스가 술통을 지정한 위치에 던져, 폭발 반경 내의 적들에게 피해를 입히고 멀리 밀어냅니다.",
+      "cooldown": "100/85/70",
+      "cost": {
+        "amount": "100",
+        "resource": "마나"
+      },
+      "range": "1000",
+      "maxRank": 3,
+      "image": "GragasR.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "79000",
+      "num": 0,
+      "name": "그라가스",
+      "hasChromas": false
+    },
+    {
+      "id": "79001",
+      "num": 1,
+      "name": "스쿠버 그라가스",
+      "hasChromas": false
+    },
+    {
+      "id": "79002",
+      "num": 2,
+      "name": "촌뜨기 농부 그라가스",
+      "hasChromas": false
+    },
+    {
+      "id": "79003",
+      "num": 3,
+      "name": "산타 그라가스",
+      "hasChromas": false
+    },
+    {
+      "id": "79004",
+      "num": 4,
+      "name": "멋쟁이 그라가스",
+      "hasChromas": false
+    },
+    {
+      "id": "79005",
+      "num": 5,
+      "name": "파괴단 그라가스",
+      "hasChromas": false
+    },
+    {
+      "id": "79006",
+      "num": 6,
+      "name": "옥토버페스트 그라가스",
+      "hasChromas": false
+    },
+    {
+      "id": "79007",
+      "num": 7,
+      "name": "축구광 그라가스",
+      "hasChromas": false
+    },
+    {
+      "id": "79008",
+      "num": 8,
+      "name": "Fnatic 그라가스",
+      "hasChromas": false
+    },
+    {
+      "id": "79009",
+      "num": 9,
+      "name": "술통 파괴자 그라가스",
+      "hasChromas": false
+    },
+    {
+      "id": "79010",
+      "num": 10,
+      "name": "설원 특공대 그라가스",
+      "hasChromas": false
+    },
+    {
+      "id": "79011",
+      "num": 11,
+      "name": "심판자 그라가스",
+      "hasChromas": true
+    },
+    {
+      "id": "79020",
+      "num": 20,
+      "name": "우주 그루브 그라가스",
+      "hasChromas": true
+    },
+    {
+      "id": "79029",
+      "num": 29,
+      "name": "하이 눈 그라가스",
+      "hasChromas": true
+    },
+    {
+      "id": "79039",
+      "num": 39,
+      "name": "음악 팬 그라가스",
+      "hasChromas": true
+    }
+  ]
+}

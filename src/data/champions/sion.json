@@ -1,0 +1,178 @@
+{
+  "id": "Sion",
+  "key": "14",
+  "name": "사이온",
+  "title": "언데드 학살병기",
+  "roles": [
+    "top"
+  ],
+  "difficulty": 2,
+  "difficultyScore": 5,
+  "tags": [
+    "Tank",
+    "Fighter"
+  ],
+  "lore": "과거 사이온은 데마시아 왕을 맨손으로 목 졸라 살해한 전공으로 녹서스에서 존경을 받았다. 이후에는 지나간 시대의 전쟁 영웅으로 잊혀질 뻔했으나, 죽은 후에 부활하여 다시금 녹서스에 충성을 다하게 되었다. 부활한 사이온은 썩어버린 육체에 조악한 방어구를 고정시켜 걸치고, 자신의 앞을 가로막는 자라면 충성 여부에 상관없이 닥치는 대로 학살했다. 죽기 전의 인간성이 더 이상 남아 있지 않은 것이었다. 하지만 그렇게 앞뒤 재지 않고 무작정 전장으로 뛰어들면서도, 사이온이 휘두르는 도끼날에는 진정한 자아를 기억해 내고 싶다는 열망이 숨어 있다.",
+  "resource": "마나",
+  "info": {
+    "attack": 5,
+    "defense": 9,
+    "magic": 3,
+    "difficulty": 5
+  },
+  "stats": {
+    "hp": 655,
+    "hpperlevel": 95,
+    "mp": 400,
+    "mpperlevel": 52,
+    "movespeed": 345,
+    "armor": 36,
+    "armorperlevel": 4.2,
+    "spellblock": 32,
+    "spellblockperlevel": 2.05,
+    "attackrange": 175,
+    "hpregen": 9,
+    "hpregenperlevel": 0.8,
+    "mpregen": 8,
+    "mpregenperlevel": 0.6,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 68,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 1.3,
+    "attackspeed": 0.679
+  },
+  "passive": {
+    "name": "영광스러운 죽음",
+    "description": "사이온은 사망한 이후 잠시 되살아나지만 체력이 급속히 떨어집니다. 이 동안 사이온은 매우 빠르게 공격하며 체력을 회복합니다. 공격 적중 시 대상 최대 체력에 비례해 추가 피해를 입힙니다.",
+    "image": "Sion_Passive1.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "대량 학살 강타",
+      "description": "사이온이 강력한 한 방을 충전하여 전방의 적들에게 피해를 입힙니다. 충분한 시간 동안 충전하면, 이 타격에 맞은 적들을 공중으로 띄우고 기절시킵니다.",
+      "cooldown": "10/9/8/7/6",
+      "cost": {
+        "amount": "45",
+        "resource": "마나"
+      },
+      "range": "10000",
+      "maxRank": 5,
+      "image": "SionQ.png"
+    },
+    {
+      "slot": "W",
+      "name": "영혼의 용광로",
+      "description": "사이온이 자기 자신에게 보호막을 씌우고 3초 후에 재시전하면 주변 적들에게 마법 피해를 입힙니다.",
+      "cooldown": "15/14/13/12/11",
+      "cost": {
+        "amount": "75/80/85/90/95",
+        "resource": "마나"
+      },
+      "range": "500",
+      "maxRank": 5,
+      "image": "SionW.png"
+    },
+    {
+      "slot": "E",
+      "name": "학살자의 포효",
+      "description": "사이온이 단거리 충격파를 발사해 첫 번째로 맞는 적에게 피해를 입히고 속도를 늦추며, 방어력을 낮춥니다. 충격파가 미니언이나 몬스터를 맞히면 뒤로 밀려나며 피해를 입고 둔화되며 관통하는 모든 적의 방어력을 낮춥니다.",
+      "cooldown": "12/11/10/9/8",
+      "cost": {
+        "amount": "35/40/45/50/55",
+        "resource": "마나"
+      },
+      "range": "800",
+      "maxRank": 5,
+      "image": "SionE.png"
+    },
+    {
+      "slot": "R",
+      "name": "멈출 수 없는 맹공",
+      "description": "사이온이 한 방향으로 돌진하며 점차 속도가 상승합니다. 돌진 방향은 마우스 커서 위치로 약간 조종할 수 있습니다. 적과 충돌하면 돌진한 거리에 비례하여 피해를 입히고 띄워올립니다.",
+      "cooldown": "140/100/60",
+      "cost": {
+        "amount": "100",
+        "resource": "마나"
+      },
+      "range": "7500",
+      "maxRank": 3,
+      "image": "SionR.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "14000",
+      "num": 0,
+      "name": "사이온",
+      "hasChromas": false
+    },
+    {
+      "id": "14001",
+      "num": 1,
+      "name": "마법공학 사이온",
+      "hasChromas": false
+    },
+    {
+      "id": "14002",
+      "num": 2,
+      "name": "야만전사 사이온",
+      "hasChromas": false
+    },
+    {
+      "id": "14003",
+      "num": 3,
+      "name": "나무꾼 사이온",
+      "hasChromas": false
+    },
+    {
+      "id": "14004",
+      "num": 4,
+      "name": "전쟁광 사이온",
+      "hasChromas": false
+    },
+    {
+      "id": "14005",
+      "num": 5,
+      "name": "메카 제로 사이온",
+      "hasChromas": true
+    },
+    {
+      "id": "14014",
+      "num": 14,
+      "name": "파괴의 신 사이온",
+      "hasChromas": true
+    },
+    {
+      "id": "14022",
+      "num": 22,
+      "name": "어둠서리 사이온",
+      "hasChromas": true
+    },
+    {
+      "id": "14030",
+      "num": 30,
+      "name": "하이 눈 사이온",
+      "hasChromas": true
+    },
+    {
+      "id": "14040",
+      "num": 40,
+      "name": "우주 성기사 사이온",
+      "hasChromas": true
+    },
+    {
+      "id": "14049",
+      "num": 49,
+      "name": "장대한 심판 사이온",
+      "hasChromas": false
+    },
+    {
+      "id": "14050",
+      "num": 50,
+      "name": "피자 셰프 사이온",
+      "hasChromas": true
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "id": "Yasuo",
+  "key": "157",
+  "name": "야스오",
+  "title": "용서받지 못한 자",
+  "roles": [
+    "mid",
+    "top"
+  ],
+  "difficulty": 3,
+  "difficultyScore": 10,
+  "tags": [
+    "Fighter",
+    "Assassin"
+  ],
+  "lore": "굳은 결의를 품은 아이오니아의 검객 야스오는 날렵한 검술과 바람을 자유로이 다루는 능력으로 적을 쓰러뜨린다. 젊은 시절, 자부심으로 가득 찼던 야스오는 스승을 살해한 누명을 쓰게 되고, 결백을 증명할 길이 없는 상황에서 급기야는 자신을 보호하기 위해 친형까지 죽음으로 이끌게 된다. 스승을 살해한 진범이 결국 밝혀졌지만, 지금도 야스오는 자신의 검을 인도하는 바람에만 의존한 채 고향 아이오니아를 배회하고 있다. 과거의 자신을 아직 용서하지 못한 채로.",
+  "resource": "기류",
+  "info": {
+    "attack": 8,
+    "defense": 4,
+    "magic": 4,
+    "difficulty": 10
+  },
+  "stats": {
+    "hp": 590,
+    "hpperlevel": 110,
+    "mp": 100,
+    "mpperlevel": 0,
+    "movespeed": 345,
+    "armor": 32,
+    "armorperlevel": 4.6,
+    "spellblock": 32,
+    "spellblockperlevel": 2.05,
+    "attackrange": 175,
+    "hpregen": 6.5,
+    "hpregenperlevel": 0.9,
+    "mpregen": 0,
+    "mpregenperlevel": 0,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 60,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 3.5,
+    "attackspeed": 0.697
+  },
+  "passive": {
+    "name": "낭인의 길",
+    "description": "야스오의 치명타 확률이 증가합니다. 또한, 야스오는 이동할 때마다 보호막이 충전되며, 챔피언이나 몬스터로부터 피해를 입으면 보호막이 발동됩니다.",
+    "image": "Yasuo_Passive.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "강철 폭풍",
+      "description": "전방으로 내질러 일직선 상의 모든 적에게 피해를 입힙니다.\n\n적중 시, 몇 초간 폭풍 구름 효과가 1회 중첩됩니다. 2회 중첩되면 강철 폭풍 스킬이 회오리바람을 발사하여 공중으로 띄워올립니다.\n\n강철 폭풍은 기본 공격으로 간주되어 같은 효과가 적용됩니다.",
+      "cooldown": "4",
+      "cost": null,
+      "range": "475",
+      "maxRank": 5,
+      "image": "YasuoQ1Wrapper.png"
+    },
+    {
+      "slot": "W",
+      "name": "바람 장막",
+      "description": "4초간 모든 적의 투사체를 막아주는 움직이는 벽을 생성합니다.",
+      "cooldown": "25/23/21/19/17",
+      "cost": null,
+      "range": "400",
+      "maxRank": 5,
+      "image": "YasuoW.png"
+    },
+    {
+      "slot": "E",
+      "name": "질풍검",
+      "description": "대상 적을 뚫고 돌진하여 마법 피해를 입힙니다. 이후 사용할 때마다 돌진의 피해량이 증가하며 최대치에 도달하면 더 이상 증가하지 않습니다.\n\n몇 초 내에는 동일한 대상에게 재사용할 수 없습니다.\n\n돌진 도중 사용할 경우, 강철 폭풍이 원형으로 타격합니다.",
+      "cooldown": "0.5/0.4/0.3/0.2/0.1",
+      "cost": null,
+      "range": "475",
+      "maxRank": 5,
+      "image": "YasuoE.png"
+    },
+    {
+      "slot": "R",
+      "name": "최후의 숨결",
+      "description": "공중에 뜬 적 챔피언에게 점멸하여 물리 피해를 입히고, 해당 지역에서 공중에 떠 있는 모든 적을 공중에 붙들어둡니다. 기류가 최대치로 차는 대신, 폭풍 구름의 중첩이 모두 초기화됩니다.\n\n이후 몇 초 동안 야스오의 치명타에 높은 방어구 관통력이 추가로 적용됩니다.",
+      "cooldown": "70/50/30",
+      "cost": null,
+      "range": "1400",
+      "maxRank": 3,
+      "image": "YasuoR.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "157000",
+      "num": 0,
+      "name": "야스오",
+      "hasChromas": false
+    },
+    {
+      "id": "157001",
+      "num": 1,
+      "name": "하이 눈 야스오",
+      "hasChromas": true
+    },
+    {
+      "id": "157002",
+      "num": 2,
+      "name": "프로젝트: 야스오",
+      "hasChromas": false
+    },
+    {
+      "id": "157003",
+      "num": 3,
+      "name": "핏빛달 야스오",
+      "hasChromas": false
+    },
+    {
+      "id": "157009",
+      "num": 9,
+      "name": "어둠의 인도자 야스오",
+      "hasChromas": true
+    },
+    {
+      "id": "157010",
+      "num": 10,
+      "name": "오디세이 야스오",
+      "hasChromas": true
+    },
+    {
+      "id": "157017",
+      "num": 17,
+      "name": "중간보스 야스오",
+      "hasChromas": true
+    },
+    {
+      "id": "157018",
+      "num": 18,
+      "name": "True Damage 야스오",
+      "hasChromas": true
+    },
+    {
+      "id": "157035",
+      "num": 35,
+      "name": "프레스티지 True Damage 야스오",
+      "hasChromas": false
+    },
+    {
+      "id": "157036",
+      "num": 36,
+      "name": "영혼의 꽃 야스오",
+      "hasChromas": true
+    },
+    {
+      "id": "157045",
+      "num": 45,
+      "name": "뱃사람 야스오",
+      "hasChromas": true
+    },
+    {
+      "id": "157054",
+      "num": 54,
+      "name": "진리용 야스오",
+      "hasChromas": false
+    },
+    {
+      "id": "157055",
+      "num": 55,
+      "name": "몽상용 야스오",
+      "hasChromas": false
+    },
+    {
+      "id": "157056",
+      "num": 56,
+      "name": "먹그림자 야스오",
+      "hasChromas": true
+    },
+    {
+      "id": "157057",
+      "num": 57,
+      "name": "프레스티지 먹그림자 야스오",
+      "hasChromas": false
+    },
+    {
+      "id": "157068",
+      "num": 68,
+      "name": "선지자 야스오",
+      "hasChromas": true
+    },
+    {
+      "id": "157077",
+      "num": 77,
+      "name": "전투 늑대 야스오",
+      "hasChromas": true
+    },
+    {
+      "id": "157087",
+      "num": 87,
+      "name": "최초의 어둠의 인도자 야스오",
+      "hasChromas": false
+    },
+    {
+      "id": "157088",
+      "num": 88,
+      "name": "봄의 꽃잎 야스오",
+      "hasChromas": true
+    },
+    {
+      "id": "157097",
+      "num": 97,
+      "name": "True Damage Know My Name 야스오",
+      "hasChromas": true
+    }
+  ]
+}

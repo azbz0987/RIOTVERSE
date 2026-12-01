@@ -1,0 +1,208 @@
+{
+  "id": "Alistar",
+  "key": "12",
+  "name": "알리스타",
+  "title": "미노타우로스",
+  "roles": [
+    "support"
+  ],
+  "difficulty": 2,
+  "difficultyScore": 7,
+  "tags": [
+    "Tank",
+    "Support"
+  ],
+  "lore": "비할 데 없이 강력한 전사라는 평판이 자자한 알리스타는 녹서스 제국에게 부족 전체가 몰살당한 이래 그 복수를 꿈꾸고 있다. 노예로 잡힌 후 참혹한 전투를 거듭해야 하는 검투사 신세가 되었으나, 그 누구도 꺾을 수 없는 의지가 있어 마음 깊은 곳까지 야수로 변하지는 않았다. 알리스타는 노예라는 구속에서 벗어나 자유의 몸이 된 후에도 탄압당하고 기댈 곳 없는 자들을 위해 싸우고 있다. 알리스타의 분노는 그의 뿔이나 발굽, 주먹 못지 않게 적들이 두려워하는 무기이기도 하다.",
+  "resource": "마나",
+  "info": {
+    "attack": 6,
+    "defense": 9,
+    "magic": 5,
+    "difficulty": 7
+  },
+  "stats": {
+    "hp": 685,
+    "hpperlevel": 120,
+    "mp": 350,
+    "mpperlevel": 40,
+    "movespeed": 335,
+    "armor": 40,
+    "armorperlevel": 4.7,
+    "spellblock": 32,
+    "spellblockperlevel": 2.05,
+    "attackrange": 125,
+    "hpregen": 8.5,
+    "hpregenperlevel": 0.85,
+    "mpregen": 8.5,
+    "mpregenperlevel": 0.8,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 62,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 2.125,
+    "attackspeed": 0.625
+  },
+  "passive": {
+    "name": "승리의 포효",
+    "description": "근처에서 적이 죽거나, 알리스타가 적 챔피언을 기절 혹은 이동시킬 때마다 포효를 중첩시킵니다. 최대치까지 중첩되면 근처의 모든 아군 챔피언과 자신의 체력을 회복시킵니다.",
+    "image": "Alistar_E.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "분쇄",
+      "description": "알리스타가 땅을 내리쳐 주변의 적에게 피해를 입히고 공중에 띄웁니다.",
+      "cooldown": "14/13/12/11/10",
+      "cost": {
+        "amount": "50/55/60/65/70",
+        "resource": "마나"
+      },
+      "range": "365",
+      "maxRank": 5,
+      "image": "Pulverize.png"
+    },
+    {
+      "slot": "W",
+      "name": "박치기",
+      "description": "알리스타가 적에게 박치기를 하여 피해를 입히고 적을 밀어냅니다.",
+      "cooldown": "14/13/12/11/10",
+      "cost": {
+        "amount": "50/55/60/65/70",
+        "resource": "마나"
+      },
+      "range": "650",
+      "maxRank": 5,
+      "image": "Headbutt.png"
+    },
+    {
+      "slot": "E",
+      "name": "짓밟기",
+      "description": "알리스타가 근처의 적 유닛을 짓밟아 적 챔피언에게 피해를 입힐 경우 중첩을 얻고, 유닛을 통과해서 다닐 수 있게 됩니다. 최대치까지 중첩되면 알리스타의 적 챔피언에 대한 다음 기본 공격이 강화되어 추가 마법 피해를 입히고 기절시킵니다.",
+      "cooldown": "12/11.5/11/10.5/10",
+      "cost": {
+        "amount": "50/55/60/65/70",
+        "resource": "마나"
+      },
+      "range": "350",
+      "maxRank": 5,
+      "image": "AlistarE.png"
+    },
+    {
+      "slot": "R",
+      "name": "꺾을 수 없는 의지",
+      "description": "알리스타가 거친 함성을 지르며 자신에게 걸린 모든 방해 효과를 제거하고 일정 시간 동안 적의 물리 및 마법 피해를 감소시킵니다.",
+      "cooldown": "120/100/80",
+      "cost": {
+        "amount": "100",
+        "resource": "마나"
+      },
+      "range": "1",
+      "maxRank": 3,
+      "image": "FerociousHowl.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "12000",
+      "num": 0,
+      "name": "알리스타",
+      "hasChromas": false
+    },
+    {
+      "id": "12001",
+      "num": 1,
+      "name": "검은 알리스타",
+      "hasChromas": false
+    },
+    {
+      "id": "12002",
+      "num": 2,
+      "name": "황금 알리스타",
+      "hasChromas": false
+    },
+    {
+      "id": "12003",
+      "num": 3,
+      "name": "투우사 알리스타",
+      "hasChromas": false
+    },
+    {
+      "id": "12004",
+      "num": 4,
+      "name": "OK 목장의 알리스타",
+      "hasChromas": false
+    },
+    {
+      "id": "12005",
+      "num": 5,
+      "name": "해방된 알리스타",
+      "hasChromas": false
+    },
+    {
+      "id": "12006",
+      "num": 6,
+      "name": "지옥의 알리스타",
+      "hasChromas": false
+    },
+    {
+      "id": "12007",
+      "num": 7,
+      "name": "빗장수비 알리스타",
+      "hasChromas": false
+    },
+    {
+      "id": "12008",
+      "num": 8,
+      "name": "습격자 알리스타",
+      "hasChromas": false
+    },
+    {
+      "id": "12009",
+      "num": 9,
+      "name": "SKT T1 알리스타",
+      "hasChromas": false
+    },
+    {
+      "id": "12010",
+      "num": 10,
+      "name": "내가 젖소 알리스타",
+      "hasChromas": true
+    },
+    {
+      "id": "12019",
+      "num": 19,
+      "name": "마법공학 알리스타",
+      "hasChromas": false
+    },
+    {
+      "id": "12020",
+      "num": 20,
+      "name": "정복자 알리스타",
+      "hasChromas": true
+    },
+    {
+      "id": "12022",
+      "num": 22,
+      "name": "어둠서리 알리스타",
+      "hasChromas": true
+    },
+    {
+      "id": "12029",
+      "num": 29,
+      "name": "새해 야수 알리스타",
+      "hasChromas": true
+    },
+    {
+      "id": "12040",
+      "num": 40,
+      "name": "나무정령 알리스타",
+      "hasChromas": false
+    },
+    {
+      "id": "12049",
+      "num": 49,
+      "name": "검은 알리스타 모던",
+      "hasChromas": false
+    }
+  ]
+}

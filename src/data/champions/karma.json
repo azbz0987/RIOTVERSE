@@ -1,0 +1,200 @@
+{
+  "id": "Karma",
+  "key": "43",
+  "name": "카르마",
+  "title": "깨우친 자",
+  "roles": [
+    "support",
+    "mid"
+  ],
+  "difficulty": 2,
+  "difficultyScore": 5,
+  "tags": [
+    "Mage",
+    "Support"
+  ],
+  "lore": "아이오니아의 영적인 전통을 카르마보다 잘 나타내는 필멸자가 있을까. 카르마는 지난 시간 동안 축적된 기억을 새로운 생명으로 온존하며 수없이 부활한 고대 영혼의 살아있는 현신으로, 극소수만이 깨우칠 수 있는 힘을 손에 넣었다. 최근 위기가 닥쳤을 때 최선을 다해 자신을 따르는 이들을 이끈 카르마는 자신과 자신이 그토록 아끼는 조국 모두가 상당한 대가를 치러야만 평화와 조화가 찾아오리라는 것을 알고 있다.",
+  "resource": "마나",
+  "info": {
+    "attack": 1,
+    "defense": 7,
+    "magic": 8,
+    "difficulty": 5
+  },
+  "stats": {
+    "hp": 630,
+    "hpperlevel": 109,
+    "mp": 374,
+    "mpperlevel": 40,
+    "movespeed": 335,
+    "armor": 28,
+    "armorperlevel": 5,
+    "spellblock": 30,
+    "spellblockperlevel": 1.3,
+    "attackrange": 525,
+    "hpregen": 5.5,
+    "hpregenperlevel": 0.55,
+    "mpregen": 13,
+    "mpregenperlevel": 0.8,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 49,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 2.3,
+    "attackspeed": 0.625
+  },
+  "passive": {
+    "name": "열정 응집",
+    "description": "카르마가 스킬로 피해를 입히면 만트라의 재사용 대기시간이 감소합니다.",
+    "image": "Karma_Passive.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "내면의 열정",
+      "description": "카르마가 영적인 에너지의 구체를 전방으로 던져, 적 유닛에게 부딪치면 폭발하며 피해를 입힙니다.\n\n만트라 추가 효과: 만트라가 내면의 열정의 위력을 강화하여, 구체가 폭발한 잠시 후 원형 범위 내에 피해를 가합니다.",
+      "cooldown": "9/8/7/6/5",
+      "cost": {
+        "amount": "40/50/60/70/80",
+        "resource": "마나"
+      },
+      "range": "950",
+      "maxRank": 5,
+      "image": "KarmaQ.png"
+    },
+    {
+      "slot": "W",
+      "name": "굳은 결의",
+      "description": "카르마가 자신과 대상 적 사이에 끈을 만들어 피해를 주고 연결된 적의 위치를 드러냅니다. 끈이 끊어지지 않으면 적은 발이 묶이고 피해를 한 번 더 입습니다.\n\n만트라 추가 효과: 카르마가 결속을 강화하여 체력을 회복하며 속박 지속시간이 증가합니다.",
+      "cooldown": "12",
+      "cost": {
+        "amount": "50/55/60/65/70",
+        "resource": "마나"
+      },
+      "range": "675",
+      "maxRank": 5,
+      "image": "KarmaSpiritBind.png"
+    },
+    {
+      "slot": "E",
+      "name": "고무",
+      "description": "카르마가 보호막을 소환하여 적이 가하는 피해를 막아내고, 보호받는 아군은 이동 속도가 상승합니다.\n\n만트라 추가 효과: 대상에게서 에너지가 흘러나와 보호막을 강화하고 주변 아군 챔피언들에게도 고무 효과를 적용합니다.",
+      "cooldown": "10/9.5/9/8.5/8",
+      "cost": {
+        "amount": "60/65/70/75/80",
+        "resource": "마나"
+      },
+      "range": "800",
+      "maxRank": 5,
+      "image": "KarmaSolKimShield.png"
+    },
+    {
+      "slot": "R",
+      "name": "만트라",
+      "description": "카르마가 다음 스킬을 강화하여 추가 효과를 부여합니다. 만트라는 1레벨부터 사용할 수 있으며 스킬 포인트가 필요 없습니다.",
+      "cooldown": "40/38/36/34",
+      "cost": null,
+      "range": "1100",
+      "maxRank": 4,
+      "image": "KarmaMantra.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "43000",
+      "num": 0,
+      "name": "카르마",
+      "hasChromas": false
+    },
+    {
+      "id": "43001",
+      "num": 1,
+      "name": "태양의 여신 카르마",
+      "hasChromas": false
+    },
+    {
+      "id": "43002",
+      "num": 2,
+      "name": "사쿠라 카르마",
+      "hasChromas": false
+    },
+    {
+      "id": "43003",
+      "num": 3,
+      "name": "(구) 카르마",
+      "hasChromas": false
+    },
+    {
+      "id": "43004",
+      "num": 4,
+      "name": "연꽃 수도회 카르마",
+      "hasChromas": false
+    },
+    {
+      "id": "43005",
+      "num": 5,
+      "name": "심판자 카르마",
+      "hasChromas": false
+    },
+    {
+      "id": "43006",
+      "num": 6,
+      "name": "겨울 동화 카르마",
+      "hasChromas": false
+    },
+    {
+      "id": "43007",
+      "num": 7,
+      "name": "정복자 카르마",
+      "hasChromas": true
+    },
+    {
+      "id": "43008",
+      "num": 8,
+      "name": "암흑의 별 카르마",
+      "hasChromas": true
+    },
+    {
+      "id": "43019",
+      "num": 19,
+      "name": "빛의 인도자 카르마",
+      "hasChromas": false
+    },
+    {
+      "id": "43026",
+      "num": 26,
+      "name": "오디세이 카르마",
+      "hasChromas": false
+    },
+    {
+      "id": "43027",
+      "num": 27,
+      "name": "몰락한 카르마",
+      "hasChromas": true
+    },
+    {
+      "id": "43044",
+      "num": 44,
+      "name": "평온용 카르마",
+      "hasChromas": false
+    },
+    {
+      "id": "43054",
+      "num": 54,
+      "name": "요정 여왕 카르마",
+      "hasChromas": false
+    },
+    {
+      "id": "43061",
+      "num": 61,
+      "name": "지옥의 카르마",
+      "hasChromas": false
+    },
+    {
+      "id": "43070",
+      "num": 70,
+      "name": "영혼의 꽃 카르마",
+      "hasChromas": false
+    }
+  ]
+}

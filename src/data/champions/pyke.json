@@ -1,0 +1,184 @@
+{
+  "id": "Pyke",
+  "key": "555",
+  "name": "파이크",
+  "title": "핏빛 항구의 학살자",
+  "roles": [
+    "support"
+  ],
+  "difficulty": 2,
+  "difficultyScore": 7,
+  "tags": [
+    "Support",
+    "Assassin"
+  ],
+  "lore": "빌지워터 학살의 부두에서 유명한 작살잡이였던 파이크는 거대한 자울치의 뱃속에서 죽음을 맞이할 운명이었지만... 살아 돌아왔다. 이제, 그는 옛 고향의 음습한 골목과 뒷길을 소리 없이 누비며, 타인을 이용하여 부를 쌓은 자들에게 그가 얻은 초자연적인 힘으로 빠르고 잔혹한 최후를 선사한다. 괴물을 사냥한다고 자부했던 도시는 이제 괴물에게 사냥당하고 있다.",
+  "resource": "마나",
+  "info": {
+    "attack": 9,
+    "defense": 3,
+    "magic": 1,
+    "difficulty": 7
+  },
+  "stats": {
+    "hp": 670,
+    "hpperlevel": 110,
+    "mp": 415,
+    "mpperlevel": 50,
+    "movespeed": 330,
+    "armor": 37,
+    "armorperlevel": 4.7,
+    "spellblock": 32,
+    "spellblockperlevel": 2.05,
+    "attackrange": 150,
+    "hpregen": 7,
+    "hpregenperlevel": 0.5,
+    "mpregen": 8,
+    "mpregenperlevel": 1,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 62,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 2.5,
+    "attackspeed": 0.667
+  },
+  "passive": {
+    "name": "가라앉은 자들의 축복",
+    "description": "파이크가 적에게 보이지 않는 상태가 되면 최근 적 챔피언에게 잃었던 체력의 일부를 빠르게 회복합니다. 또한, 어떤 방법으로든 파이크가 획득한 추가 최대 체력은 모두 추가 공격력으로 전환됩니다.",
+    "image": "PykePassive.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "뼈 작살",
+      "description": "파이크가 앞에 있는 적을 공격하거나 끌어당깁니다.",
+      "cooldown": "10/9.5/9/8.5/8",
+      "cost": {
+        "amount": "70/75/80/85/90",
+        "resource": "마나"
+      },
+      "range": "400",
+      "maxRank": 5,
+      "image": "PykeQ.png"
+    },
+    {
+      "slot": "W",
+      "name": "유령 잠수",
+      "description": "파이크가 위장 상태가 되며 이동 속도가 크게 증가합니다. 이동 속도는 시간이 지남에 따라 원래대로 감소합니다.",
+      "cooldown": "14/13/12/11/10",
+      "cost": {
+        "amount": "65",
+        "resource": "마나"
+      },
+      "range": "600",
+      "maxRank": 5,
+      "image": "PykeW.png"
+    },
+    {
+      "slot": "E",
+      "name": "망자의 물살",
+      "description": "파이크가 돌진하며 원래 있던 자리에 유령을 남깁니다. 이 유령은 파이크에게 돌아오면서 경로상의 모든 적 챔피언을 기절시킵니다.",
+      "cooldown": "15/14/13/12/11",
+      "cost": {
+        "amount": "40",
+        "resource": "마나"
+      },
+      "range": "550",
+      "maxRank": 5,
+      "image": "PykeE.png"
+    },
+    {
+      "slot": "R",
+      "name": "깊은 바다의 처형",
+      "description": "파이크가 체력이 낮은 적에게 순간적으로 이동하여 처형하고 스킬을 다시 사용할 수 있게 됩니다. 또한 처치에 관여한 아군에게 추가 골드를 줍니다.",
+      "cooldown": "100/85/70",
+      "cost": {
+        "amount": "100",
+        "resource": "마나"
+      },
+      "range": "750",
+      "maxRank": 3,
+      "image": "PykeR.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "555000",
+      "num": 0,
+      "name": "파이크",
+      "hasChromas": false
+    },
+    {
+      "id": "555001",
+      "num": 1,
+      "name": "모래유령 파이크",
+      "hasChromas": true
+    },
+    {
+      "id": "555009",
+      "num": 9,
+      "name": "핏빛달 파이크",
+      "hasChromas": true
+    },
+    {
+      "id": "555016",
+      "num": 16,
+      "name": "프로젝트: 파이크",
+      "hasChromas": true
+    },
+    {
+      "id": "555025",
+      "num": 25,
+      "name": "초능력특공대 파이크",
+      "hasChromas": true
+    },
+    {
+      "id": "555034",
+      "num": 34,
+      "name": "감시자 파이크",
+      "hasChromas": true
+    },
+    {
+      "id": "555044",
+      "num": 44,
+      "name": "재의 기사 파이크",
+      "hasChromas": true
+    },
+    {
+      "id": "555045",
+      "num": 45,
+      "name": "창공 파이크",
+      "hasChromas": true
+    },
+    {
+      "id": "555053",
+      "num": 53,
+      "name": "소울 파이터 파이크",
+      "hasChromas": true
+    },
+    {
+      "id": "555054",
+      "num": 54,
+      "name": "프레스티지 소울 파이터 파이크",
+      "hasChromas": false
+    },
+    {
+      "id": "555064",
+      "num": 64,
+      "name": "공포의 밤 파이크",
+      "hasChromas": true
+    },
+    {
+      "id": "555074",
+      "num": 74,
+      "name": "먹그림자 파이크",
+      "hasChromas": true
+    },
+    {
+      "id": "555075",
+      "num": 75,
+      "name": "T1 파이크",
+      "hasChromas": true
+    }
+  ]
+}

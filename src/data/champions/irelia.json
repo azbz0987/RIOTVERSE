@@ -1,0 +1,209 @@
+{
+  "id": "Irelia",
+  "key": "39",
+  "name": "이렐리아",
+  "title": "칼날 무희",
+  "roles": [
+    "top",
+    "mid"
+  ],
+  "difficulty": 2,
+  "difficultyScore": 5,
+  "tags": [
+    "Fighter",
+    "Assassin"
+  ],
+  "lore": "녹서스에게 침략당한 후 아이오니아에서는 수많은 영웅이 등장했지만, 나보리 출신의 젊은 이렐리아만큼 독특한 영웅은 없다. 이렐리아는 고향 나보리에 전해 내려오는 고대의 춤을 익혔고, 아이오니아가 침략당하자 그 능력을 전쟁터에서의 기술로 삼았다. 치명적인 위력의 칼날들을 공중에 띄우고 자유자재로 조종하며 싸우는 그녀의 모습은 우아하고 신중하며 군더더기라고는 없었다. 훌륭한 투사임을 입증한 이렐리아는 원하는 바는 아니었으나 아이오니아 저항 세력을 선두에서 이끄는 역할을 맡게 되었고, 지금까지도 고향 땅을 지키고 보존하는 일에 헌신하고 있다.",
+  "resource": "마나",
+  "info": {
+    "attack": 7,
+    "defense": 4,
+    "magic": 5,
+    "difficulty": 5
+  },
+  "stats": {
+    "hp": 630,
+    "hpperlevel": 115,
+    "mp": 350,
+    "mpperlevel": 50,
+    "movespeed": 335,
+    "armor": 36,
+    "armorperlevel": 4.7,
+    "spellblock": 30,
+    "spellblockperlevel": 2.05,
+    "attackrange": 200,
+    "hpregen": 3.5,
+    "hpregenperlevel": 0.85,
+    "mpregen": 8,
+    "mpregenperlevel": 0.8,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 65,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 2.5,
+    "attackspeed": 0.656
+  },
+  "passive": {
+    "name": "아이오니아의 열정",
+    "description": "이렐리아의 스킬이 적에게 적중하면 중첩이 쌓이며, 중첩에 따라 추가 공격 속도가 적용됩니다. 최대 중첩이 쌓이면 적중 시 피해도 증가합니다.",
+    "image": "Irelia_Passive.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "칼날 쇄도",
+      "description": "이렐리아가 돌진해 대상을 공격하고 체력을 회복합니다. 대상에게 표식이 있거나 칼날 쇄도로 적을 처치하면 칼날 쇄도의 재사용 대기시간이 초기화됩니다.",
+      "cooldown": "10/9/8/7/6",
+      "cost": {
+        "amount": "15",
+        "resource": "마나"
+      },
+      "range": "600",
+      "maxRank": 5,
+      "image": "IreliaQ.png"
+    },
+    {
+      "slot": "W",
+      "name": "저항의 춤",
+      "description": "이렐리아가 칼날에 힘을 충전한 뒤 공격합니다. 충전 중에는 이렐리아가 받는 물리 피해량이 감소하며 충전을 오래 할수록 공격이 강력해집니다.",
+      "cooldown": "20/18/16/14/12",
+      "cost": {
+        "amount": "70/75/80/85/90",
+        "resource": "마나"
+      },
+      "range": "825",
+      "maxRank": 5,
+      "image": "IreliaW.png"
+    },
+    {
+      "slot": "E",
+      "name": "쌍검협무",
+      "description": "이렐리아가 칼날 두 개를 던진 후 두 칼날이 서로를 향해 날아갑니다. 날아가는 칼날에 맞은 적은 피해를 입으며 기절한 뒤 표식이 생깁니다.",
+      "cooldown": "16/14.5/13/11.5/10",
+      "cost": {
+        "amount": "50",
+        "resource": "마나"
+      },
+      "range": "850",
+      "maxRank": 5,
+      "image": "IreliaE.png"
+    },
+    {
+      "slot": "R",
+      "name": "선봉진격검",
+      "description": "이렐리아가 칼날 다발을 발사합니다. 적 챔피언에게 적중하면 칼날 다발이 넓게 펼쳐지며 이때 칼날에 적중한 모든 적에게 피해를 주고 표식을 남깁니다. 또한 칼날이 형성한 결계를 적이 통과하면 피해를 입고 둔화됩니다.",
+      "cooldown": "125/105/85",
+      "cost": {
+        "amount": "100",
+        "resource": "마나"
+      },
+      "range": "950",
+      "maxRank": 3,
+      "image": "IreliaR.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "39000",
+      "num": 0,
+      "name": "이렐리아",
+      "hasChromas": false
+    },
+    {
+      "id": "39001",
+      "num": 1,
+      "name": "암흑검 이렐리아",
+      "hasChromas": false
+    },
+    {
+      "id": "39002",
+      "num": 2,
+      "name": "조종사 이렐리아",
+      "hasChromas": false
+    },
+    {
+      "id": "39003",
+      "num": 3,
+      "name": "잠입자 이렐리아",
+      "hasChromas": false
+    },
+    {
+      "id": "39004",
+      "num": 4,
+      "name": "서리검 이렐리아",
+      "hasChromas": true
+    },
+    {
+      "id": "39005",
+      "num": 5,
+      "name": "연꽃 수도회 이렐리아",
+      "hasChromas": false
+    },
+    {
+      "id": "39006",
+      "num": 6,
+      "name": "불멸의 영웅 이렐리아",
+      "hasChromas": true
+    },
+    {
+      "id": "39015",
+      "num": 15,
+      "name": "iG 이렐리아",
+      "hasChromas": true
+    },
+    {
+      "id": "39016",
+      "num": 16,
+      "name": "프로젝트: 이렐리아",
+      "hasChromas": false
+    },
+    {
+      "id": "39017",
+      "num": 17,
+      "name": "프레스티지 프로젝트: 이렐리아",
+      "hasChromas": false
+    },
+    {
+      "id": "39018",
+      "num": 18,
+      "name": "하이 눈 이렐리아",
+      "hasChromas": true
+    },
+    {
+      "id": "39026",
+      "num": 26,
+      "name": "감시자 이렐리아",
+      "hasChromas": true
+    },
+    {
+      "id": "39036",
+      "num": 36,
+      "name": "프레스티지 프로젝트: 이렐리아 (2022)",
+      "hasChromas": false
+    },
+    {
+      "id": "39037",
+      "num": 37,
+      "name": "신화 창조자 이렐리아",
+      "hasChromas": true
+    },
+    {
+      "id": "39045",
+      "num": 45,
+      "name": "도자기 이렐리아",
+      "hasChromas": true
+    },
+    {
+      "id": "39055",
+      "num": 55,
+      "name": "영혼의 꽃 이렐리아",
+      "hasChromas": true
+    },
+    {
+      "id": "39063",
+      "num": 63,
+      "name": "빵렐리아",
+      "hasChromas": true
+    }
+  ]
+}

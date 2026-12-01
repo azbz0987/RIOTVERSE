@@ -1,0 +1,198 @@
+{
+  "id": "Jinx",
+  "key": "222",
+  "name": "징크스",
+  "title": "난폭한 말괄량이",
+  "roles": [
+    "adc"
+  ],
+  "difficulty": 2,
+  "difficultyScore": 6,
+  "tags": [
+    "Marksman"
+  ],
+  "lore": "지하도시 출신의 충동적이고 불안정한 범죄자 징크스는 자신의 과거가 빚어낸 결과에 시달리면서도 필트오버와 자운에 특유의 대혼란을 일으키는 것을 멈추지 않는다. 손수 만든 무기를 파괴적으로 사용해 화려한 폭발과 총격을 쏟아내며 가는 곳마다 쑥대밭을 만들어 소외된 자들을 반란과 저항으로 이끈다.",
+  "resource": "마나",
+  "info": {
+    "attack": 9,
+    "defense": 2,
+    "magic": 4,
+    "difficulty": 6
+  },
+  "stats": {
+    "hp": 610,
+    "hpperlevel": 105,
+    "mp": 260,
+    "mpperlevel": 50,
+    "movespeed": 325,
+    "armor": 26,
+    "armorperlevel": 4.2,
+    "spellblock": 33,
+    "spellblockperlevel": 1.1,
+    "attackrange": 525,
+    "hpregen": 3.75,
+    "hpregenperlevel": 0.5,
+    "mpregen": 6.7,
+    "mpregenperlevel": 1,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 59,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 1,
+    "attackspeed": 0.625
+  },
+  "passive": {
+    "name": "신난다!",
+    "description": "징크스는 적 챔피언이나 에픽 정글 몬스터 처치에 관여하거나 구조물 파괴를 도우면 이동 속도와 공격 속도가 대폭 상승합니다.",
+    "image": "Jinx_Passive.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "휘릭휘릭!",
+      "description": "징크스는 '빵야빵야' 미니건과 '생선대가리' 로켓 런처 중에서 원하는 것을 선택하여 기본 공격을 변경할 수 있습니다. 미니건으로 공격하면 공격 속도가 상승하고, 로켓 런처로 공격하면 광역 피해를 입히고 사거리가 증가하지만 마나가 소모되고 공격 속도가 느려집니다.",
+      "cooldown": "0.9",
+      "cost": null,
+      "range": "600",
+      "maxRank": 5,
+      "image": "JinxQ.png"
+    },
+    {
+      "slot": "W",
+      "name": "빠직!",
+      "description": "징크스가 빠직!으로 전기 충격파를 발사해 처음 적중한 적을 둔화시키고 위치를 드러내며 피해를 입힙니다.",
+      "cooldown": "8/7/6/5/4",
+      "cost": {
+        "amount": "40/45/50/55/60",
+        "resource": "마나"
+      },
+      "range": "1450",
+      "maxRank": 5,
+      "image": "JinxW.png"
+    },
+    {
+      "slot": "E",
+      "name": "와작와작 뻥!",
+      "description": "징크스가 와작와작 지뢰를 일렬로 던지면 5초 후에 폭발하며 주변 적들을 불태웁니다. 와작와작 지뢰는 적 챔피언이 밟으면 물어뜯어 제자리에 묶습니다.",
+      "cooldown": "24/20.5/17/13.5/10",
+      "cost": {
+        "amount": "90",
+        "resource": "마나"
+      },
+      "range": "925",
+      "maxRank": 5,
+      "image": "JinxE.png"
+    },
+    {
+      "slot": "R",
+      "name": "초강력 초토화 로켓!",
+      "description": "징크스가 맵을 가로지르는 강력한 로켓을 발사합니다. 발사 후 비행 거리에 비례해 로켓의 피해량이 증가합니다. 로켓은 적 챔피언과 충돌하면 폭발하며, 해당 챔피언과 주위의 적에게 잃은 체력에 비례하여 피해를 입힙니다.",
+      "cooldown": "85/65/45",
+      "cost": {
+        "amount": "100",
+        "resource": "마나"
+      },
+      "range": "전역",
+      "maxRank": 3,
+      "image": "JinxR.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "222000",
+      "num": 0,
+      "name": "징크스",
+      "hasChromas": false
+    },
+    {
+      "id": "222001",
+      "num": 1,
+      "name": "범죄 도시 징크스",
+      "hasChromas": false
+    },
+    {
+      "id": "222002",
+      "num": 2,
+      "name": "불꽃놀이 징크스",
+      "hasChromas": true
+    },
+    {
+      "id": "222003",
+      "num": 3,
+      "name": "좀비 슬레이어 징크스",
+      "hasChromas": true
+    },
+    {
+      "id": "222004",
+      "num": 4,
+      "name": "별 수호자 징크스",
+      "hasChromas": true
+    },
+    {
+      "id": "222012",
+      "num": 12,
+      "name": "당돌한 엘프 징크스",
+      "hasChromas": false
+    },
+    {
+      "id": "222013",
+      "num": 13,
+      "name": "오디세이 징크스",
+      "hasChromas": true
+    },
+    {
+      "id": "222020",
+      "num": 20,
+      "name": "프로젝트: 징크스",
+      "hasChromas": true
+    },
+    {
+      "id": "222029",
+      "num": 29,
+      "name": "사랑의 추적자 징크스",
+      "hasChromas": true
+    },
+    {
+      "id": "222037",
+      "num": 37,
+      "name": "아케인 적대자 징크스",
+      "hasChromas": false
+    },
+    {
+      "id": "222038",
+      "num": 38,
+      "name": "전투 고양이 징크스",
+      "hasChromas": true
+    },
+    {
+      "id": "222040",
+      "num": 40,
+      "name": "프레스티지 전투 고양이 징크스",
+      "hasChromas": false
+    },
+    {
+      "id": "222051",
+      "num": 51,
+      "name": "귀염둥이 카페 징크스",
+      "hasChromas": true
+    },
+    {
+      "id": "222060",
+      "num": 60,
+      "name": "아케인 분열 징크스",
+      "hasChromas": false
+    },
+    {
+      "id": "222062",
+      "num": 62,
+      "name": "T1 징크스",
+      "hasChromas": false
+    },
+    {
+      "id": "222065",
+      "num": 65,
+      "name": "바다의 노래 징크스",
+      "hasChromas": false
+    }
+  ]
+}

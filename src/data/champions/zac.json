@@ -1,0 +1,142 @@
+{
+  "id": "Zac",
+  "key": "154",
+  "name": "자크",
+  "title": "비밀 병기",
+  "roles": [
+    "jungle"
+  ],
+  "difficulty": 3,
+  "difficultyScore": 8,
+  "tags": [
+    "Tank",
+    "Fighter"
+  ],
+  "lore": "자크는 화학공학 지층을 따라 흐른 독성물질이 자운의 지하동굴 깊은 곳에 위치한 웅덩이에 모여 만들어진 생명체이다. 이처럼 변변치 못한 태생에도 불구하고 자크는 원시적인 진흙의 상태에서 지성을 갖춘 존재로 성장했다. 그는 자운의 배관 속에 살면서 도움이 필요한 이들을 돕거나 자운의 망가진 기반시설을 재건하기 위해 이따금 모습을 드러낸다.",
+  "resource": null,
+  "info": {
+    "attack": 3,
+    "defense": 7,
+    "magic": 7,
+    "difficulty": 8
+  },
+  "stats": {
+    "hp": 685,
+    "hpperlevel": 109,
+    "mp": 0,
+    "mpperlevel": 0,
+    "movespeed": 340,
+    "armor": 33,
+    "armorperlevel": 5.2,
+    "spellblock": 32,
+    "spellblockperlevel": 2.05,
+    "attackrange": 175,
+    "hpregen": 5,
+    "hpregenperlevel": 0.5,
+    "mpregen": 0,
+    "mpregenperlevel": 0,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 60,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 1.6,
+    "attackspeed": 0.736
+  },
+  "passive": {
+    "name": "세포 분열",
+    "description": "자크는 스킬로 적을 맞힐 때마다 몸에서 조각이 떨어져 나갑니다. 이 조각들을 다시 흡수하면 체력을 회복할 수 있습니다. 자크는 치명상을 입으면 4조각으로 갈라졌다가 다시 합쳐지려고 모입니다. 몸 조각 중 하나라도 생존할 경우, 살아남은 조각의 체력에 비례한 체력을 가지고 부활합니다. 각각의 조각은 자크의 최대 체력, 방어력과 마법 저항력의 일부를 보유합니다. 이 스킬의 재사용 대기시간은 5분입니다.",
+    "image": "ZacPassive.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "탄성 주먹",
+      "description": "자크가 팔을 쭉 뻗어 적을 붙잡습니다. 다른 적을 공격하면 둘을 서로에게 던져 충돌하게 합니다.",
+      "cooldown": "14/12.5/11/9.5/8",
+      "cost": null,
+      "range": "800",
+      "maxRank": 5,
+      "image": "ZacQ.png"
+    },
+    {
+      "slot": "W",
+      "name": "불안정 물질",
+      "description": "자크의 몸이 폭발하며 주위 적들에게 대상 최대 체력의 일정 비율에 해당하는 마법 피해를 입힙니다.",
+      "cooldown": "5",
+      "cost": null,
+      "range": "350",
+      "maxRank": 5,
+      "image": "ZacW.png"
+    },
+    {
+      "slot": "E",
+      "name": "새총 발사",
+      "description": "자크가 지면에 두 팔을 붙이고 뒤로 늘어난 다음, 전방으로 몸을 날립니다.",
+      "cooldown": "21/18/15/12/9",
+      "cost": null,
+      "range": "300",
+      "maxRank": 5,
+      "image": "ZacE.png"
+    },
+    {
+      "slot": "R",
+      "name": "바운스!",
+      "description": "자크가 4회 튀어 올라 적중당한 적을 공중에 띄우고 둔화시킵니다.",
+      "cooldown": "120/105/90",
+      "cost": null,
+      "range": "300",
+      "maxRank": 3,
+      "image": "ZacR.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "154000",
+      "num": 0,
+      "name": "자크",
+      "hasChromas": true
+    },
+    {
+      "id": "154001",
+      "num": 1,
+      "name": "특수 병기 자크",
+      "hasChromas": false
+    },
+    {
+      "id": "154002",
+      "num": 2,
+      "name": "수영장 파티 자크",
+      "hasChromas": false
+    },
+    {
+      "id": "154006",
+      "num": 6,
+      "name": "SKT T1 자크",
+      "hasChromas": false
+    },
+    {
+      "id": "154007",
+      "num": 7,
+      "name": "전투 기계 자크",
+      "hasChromas": true
+    },
+    {
+      "id": "154014",
+      "num": 14,
+      "name": "창공 자크",
+      "hasChromas": true
+    },
+    {
+      "id": "154024",
+      "num": 24,
+      "name": "딥 소스 자크",
+      "hasChromas": true
+    },
+    {
+      "id": "154033",
+      "num": 33,
+      "name": "우주 그루브 자크",
+      "hasChromas": true
+    }
+  ]
+}

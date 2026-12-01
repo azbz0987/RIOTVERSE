@@ -1,0 +1,171 @@
+{
+  "id": "Aatrox",
+  "key": "266",
+  "name": "아트록스",
+  "title": "다르킨의 검",
+  "roles": [
+    "top"
+  ],
+  "difficulty": 2,
+  "difficultyScore": 4,
+  "tags": [
+    "Fighter"
+  ],
+  "lore": "한때는 공허에 맞서 싸웠던 슈리마의 명예로운 수호자 아트록스와 그의 종족은 결국 공허보다 위험한 존재가 되어 룬테라의 존속을 위협했지만, 교활한 필멸자의 마법에 속아넘어가 패배하게 되었다. 수백 년에 걸친 봉인 끝에, 아트록스는 자신의 정기가 깃든 마법 무기를 휘두르는 어리석은 자들을 타락시키고 육신을 바꾸는 것으로 다시 한번 자유의 길을 찾아내었다. 이제 이전의 잔혹한 모습을 닮은 육체를 차지한 아트록스는 세상의 종말과 오랫동안 기다려온 복수를 열망한다.",
+  "resource": "피의 샘",
+  "info": {
+    "attack": 8,
+    "defense": 4,
+    "magic": 3,
+    "difficulty": 4
+  },
+  "stats": {
+    "hp": 650,
+    "hpperlevel": 114,
+    "mp": 0,
+    "mpperlevel": 0,
+    "movespeed": 345,
+    "armor": 38,
+    "armorperlevel": 4.8,
+    "spellblock": 32,
+    "spellblockperlevel": 2.05,
+    "attackrange": 175,
+    "hpregen": 3,
+    "hpregenperlevel": 0.5,
+    "mpregen": 0,
+    "mpregenperlevel": 0,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 60,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 2.5,
+    "attackspeed": 0.651
+  },
+  "passive": {
+    "name": "사신 태세",
+    "description": "주기적으로 아트록스의 기본 공격이 대상 최대 체력에 비례하여 추가 마법 피해를 입히고 자신의 체력을 회복합니다.",
+    "image": "Aatrox_Passive.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "다르킨의 검",
+      "description": "아트록스가 대검을 내리쳐 물리 피해를 줍니다. 세 번까지 휘두를 수 있으며 각 공격은 피해 범위가 다릅니다.",
+      "cooldown": "14/12/10/8/6",
+      "cost": null,
+      "range": "전역",
+      "maxRank": 5,
+      "image": "AatroxQ.png"
+    },
+    {
+      "slot": "W",
+      "name": "지옥사슬",
+      "description": "아트록스가 지면을 내리쳐 처음 맞힌 적에게 피해를 줍니다. 대상이 챔피언 또는 대형 몬스터인 경우 일정 시간 안에 해당 지역을 벗어나지 않으면 중앙으로 끌려가 다시 피해를 받습니다.",
+      "cooldown": "18/16.5/15/13.5/12",
+      "cost": null,
+      "range": "825",
+      "maxRank": 5,
+      "image": "AatroxW.png"
+    },
+    {
+      "slot": "E",
+      "name": "파멸의 돌진",
+      "description": "기본 지속 효과로 아트록스가 적 챔피언에게 피해를 입히면 체력을 회복합니다. 사용 시, 아트록스가 지정한 방향으로 돌진합니다.",
+      "cooldown": "9/8/7/6/5",
+      "cost": null,
+      "range": "전역",
+      "maxRank": 5,
+      "image": "AatroxE.png"
+    },
+    {
+      "slot": "R",
+      "name": "세계의 종결자",
+      "description": "아트록스가 악마의 힘을 해방하여 근처 적 미니언에게 공포를 주고 자신의 공격력과 체력 회복량, 이동 속도가 증가합니다. 아트록스가 챔피언 처치에 관여하면 이 효과의 지속시간이 연장됩니다.",
+      "cooldown": "120/100/80",
+      "cost": null,
+      "range": "전역",
+      "maxRank": 3,
+      "image": "AatroxR.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "266000",
+      "num": 0,
+      "name": "아트록스",
+      "hasChromas": false
+    },
+    {
+      "id": "266001",
+      "num": 1,
+      "name": "정의의 아트록스",
+      "hasChromas": false
+    },
+    {
+      "id": "266002",
+      "num": 2,
+      "name": "메카 아트록스",
+      "hasChromas": true
+    },
+    {
+      "id": "266003",
+      "num": 3,
+      "name": "바다 사냥꾼 아트록스",
+      "hasChromas": false
+    },
+    {
+      "id": "266007",
+      "num": 7,
+      "name": "핏빛달 아트록스",
+      "hasChromas": true
+    },
+    {
+      "id": "266008",
+      "num": 8,
+      "name": "프레스티지 핏빛달 아트록스",
+      "hasChromas": false
+    },
+    {
+      "id": "266009",
+      "num": 9,
+      "name": "승리의 아트록스",
+      "hasChromas": true
+    },
+    {
+      "id": "266011",
+      "num": 11,
+      "name": "오디세이 아트록스",
+      "hasChromas": true
+    },
+    {
+      "id": "266020",
+      "num": 20,
+      "name": "프레스티지 핏빛달 아트록스 (2022)",
+      "hasChromas": false
+    },
+    {
+      "id": "266021",
+      "num": 21,
+      "name": "달을 삼킨 아트록스",
+      "hasChromas": true
+    },
+    {
+      "id": "266030",
+      "num": 30,
+      "name": "DRX 아트록스",
+      "hasChromas": true
+    },
+    {
+      "id": "266031",
+      "num": 31,
+      "name": "프레스티지 DRX 아트록스",
+      "hasChromas": false
+    },
+    {
+      "id": "266033",
+      "num": 33,
+      "name": "태고족 아트록스",
+      "hasChromas": true
+    }
+  ]
+}

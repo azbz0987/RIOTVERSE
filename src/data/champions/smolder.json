@@ -1,0 +1,124 @@
+{
+  "id": "Smolder",
+  "key": "901",
+  "name": "스몰더",
+  "title": "꼬마 불꽃용",
+  "roles": [
+    "adc"
+  ],
+  "difficulty": 2,
+  "difficultyScore": 6,
+  "tags": [
+    "Marksman",
+    "Mage"
+  ],
+  "lore": "녹서스 변경 부근의 깎아지른 절벽 지대에서 한 어린 용이 어미 용의 냉엄한 시선 아래 카마보르 황실의 용 혈통을 이을 후계자 수업을 받고 있다. 천성 자체가 쾌활한 스몰더는 하루라도 빨리 어른이 될 날을 꿈꾸면서, 오늘도 몰라보게 성장하는 제 능력을 시험할 구실을 찾아다니는 중이다. 아직 좀 어리긴 하지만, 스몰더는 어떤 것이든지 불에 타기만 한다면 가볍게 태워버릴 수 있는 능력을 지니고 있다.",
+  "resource": "마나",
+  "info": {
+    "attack": 8,
+    "defense": 2,
+    "magic": 5,
+    "difficulty": 6
+  },
+  "stats": {
+    "hp": 575,
+    "hpperlevel": 100,
+    "mp": 300,
+    "mpperlevel": 40,
+    "movespeed": 330,
+    "armor": 24,
+    "armorperlevel": 4,
+    "spellblock": 33,
+    "spellblockperlevel": 1.1,
+    "attackrange": 550,
+    "hpregen": 3.75,
+    "hpregenperlevel": 0.6,
+    "mpregen": 8.5,
+    "mpregenperlevel": 0.7,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 58,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 4,
+    "attackspeed": 0.638
+  },
+  "passive": {
+    "name": "용 훈련",
+    "description": "스킬로 챔피언을 맞히고 초강력 화염 숨결 스킬로 적을 처치하면 용 훈련 중첩을 1회 얻습니다. 중첩이 쌓이면 스몰더 기본 스킬의 피해량이 증가합니다.",
+    "image": "Icons_Smolder_Passive.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "초강력 화염 숨결",
+      "description": "스몰더가 적에게 불을 내뿜습니다. 이 스킬은 스몰더가 중첩을 쌓을수록 더 강력해집니다.",
+      "cooldown": "5.5/5/4.5/4/3.5",
+      "cost": {
+        "amount": "25",
+        "resource": "마나"
+      },
+      "range": "550",
+      "maxRank": 5,
+      "image": "SmolderQ.png"
+    },
+    {
+      "slot": "W",
+      "name": "에취!",
+      "description": "스몰더가 적 챔피언에게 적중 시 폭발하는 앙증맞은 불꽃 재채기를 내뿜습니다.",
+      "cooldown": "14/13/12/11/10",
+      "cost": {
+        "amount": "50/55/60/65/70",
+        "resource": "마나"
+      },
+      "range": "1500",
+      "maxRank": 5,
+      "image": "SmolderW.png"
+    },
+    {
+      "slot": "E",
+      "name": "펄럭펄럭",
+      "description": "스몰더가 지형을 무시하고 날며 체력이 가장 낮은 적을 폭격합니다.",
+      "cooldown": "24/22/20/18/16",
+      "cost": {
+        "amount": "65",
+        "resource": "마나"
+      },
+      "range": "700",
+      "maxRank": 5,
+      "image": "SmolderE.png"
+    },
+    {
+      "slot": "R",
+      "name": "엄마아아아!",
+      "description": "스몰더의 울음에 어미가 나타나 위에서 불을 내뿜어 추가 피해를 입히고 화염 중심에 있는 적을 둔화시킵니다.",
+      "cooldown": "120/110/100",
+      "cost": {
+        "amount": "100",
+        "resource": "마나"
+      },
+      "range": "4200",
+      "maxRank": 3,
+      "image": "SmolderR.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "901000",
+      "num": 0,
+      "name": "스몰더",
+      "hasChromas": false
+    },
+    {
+      "id": "901001",
+      "num": 1,
+      "name": "천상비늘 스몰더",
+      "hasChromas": true
+    },
+    {
+      "id": "901011",
+      "num": 11,
+      "name": "루돌프 스몰더",
+      "hasChromas": true
+    }
+  ]
+}

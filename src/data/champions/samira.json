@@ -1,0 +1,145 @@
+{
+  "id": "Samira",
+  "key": "360",
+  "name": "사미라",
+  "title": "사막의 장미",
+  "roles": [
+    "adc"
+  ],
+  "difficulty": 2,
+  "difficultyScore": 6,
+  "tags": [
+    "Marksman",
+    "Assassin"
+  ],
+  "lore": "사미라는 죽음의 순간에서도 눈 하나 깜짝하지 않는다. 그저 어디에 있든 도전을 찾아 헤맬 뿐이다. 어린 시절 슈리마의 고향이 파괴된 후로 녹서스에서 자신의 길을 찾았고, 그때부터 화려하면서도 무모한 방식으로 위험한 임무를 탁월하게 수행하는 자라는 명성을 쌓았다. 검은 화약을 담은 권총과 자신을 위해 정교히 만들어진 칼날과 함께, 사미라는 생사의 상황에서 빠른 몸놀림과 재능으로 그녀의 앞을 가로막는 자들을 모두 제거한다.",
+  "resource": "마나",
+  "info": {
+    "attack": 8,
+    "defense": 5,
+    "magic": 3,
+    "difficulty": 6
+  },
+  "stats": {
+    "hp": 630,
+    "hpperlevel": 108,
+    "mp": 349,
+    "mpperlevel": 38,
+    "movespeed": 335,
+    "armor": 26,
+    "armorperlevel": 4.7,
+    "spellblock": 33,
+    "spellblockperlevel": 1.1,
+    "attackrange": 500,
+    "hpregen": 3.25,
+    "hpregenperlevel": 0.55,
+    "mpregen": 8.2,
+    "mpregenperlevel": 0.7,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 57,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 3.3,
+    "attackspeed": 0.658
+  },
+  "passive": {
+    "name": "무모한 충동",
+    "description": "사미라가 마지막으로 맞힌 공격과 다른 기본 공격 또는 스킬을 적중시키면 콤보를 1회 쌓습니다. 근접 공격 사거리 내에 있는 적을 공격하면 추가 마법 피해를 입힙니다. 이동 불가 효과에 영향을 받은 적에게 기본 공격을 가하면 최대 사거리까지 돌진합니다. 해당 적이 공중으로 띄워진 상태라면 사미라도 대상을 잠시 동안 공중으로 띄워 올립니다.",
+    "image": "SamiraP.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "천부적 재능",
+      "description": "사미라가 총을 쏘거나 검을 휘둘러 피해를 입힙니다. 거침없는 질주 도중 사용하면 돌진이 끝난 후 경로 내에 있는 모든 적을 공격합니다.",
+      "cooldown": "6/5/4/3/2",
+      "cost": {
+        "amount": "30",
+        "resource": "마나"
+      },
+      "range": "950",
+      "maxRank": 5,
+      "image": "SamiraQ.png"
+    },
+    {
+      "slot": "W",
+      "name": "원형 검무",
+      "description": "사미라가 주변에 검을 휘두르며 적에게 피해를 입히고 적의 투사체를 파괴합니다.",
+      "cooldown": "30/28/26/24/22",
+      "cost": {
+        "amount": "60",
+        "resource": "마나"
+      },
+      "range": "325",
+      "maxRank": 5,
+      "image": "SamiraW.png"
+    },
+    {
+      "slot": "E",
+      "name": "거침없는 질주",
+      "description": "사미라가 적(구조물 포함)을 통과해 돌진합니다. 돌진 도중 통과하는 모든 적을 베고 공격 속도를 얻습니다. 적 챔피언을 처치하면 이 스킬의 재사용 대기시간이 초기화됩니다.",
+      "cooldown": "20/18/16/14/12",
+      "cost": {
+        "amount": "40",
+        "resource": "마나"
+      },
+      "range": "600",
+      "maxRank": 5,
+      "image": "SamiraE.png"
+    },
+    {
+      "slot": "R",
+      "name": "지옥불 난사",
+      "description": "사미라가 무기를 난사해 주변의 모든 적에게 공격을 퍼붓습니다.",
+      "cooldown": "5",
+      "cost": null,
+      "range": "600",
+      "maxRank": 3,
+      "image": "SamiraR.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "360000",
+      "num": 0,
+      "name": "사미라",
+      "hasChromas": false
+    },
+    {
+      "id": "360001",
+      "num": 1,
+      "name": "초능력특공대 사미라",
+      "hasChromas": true
+    },
+    {
+      "id": "360010",
+      "num": 10,
+      "name": "우주 그루브 사미라",
+      "hasChromas": true
+    },
+    {
+      "id": "360020",
+      "num": 20,
+      "name": "하이 눈 사미라",
+      "hasChromas": true
+    },
+    {
+      "id": "360030",
+      "num": 30,
+      "name": "소울 파이터 사미라",
+      "hasChromas": false
+    },
+    {
+      "id": "360033",
+      "num": 33,
+      "name": "검은 장미단의 가면 무도회 사미라",
+      "hasChromas": false
+    },
+    {
+      "id": "360035",
+      "num": 35,
+      "name": "전투사관학교 사미라 교수님",
+      "hasChromas": false
+    }
+  ]
+}

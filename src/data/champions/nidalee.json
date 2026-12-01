@@ -1,0 +1,205 @@
+{
+  "id": "Nidalee",
+  "key": "76",
+  "name": "니달리",
+  "title": "야성의 사냥꾼",
+  "roles": [
+    "jungle"
+  ],
+  "difficulty": 3,
+  "difficultyScore": 8,
+  "tags": [
+    "Assassin",
+    "Mage"
+  ],
+  "lore": "깊은 정글에서 자라난 니달리는 자신의 형태를 흉포한 쿠거로 자유자재로 변화시킬 수 있는 추적의 달인이다. 완전한 여인도, 완전한 야수도 아닌 니달리는 신중하게 배치한 덫과 재빠른 창 투척으로 모든 침입자들로부터 자신의 영역을 맹렬하게 지켜낸다. 니달리는 사냥감을 움직이지 못하게 공격한 후 쿠거 형태로 변해 덮친다. 니달리에게서 운 좋게 살아남은 몇 사람은 야생에 사는 여자가 있다는 이야기를 퍼뜨렸다. 본능이 극도로 예리하고, 발톱은 그보다도 더 예리하다고...",
+  "resource": "마나",
+  "info": {
+    "attack": 5,
+    "defense": 4,
+    "magic": 7,
+    "difficulty": 8
+  },
+  "stats": {
+    "hp": 610,
+    "hpperlevel": 109,
+    "mp": 295,
+    "mpperlevel": 45,
+    "movespeed": 335,
+    "armor": 32,
+    "armorperlevel": 5,
+    "spellblock": 30,
+    "spellblockperlevel": 1.45,
+    "attackrange": 525,
+    "hpregen": 6,
+    "hpregenperlevel": 0.6,
+    "mpregen": 6,
+    "mpregenperlevel": 0.8,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 58,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 3.22,
+    "attackspeed": 0.638
+  },
+  "passive": {
+    "name": "수풀 배회",
+    "description": "수풀을 통과하면 니달리의 이동 속도가 2초간 10% 상승하며, 1400 범위 안의 눈에 보이는 적 챔피언 쪽으로 갈 때는 30%까지 올라갑니다.\n\n챔피언이나 몬스터에게 창 투척 또는 매복 덫을 맞히면 사냥이 발동되어 4초간 대상에 대한 절대 시야를 얻습니다. 이 동안 니달리는 이동 속도가 10% 상승하고 (사냥 당하는 대상을 향해 갈 때 30% 상승) 이들을 사냥할 때 숨통 끊기와 급습이 강화됩니다.",
+    "image": "Nidalee_Passive.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "창 투척 / 숨통 끊기",
+      "description": "인간 모습일 때 - 니달리가 가시 달린 창을 대상에게 던집니다. 창이 날아가는 동안 피해가 더욱 커집니다. 쿠거 모습일 때 - 다음 공격 시 적에게 치명적인 공격을 가합니다. 대상의 체력이 낮을수록 더 큰 피해를 입힙니다.",
+      "cooldown": "6",
+      "cost": {
+        "amount": "50/55/60/65/70",
+        "resource": "마나"
+      },
+      "range": "1500",
+      "maxRank": 5,
+      "image": "JavelinToss.png"
+    },
+    {
+      "slot": "W",
+      "name": "매복 덫 / 급습",
+      "description": "인간 모습일 때 - 니달리가 적이 밟으면 피해를 입히며 모습을 드러내는 함정을 깝니다. 쿠거 모습일 때 - 앞으로 살짝 뛰어오르며 착지 시 주위에 피해를 입힙니다.",
+      "cooldown": "13/12/11/10/9",
+      "cost": {
+        "amount": "30/35/40/45/50",
+        "resource": "마나"
+      },
+      "range": "900",
+      "maxRank": 5,
+      "image": "Bushwhack.png"
+    },
+    {
+      "slot": "E",
+      "name": "태고의 생명력 / 할퀴기",
+      "description": "인간 모습일 때 - 니달리가 쿠거의 영혼과 교신하여 아군을 치료하고 짧은 시간 아군의 공격 속도를 높입니다. 쿠거 모습일 때 - 니달리가 한쪽 방향을 발톱으로 공격하여, 앞에 있는 적들에게 피해를 입힙니다.",
+      "cooldown": "12",
+      "cost": {
+        "amount": "50/55/60/65/70",
+        "resource": "마나"
+      },
+      "range": "900",
+      "maxRank": 5,
+      "image": "PrimalSurge.png"
+    },
+    {
+      "slot": "R",
+      "name": "쿠거의 상",
+      "description": "니달리가 쿠거로 변신하여 새로운 스킬을 사용할 수 있게 됩니다.",
+      "cooldown": "3",
+      "cost": null,
+      "range": "20",
+      "maxRank": 4,
+      "image": "AspectOfTheCougar.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "76000",
+      "num": 0,
+      "name": "니달리",
+      "hasChromas": false
+    },
+    {
+      "id": "76001",
+      "num": 1,
+      "name": "눈토끼 니달리",
+      "hasChromas": false
+    },
+    {
+      "id": "76002",
+      "num": 2,
+      "name": "표범 니달리",
+      "hasChromas": false
+    },
+    {
+      "id": "76003",
+      "num": 3,
+      "name": "프랑스 메이드 니달리",
+      "hasChromas": false
+    },
+    {
+      "id": "76004",
+      "num": 4,
+      "name": "파라오 니달리",
+      "hasChromas": false
+    },
+    {
+      "id": "76005",
+      "num": 5,
+      "name": "마녀 니달리",
+      "hasChromas": false
+    },
+    {
+      "id": "76006",
+      "num": 6,
+      "name": "인간사냥꾼 니달리",
+      "hasChromas": false
+    },
+    {
+      "id": "76007",
+      "num": 7,
+      "name": "대장군 니달리",
+      "hasChromas": false
+    },
+    {
+      "id": "76008",
+      "num": 8,
+      "name": "도전자 니달리",
+      "hasChromas": true
+    },
+    {
+      "id": "76009",
+      "num": 9,
+      "name": "슈퍼 갤럭시 니달리",
+      "hasChromas": false
+    },
+    {
+      "id": "76011",
+      "num": 11,
+      "name": "빛의 인도자 니달리",
+      "hasChromas": true
+    },
+    {
+      "id": "76018",
+      "num": 18,
+      "name": "우주 사냥꾼 니달리",
+      "hasChromas": true
+    },
+    {
+      "id": "76027",
+      "num": 27,
+      "name": "DWG 니달리",
+      "hasChromas": true
+    },
+    {
+      "id": "76029",
+      "num": 29,
+      "name": "바다의 노래 니달리",
+      "hasChromas": true
+    },
+    {
+      "id": "76039",
+      "num": 39,
+      "name": "니달리냥",
+      "hasChromas": false
+    },
+    {
+      "id": "76048",
+      "num": 48,
+      "name": "망자의 환영 니달리",
+      "hasChromas": false
+    },
+    {
+      "id": "76058",
+      "num": 58,
+      "name": "영혼의 꽃 니달리",
+      "hasChromas": false
+    }
+  ]
+}

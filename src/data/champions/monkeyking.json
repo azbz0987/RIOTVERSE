@@ -1,0 +1,167 @@
+{
+  "id": "MonkeyKing",
+  "key": "62",
+  "name": "오공",
+  "title": "원숭이 왕",
+  "roles": [
+    "jungle",
+    "top"
+  ],
+  "difficulty": 1,
+  "difficultyScore": 3,
+  "tags": [
+    "Fighter",
+    "Tank"
+  ],
+  "lore": "오공은 바스타야로, 자신의 뛰어난 힘, 민첩성과 지혜로 상대방을 혼란에 빠뜨려 유리한 고지를 차지하는 악동이다. 마스터 이로 알려진 평생지기를 찾은 뒤, 오공은 우주류로 알려진 고대 무술의 마지막 제자가 되었다. 마법봉으로 무장한 오공은 아이오니아의 파멸을 막고자 한다.",
+  "resource": "마나",
+  "info": {
+    "attack": 8,
+    "defense": 5,
+    "magic": 2,
+    "difficulty": 3
+  },
+  "stats": {
+    "hp": 610,
+    "hpperlevel": 99,
+    "mp": 330,
+    "mpperlevel": 65,
+    "movespeed": 340,
+    "armor": 31,
+    "armorperlevel": 4.7,
+    "spellblock": 28,
+    "spellblockperlevel": 2.05,
+    "attackrange": 175,
+    "hpregen": 5.5,
+    "hpregenperlevel": 0.65,
+    "mpregen": 8,
+    "mpregenperlevel": 0.8,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 66,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 3,
+    "attackspeed": 0.69
+  },
+  "passive": {
+    "name": "바위 피부",
+    "description": "오공이 챔피언 및 몬스터와 싸우는 동안 방어력이 점점 높아지며 최대 체력 재생 효과를 얻습니다.",
+    "image": "MonkeyKingStoneSkin.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "파쇄격",
+      "description": "오공의 다음 공격 사거리가 증가하고 추가 피해를 입히며 맞은 대상의 방어력이 몇 초 동안 낮아집니다.",
+      "cooldown": "8/7.5/7/6.5/6",
+      "cost": {
+        "amount": "20",
+        "resource": "마나"
+      },
+      "range": "250/275/300/325/350",
+      "maxRank": 5,
+      "image": "MonkeyKingDoubleAttack.png"
+    },
+    {
+      "slot": "W",
+      "name": "분신 전사",
+      "description": "오공이 잠깐 동안 투명 상태가 되고 지정한 방향으로 돌진하며 근처 적을 공격하는 분신을 남깁니다.",
+      "cooldown": "22/21/20/19/18",
+      "cost": {
+        "amount": "60/55/50/45/40",
+        "resource": "마나"
+      },
+      "range": "275",
+      "maxRank": 5,
+      "image": "MonkeyKingDecoy.png"
+    },
+    {
+      "slot": "E",
+      "name": "근두운 급습",
+      "description": "오공이 대상에게 돌격하는 동시에 자신의 분신을 만들어 대상 근처에 있는 적들에게 추가 공격을 하여 피해를 줍니다.",
+      "cooldown": "10/9.25/8.5/7.75/7",
+      "cost": {
+        "amount": "30/35/40/45/50",
+        "resource": "마나"
+      },
+      "range": "650",
+      "maxRank": 5,
+      "image": "MonkeyKingNimbus.png"
+    },
+    {
+      "slot": "R",
+      "name": "회전격",
+      "description": "오공이 여의봉을 늘린 후 빙빙 휘두르며 이동 속도가 증가합니다.\n\n적중당한 적은 피해를 입고 공중에 떠오릅니다.",
+      "cooldown": "130/110/90",
+      "cost": {
+        "amount": "100",
+        "resource": "마나"
+      },
+      "range": "315",
+      "maxRank": 3,
+      "image": "MonkeyKingSpinToWin.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "62000",
+      "num": 0,
+      "name": "오공",
+      "hasChromas": false
+    },
+    {
+      "id": "62001",
+      "num": 1,
+      "name": "불원숭이 오공",
+      "hasChromas": false
+    },
+    {
+      "id": "62002",
+      "num": 2,
+      "name": "제천대성 오공",
+      "hasChromas": false
+    },
+    {
+      "id": "62003",
+      "num": 3,
+      "name": "수룡 오공",
+      "hasChromas": true
+    },
+    {
+      "id": "62004",
+      "num": 4,
+      "name": "언더월드 오공",
+      "hasChromas": true
+    },
+    {
+      "id": "62005",
+      "num": 5,
+      "name": "찬란한 오공",
+      "hasChromas": false
+    },
+    {
+      "id": "62006",
+      "num": 6,
+      "name": "안개의 창기병 오공",
+      "hasChromas": false
+    },
+    {
+      "id": "62007",
+      "num": 7,
+      "name": "전투사관학교 오공",
+      "hasChromas": true
+    },
+    {
+      "id": "62016",
+      "num": 16,
+      "name": "나무정령 오공",
+      "hasChromas": true
+    },
+    {
+      "id": "62026",
+      "num": 26,
+      "name": "메카 삼국 오공",
+      "hasChromas": true
+    }
+  ]
+}

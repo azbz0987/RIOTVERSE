@@ -1,0 +1,149 @@
+{
+  "id": "TahmKench",
+  "key": "223",
+  "name": "탐 켄치",
+  "title": "강의 폭군",
+  "roles": [
+    "top",
+    "support"
+  ],
+  "difficulty": 2,
+  "difficultyScore": 5,
+  "tags": [
+    "Tank",
+    "Support"
+  ],
+  "lore": "역사 속에서 여러 이름으로 알려져 있는 악마 탐 켄치는 룬테라의 물길을 따라 이동하며 끝없는 식욕을 다른 이들의 고통으로 채운다. 탐 켄치를 매우 매력적이고 자신만만한 존재로 생각하는 이들도 있지만, 탐 켄치는 방심한 먹잇감을 찾아 현실 세계를 활보하는 방랑자일 뿐이다. 탐 켄치의 채찍 같은 혓바닥은 수십 걸음 떨어진 중무장한 전사도 기절시킬 수 있으며, 탐 켄치의 꾸르륵대는 뱃속으로 들어가는 것은 다시 돌아올 희망이 거의 없는 심연에 떨어지는 것과도 같다.",
+  "resource": "마나",
+  "info": {
+    "attack": 3,
+    "defense": 9,
+    "magic": 6,
+    "difficulty": 5
+  },
+  "stats": {
+    "hp": 640,
+    "hpperlevel": 103,
+    "mp": 325,
+    "mpperlevel": 50,
+    "movespeed": 335,
+    "armor": 39,
+    "armorperlevel": 4.7,
+    "spellblock": 32,
+    "spellblockperlevel": 2.05,
+    "attackrange": 175,
+    "hpregen": 6.5,
+    "hpregenperlevel": 0.55,
+    "mpregen": 8,
+    "mpregenperlevel": 1,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 56,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 2.5,
+    "attackspeed": 0.658
+  },
+  "passive": {
+    "name": "절대 미각",
+    "description": "탐 켄치가 어마어마한 체구를 이용해 기본 공격 시 총 체력에 기반해 추가 피해를 입힙니다. 적 챔피언에게 피해를 입히면 이들에게 절대 미각 중첩이 쌓입니다. 중첩이 3번 쌓이면 집어삼키기 스킬을 사용하여 적 챔피언을 집어삼킬 수 있습니다.",
+    "image": "TahmKenchP.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "혀 채찍",
+      "description": "탐 켄치가 혀를 채찍처럼 휘둘러 처음 맞는 유닛에 피해를 입히고 속도를 늦춥니다. 적 챔피언에게 적중하면 자신의 체력을 회복합니다.\n\n적 챔피언에게 절대 미각 중첩을 적용합니다. 해당 챔피언에게 절대 미각 중첩이 이미 3회 쌓였다면 챔피언은 기절하고 중첩이 소모됩니다.",
+      "cooldown": "7/6.5/6/5.5/5",
+      "cost": {
+        "amount": "50/46/42/38/34",
+        "resource": "마나"
+      },
+      "range": "900",
+      "maxRank": 5,
+      "image": "TahmKenchQ.png"
+    },
+    {
+      "slot": "W",
+      "name": "심연 잠수",
+      "description": "아래로 잠수한 후 지정한 장소에서 다시 나타나며 피해를 입히고 일정 지역에 있는 모든 적을 공중으로 띄웁니다.",
+      "cooldown": "21/20/19/18/17",
+      "cost": {
+        "amount": "60/75/90/105/120",
+        "resource": "마나"
+      },
+      "range": "1000/1050/1100/1150/1200",
+      "maxRank": 5,
+      "image": "TahmKenchW.png"
+    },
+    {
+      "slot": "E",
+      "name": "두꺼운 피부",
+      "description": "기본 지속 효과: 탐 켄치가 입은 피해량의 일부를 비축하고 전투에서 벗어났을 때 비축량에 비례하여 체력을 회복합니다.\n\n사용 시: 비축한 모든 피해량을 일시적인 보호막으로 전환합니다.",
+      "cooldown": "3",
+      "cost": null,
+      "range": "2400",
+      "maxRank": 5,
+      "image": "TahmKenchE.png"
+    },
+    {
+      "slot": "R",
+      "name": "집어삼키기",
+      "description": "탐 켄치가 몇 초 동안 챔피언을 집어삼키며 대상이 적이면 마법 피해를 입히고 아군이면 보호막을 부여합니다.",
+      "cooldown": null,
+      "cost": null,
+      "range": "전역",
+      "maxRank": 3,
+      "image": "TahmKenchRWrapper.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "223000",
+      "num": 0,
+      "name": "탐 켄치",
+      "hasChromas": false
+    },
+    {
+      "id": "223001",
+      "num": 1,
+      "name": "마스터 셰프 탐 켄치",
+      "hasChromas": false
+    },
+    {
+      "id": "223002",
+      "num": 2,
+      "name": "우르프 켄치",
+      "hasChromas": false
+    },
+    {
+      "id": "223003",
+      "num": 3,
+      "name": "금두꺼비 탐 켄치",
+      "hasChromas": true
+    },
+    {
+      "id": "223011",
+      "num": 11,
+      "name": "아르카나 탐 켄치",
+      "hasChromas": false
+    },
+    {
+      "id": "223020",
+      "num": 20,
+      "name": "하이 눈 탐 켄치",
+      "hasChromas": false
+    },
+    {
+      "id": "223030",
+      "num": 30,
+      "name": "전설의 산수화 탐 켄치",
+      "hasChromas": false
+    },
+    {
+      "id": "223039",
+      "num": 39,
+      "name": "배불뚝이 켄치",
+      "hasChromas": false
+    }
+  ]
+}

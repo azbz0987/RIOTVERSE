@@ -1,0 +1,208 @@
+{
+  "id": "Kaisa",
+  "key": "145",
+  "name": "카이사",
+  "title": "공허의 딸",
+  "roles": [
+    "adc"
+  ],
+  "difficulty": 2,
+  "difficultyScore": 6,
+  "tags": [
+    "Marksman",
+    "Mage"
+  ],
+  "lore": "카이사는 어린아이에 불과했을 때 공허에 끌려들어 갔지만 불굴의 의지와 집요한 노력 끝에 간신히 살아남을 수 있었다. 이때의 경험으로 카이사는 치명적인 위력의 사냥꾼이 되었다. 어떤 이들에게는 차라리 죽어서 보지 않는 게 나을 정도로 끔찍한 미래를 암시하는 징조로 여겨지기도 한다. 카이사는 이제 그녀의 두 번째 피부가 된 공허충의 껍질을 덮어쓰고 불유쾌한 공생 관계를 유지해야 하는 것은 물론, 머지않은 미래에 결단을 내려야만 한다. 자신을 괴물이라고 부르는 필멸의 존재들을 용서하고 점점 다가오는 어둠을 함께 물리칠 것인지, 아니면 필멸의 존재 따위는 무시하고 자신을 버린 세계를 공허가 집어삼키는 것을 못 본 척할 것인지...",
+  "resource": "마나",
+  "info": {
+    "attack": 8,
+    "defense": 5,
+    "magic": 3,
+    "difficulty": 6
+  },
+  "stats": {
+    "hp": 640,
+    "hpperlevel": 102,
+    "mp": 345,
+    "mpperlevel": 40,
+    "movespeed": 335,
+    "armor": 25,
+    "armorperlevel": 4.2,
+    "spellblock": 33,
+    "spellblockperlevel": 1.1,
+    "attackrange": 525,
+    "hpregen": 4,
+    "hpregenperlevel": 0.55,
+    "mpregen": 8.2,
+    "mpregenperlevel": 0.7,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 59,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 1.8,
+    "attackspeed": 0.644
+  },
+  "passive": {
+    "name": "두 번째 피부",
+    "description": "카이사는 기본 공격으로 플라즈마 중첩을 쌓아 그에 따른 추가 마법 피해를 입힙니다. 아군의 이동 불가 효과가 적에게 적용됐을 때에도 플라즈마 중첩이 쌓입니다. 살아있는 무기 효과는 카이사가 구입하는 아이템에 따라 스킬을 강화시킵니다.",
+    "image": "Kaisa_Passive.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "이케시아 폭우",
+      "description": "카이사가 근처 적들을 추격하는 미사일 세례를 퍼붓습니다.\n\n살아있는 무기: 이케시아 폭우가 발사하는 미사일 개수가 증가합니다.",
+      "cooldown": "10/9/8/7/6",
+      "cost": {
+        "amount": "55",
+        "resource": "마나"
+      },
+      "range": "600",
+      "maxRank": 5,
+      "image": "KaisaQ.png"
+    },
+    {
+      "slot": "W",
+      "name": "공허추적자",
+      "description": "카이사가 장거리 광선을 발사하며, 광선에 적중한 적에게 플라즈마 중첩이 쌓입니다.\n\n살아있는 무기: 공허추적자 적중 시 플라즈마 중첩이 추가로 쌓이며 챔피언에게 적중 시 재사용 대기시간이 감소합니다.",
+      "cooldown": "20/18.5/17/15.5/14",
+      "cost": {
+        "amount": "55/60/65/70/75",
+        "resource": "마나"
+      },
+      "range": "3000",
+      "maxRank": 5,
+      "image": "KaisaW.png"
+    },
+    {
+      "slot": "E",
+      "name": "고속 충전",
+      "description": "카이사의 이동 속도가 잠시 동안 증가한 뒤 공격 속도가 증가합니다.\n\n살아있는 무기: 고속 충전을 사용하면 잠시 투명 상태가 됩니다.",
+      "cooldown": "16/14.5/13/11.5/10",
+      "cost": {
+        "amount": "30",
+        "resource": "마나"
+      },
+      "range": "1",
+      "maxRank": 5,
+      "image": "KaisaE.png"
+    },
+    {
+      "slot": "R",
+      "name": "사냥본능",
+      "description": "카이사가 적 챔피언 근처로 돌진합니다.",
+      "cooldown": "130/100/70",
+      "cost": {
+        "amount": "100",
+        "resource": "마나"
+      },
+      "range": "2000/2500/3000",
+      "maxRank": 3,
+      "image": "KaisaR.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "145000",
+      "num": 0,
+      "name": "카이사",
+      "hasChromas": false
+    },
+    {
+      "id": "145001",
+      "num": 1,
+      "name": "기동총격천사 카이사",
+      "hasChromas": true
+    },
+    {
+      "id": "145014",
+      "num": 14,
+      "name": "K/DA 카이사",
+      "hasChromas": false
+    },
+    {
+      "id": "145015",
+      "num": 15,
+      "name": "프레스티지 K/DA 카이사",
+      "hasChromas": false
+    },
+    {
+      "id": "145016",
+      "num": 16,
+      "name": "iG 카이사",
+      "hasChromas": false
+    },
+    {
+      "id": "145017",
+      "num": 17,
+      "name": "아케이드 카이사",
+      "hasChromas": false
+    },
+    {
+      "id": "145026",
+      "num": 26,
+      "name": "K/DA ALL OUT 카이사",
+      "hasChromas": false
+    },
+    {
+      "id": "145027",
+      "num": 27,
+      "name": "프레스티지 K/DA ALL OUT 카이사",
+      "hasChromas": false
+    },
+    {
+      "id": "145029",
+      "num": 29,
+      "name": "바다용 카이사",
+      "hasChromas": false
+    },
+    {
+      "id": "145039",
+      "num": 39,
+      "name": "프레스티지 K/DA 카이사 (2022)",
+      "hasChromas": false
+    },
+    {
+      "id": "145040",
+      "num": 40,
+      "name": "별 수호자 카이사",
+      "hasChromas": false
+    },
+    {
+      "id": "145048",
+      "num": 48,
+      "name": "먹그림자 카이사",
+      "hasChromas": false
+    },
+    {
+      "id": "145059",
+      "num": 59,
+      "name": "천상비늘 카이사",
+      "hasChromas": false
+    },
+    {
+      "id": "145069",
+      "num": 69,
+      "name": "암흑의 별 카이사",
+      "hasChromas": false
+    },
+    {
+      "id": "145070",
+      "num": 70,
+      "name": "떠오른 전설 카이사",
+      "hasChromas": false
+    },
+    {
+      "id": "145071",
+      "num": 71,
+      "name": "불멸의 전설 카이사",
+      "hasChromas": false
+    },
+    {
+      "id": "145083",
+      "num": 83,
+      "name": "K/DA FIRESTARTER 카이사",
+      "hasChromas": false
+    }
+  ]
+}

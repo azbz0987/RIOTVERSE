@@ -1,0 +1,202 @@
+{
+  "id": "Riven",
+  "key": "92",
+  "name": "리븐",
+  "title": "추방자",
+  "roles": [
+    "top"
+  ],
+  "difficulty": 3,
+  "difficultyScore": 8,
+  "tags": [
+    "Fighter",
+    "Assassin"
+  ],
+  "lore": "한때 녹서스 군의 소드마스터였던 리븐은 그녀가 정복하려던 땅에서 추방자로 살아가고 있다. 그녀는 확고한 믿음과 잔혹함에 가까운 능력에 힘입어 상급 군인으로 진급하고 전설의 룬 검과 군대를 포상으로 받았다. 그러나 녹서스에 대한 리븐의 믿음은 아이오니아 전선에서 시험대에 올랐고 결국 산산히 깨지고 말았다. 제국과의 모든 연결고리를 끊어버린 그녀는 산산이 조각난 세상 속 몸을 맡길 곳을 찾아 방랑하고 있다. 녹서스 제국이 재건되었다는 무성한 소문에도 불구하고...",
+  "resource": null,
+  "info": {
+    "attack": 8,
+    "defense": 5,
+    "magic": 1,
+    "difficulty": 8
+  },
+  "stats": {
+    "hp": 630,
+    "hpperlevel": 100,
+    "mp": 0,
+    "mpperlevel": 0,
+    "movespeed": 340,
+    "armor": 33,
+    "armorperlevel": 4.4,
+    "spellblock": 32,
+    "spellblockperlevel": 2.05,
+    "attackrange": 125,
+    "hpregen": 8.5,
+    "hpregenperlevel": 0.5,
+    "mpregen": 0,
+    "mpregenperlevel": 0,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 64,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 3.5,
+    "attackspeed": 0.625
+  },
+  "passive": {
+    "name": "룬 검",
+    "description": "리븐이 스킬을 사용하면 검이 충전됩니다. 기본 공격을 가하면 충전 횟수를 소모해 추가 피해를 입힙니다.",
+    "image": "RivenRunicBlades.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "부러진 날개",
+      "description": "리븐이 돌진하며 적을 베어 넘깁니다. 이 스킬은 세 번 사용할 수 있으며 세 번째로 사용할 때에는 맞은 적을 밀쳐냅니다.",
+      "cooldown": "13",
+      "cost": null,
+      "range": "275",
+      "maxRank": 5,
+      "image": "RivenTriCleave.png"
+    },
+    {
+      "slot": "W",
+      "name": "기 폭발",
+      "description": "리븐이 기를 폭발시켜 근처의 적에게 피해를 주며 기절시킵니다.",
+      "cooldown": "11/10/9/8/7",
+      "cost": null,
+      "range": "260",
+      "maxRank": 5,
+      "image": "RivenMartyr.png"
+    },
+    {
+      "slot": "E",
+      "name": "용맹",
+      "description": "리븐이 짧은 거리를 나아가며 피해를 일부 흡수합니다.",
+      "cooldown": "10/9/8/7/6",
+      "cost": null,
+      "range": "250",
+      "maxRank": 5,
+      "image": "RivenFeint.png"
+    },
+    {
+      "slot": "R",
+      "name": "추방자의 검",
+      "description": "리븐이 자신의 옛 검에 힘을 불어넣어 추가 공격력과 공격 사거리를 얻습니다. 또한, 지속시간 동안 강력한 원거리 스킬인 바람 가르기를 한 번 사용할 수 있게 됩니다.",
+      "cooldown": "120/90/60",
+      "cost": null,
+      "range": "200",
+      "maxRank": 3,
+      "image": "RivenFengShuiEngine.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "92000",
+      "num": 0,
+      "name": "리븐",
+      "hasChromas": false
+    },
+    {
+      "id": "92001",
+      "num": 1,
+      "name": "구원받은 리븐",
+      "hasChromas": false
+    },
+    {
+      "id": "92002",
+      "num": 2,
+      "name": "핏빛 친위대 리븐",
+      "hasChromas": false
+    },
+    {
+      "id": "92003",
+      "num": 3,
+      "name": "전투 토끼 리븐",
+      "hasChromas": true
+    },
+    {
+      "id": "92004",
+      "num": 4,
+      "name": "2012 월드 챔피언십 리븐",
+      "hasChromas": false
+    },
+    {
+      "id": "92005",
+      "num": 5,
+      "name": "화룡검 리븐",
+      "hasChromas": true
+    },
+    {
+      "id": "92006",
+      "num": 6,
+      "name": "아케이드 리븐",
+      "hasChromas": true
+    },
+    {
+      "id": "92007",
+      "num": 7,
+      "name": "재탄생한 2012 월드 챔피언십 리븐",
+      "hasChromas": true
+    },
+    {
+      "id": "92016",
+      "num": 16,
+      "name": "빛의 인도자 리븐",
+      "hasChromas": true
+    },
+    {
+      "id": "92018",
+      "num": 18,
+      "name": "펄스 건 리븐",
+      "hasChromas": true
+    },
+    {
+      "id": "92020",
+      "num": 20,
+      "name": "불멸의 영웅 리븐",
+      "hasChromas": false
+    },
+    {
+      "id": "92022",
+      "num": 22,
+      "name": "프레스티지 불멸의 영웅 리븐",
+      "hasChromas": false
+    },
+    {
+      "id": "92023",
+      "num": 23,
+      "name": "영혼의 꽃 리븐",
+      "hasChromas": true
+    },
+    {
+      "id": "92034",
+      "num": 34,
+      "name": "감시자 리븐",
+      "hasChromas": true
+    },
+    {
+      "id": "92044",
+      "num": 44,
+      "name": "전투 토끼 프라임 리븐",
+      "hasChromas": true
+    },
+    {
+      "id": "92045",
+      "num": 45,
+      "name": "프레스티지 불멸의 영웅 리븐 (2022)",
+      "hasChromas": false
+    },
+    {
+      "id": "92055",
+      "num": 55,
+      "name": "깨진 언약 리븐",
+      "hasChromas": true
+    },
+    {
+      "id": "92063",
+      "num": 63,
+      "name": "태고의 습격 리븐",
+      "hasChromas": true
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "id": "Thresh",
+  "key": "412",
+  "name": "쓰레쉬",
+  "title": "지옥의 간수",
+  "roles": [
+    "support"
+  ],
+  "difficulty": 2,
+  "difficultyScore": 7,
+  "tags": [
+    "Support",
+    "Tank"
+  ],
+  "lore": "가학적이고 교활한 그림자 군도의 악령인 쓰레쉬는 이 세계에 고통을 전파하겠다는 야심을 품고 잠시도 쉬지 않는다. 원래는 신비로운 비밀이 가득한 지하 창고의 관리인이었으나, 삶이나 죽음보다 더 거대한 힘에 의해 타락했고 이제는 기발한 고문 방법을 생각해 내어 사람들을 괴롭히며, 오랫동안 견디기 힘든 고통을 가하여 서서히 망가뜨리는 일에 심취하고 있다. 쓰레쉬의 마수에 붙잡힌 자는 죽음으로도 그 손아귀를 벗어날 수 없다. 쓰레쉬가 랜턴에 영혼을 가두고는 영원히 끝나지 않는 고통을 가하기 때문이다.",
+  "resource": "마나",
+  "info": {
+    "attack": 5,
+    "defense": 6,
+    "magic": 6,
+    "difficulty": 7
+  },
+  "stats": {
+    "hp": 620,
+    "hpperlevel": 120,
+    "mp": 274,
+    "mpperlevel": 44,
+    "movespeed": 330,
+    "armor": 33,
+    "armorperlevel": 0,
+    "spellblock": 30,
+    "spellblockperlevel": 1.55,
+    "attackrange": 450,
+    "hpregen": 7,
+    "hpregenperlevel": 0.55,
+    "mpregen": 6,
+    "mpregenperlevel": 0.8,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 54,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 3.5,
+    "attackspeed": 0.625
+  },
+  "passive": {
+    "name": "지옥살이",
+    "description": "쓰레쉬는 근처에서 처치된 적의 영혼을 포획해 방어력과 주문력을 영구적으로 올릴 수 있습니다.",
+    "image": "Thresh_Passive.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "사형 선고",
+      "description": "쓰레쉬가 쇠사슬로 적을 묶어 자신 쪽으로 당겨옵니다. 스킬을 다시 사용하면 쓰레쉬가 적 쪽으로 당겨집니다.",
+      "cooldown": "19/16.5/14/11.5/9",
+      "cost": {
+        "amount": "70",
+        "resource": "마나"
+      },
+      "range": "1075",
+      "maxRank": 5,
+      "image": "ThreshQ.png"
+    },
+    {
+      "slot": "W",
+      "name": "어둠의 통로",
+      "description": "쓰레쉬가 랜턴을 던져 근처의 아군 챔피언들을 피해로부터 보호합니다. 아군이 랜턴을 클릭하면 쓰레쉬에게 질주할 수 있습니다.",
+      "cooldown": "21/20/19/18/17",
+      "cost": {
+        "amount": "50/55/60/65/70",
+        "resource": "마나"
+      },
+      "range": "950",
+      "maxRank": 5,
+      "image": "ThreshW.png"
+    },
+    {
+      "slot": "E",
+      "name": "사슬 채찍",
+      "description": "쓰레쉬가 공격하기 위한 힘을 모아, 다음 공격까지 대기시간이 길수록 더 큰 피해를 가합니다. 활성화하면 쇠사슬을 휘둘러 맞은 적들을 휘두른 방향으로 밀어냅니다.",
+      "cooldown": "13/12.25/11.5/10.75/10",
+      "cost": {
+        "amount": "60/65/70/75/80",
+        "resource": "마나"
+      },
+      "range": "500",
+      "maxRank": 5,
+      "image": "ThreshE.png"
+    },
+    {
+      "slot": "R",
+      "name": "영혼 감옥",
+      "description": "벽으로 된 감옥이 부서지면 둔화를 일으키며 피해를 입힙니다.",
+      "cooldown": "120/100/80",
+      "cost": {
+        "amount": "100",
+        "resource": "마나"
+      },
+      "range": "450",
+      "maxRank": 3,
+      "image": "ThreshRPenta.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "412000",
+      "num": 0,
+      "name": "쓰레쉬",
+      "hasChromas": false
+    },
+    {
+      "id": "412001",
+      "num": 1,
+      "name": "심연의 공포 쓰레쉬",
+      "hasChromas": false
+    },
+    {
+      "id": "412002",
+      "num": 2,
+      "name": "2013 월드 챔피언십 쓰레쉬",
+      "hasChromas": true
+    },
+    {
+      "id": "412003",
+      "num": 3,
+      "name": "핏빛달 쓰레쉬",
+      "hasChromas": false
+    },
+    {
+      "id": "412004",
+      "num": 4,
+      "name": "삼성 화이트 쓰레쉬",
+      "hasChromas": false
+    },
+    {
+      "id": "412005",
+      "num": 5,
+      "name": "암흑의 별 쓰레쉬",
+      "hasChromas": true
+    },
+    {
+      "id": "412006",
+      "num": 6,
+      "name": "하이 눈 쓰레쉬",
+      "hasChromas": true
+    },
+    {
+      "id": "412013",
+      "num": 13,
+      "name": "펄스 건 쓰레쉬",
+      "hasChromas": false
+    },
+    {
+      "id": "412014",
+      "num": 14,
+      "name": "프레스티지 펄스 건 쓰레쉬",
+      "hasChromas": false
+    },
+    {
+      "id": "412015",
+      "num": 15,
+      "name": "FPX 쓰레쉬",
+      "hasChromas": true
+    },
+    {
+      "id": "412017",
+      "num": 17,
+      "name": "영혼의 꽃 쓰레쉬",
+      "hasChromas": true
+    },
+    {
+      "id": "412027",
+      "num": 27,
+      "name": "해방된 쓰레쉬",
+      "hasChromas": false
+    },
+    {
+      "id": "412028",
+      "num": 28,
+      "name": "강철용 쓰레쉬",
+      "hasChromas": true
+    },
+    {
+      "id": "412038",
+      "num": 38,
+      "name": "프레스티지 펄스 건 쓰레쉬 (2022)",
+      "hasChromas": false
+    },
+    {
+      "id": "412039",
+      "num": 39,
+      "name": "달빛 황제 쓰레쉬",
+      "hasChromas": true
+    },
+    {
+      "id": "412049",
+      "num": 49,
+      "name": "겨울의 축복 쓰레쉬",
+      "hasChromas": true
+    },
+    {
+      "id": "412059",
+      "num": 59,
+      "name": "청소부 쓰레쉬",
+      "hasChromas": true
+    }
+  ]
+}

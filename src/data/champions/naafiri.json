@@ -1,0 +1,136 @@
+{
+  "id": "Naafiri",
+  "key": "950",
+  "name": "나피리",
+  "title": "백 번 무는 사냥개",
+  "roles": [
+    "mid"
+  ],
+  "difficulty": 1,
+  "difficultyScore": 2,
+  "tags": [
+    "Assassin",
+    "Fighter"
+  ],
+  "lore": "오늘도 슈리마 사막에는 우렁찬 포효가 합창곡처럼 울려 퍼진다. 게걸스러운 포식자인 모래 언덕의 사냥개들이 이 황량한 땅에서 무리지어 사냥할 권리를 두고 싸우며 울부짖는 소리다. 그중 정점에 오른 무리가 있다. 사냥개의 본능이 아니라, 고대 다르킨의 힘을 품고 움직이는 무리 말이다.",
+  "resource": "마나",
+  "info": {
+    "attack": 9,
+    "defense": 5,
+    "magic": 0,
+    "difficulty": 2
+  },
+  "stats": {
+    "hp": 610,
+    "hpperlevel": 105,
+    "mp": 400,
+    "mpperlevel": 55,
+    "movespeed": 340,
+    "armor": 28,
+    "armorperlevel": 4.2,
+    "spellblock": 32,
+    "spellblockperlevel": 2.05,
+    "attackrange": 125,
+    "hpregen": 6.25,
+    "hpregenperlevel": 0.6,
+    "mpregen": 7.5,
+    "mpregenperlevel": 1,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 55,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 2.1,
+    "attackspeed": 0.663
+  },
+  "passive": {
+    "name": "늘어나는 무리",
+    "description": "나피리가 자신이 공격하거나 스킬을 사용하는 대상을 함께 공격하는 무리를 소환합니다.",
+    "image": "Icons_Naafiri_P.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "다르킨 단검",
+      "description": "나피리가 최대 두 개의 단검을 던져 각 단검으로 출혈을 일으킵니다. 대상이 이미 출혈 상태라면 그 대신 추가 피해를 입힙니다.\n\n무리가 이 스킬에 처음 적중당한 챔피언 또는 몬스터를 향해 도약해 공격합니다.",
+      "cooldown": "9/8.5/8/7.5/7",
+      "cost": {
+        "amount": "50/60/70/80/90",
+        "resource": "마나"
+      },
+      "range": "900",
+      "maxRank": 5,
+      "image": "NaafiriQ.png"
+    },
+    {
+      "slot": "W",
+      "name": "무리의 부름",
+      "description": "나피리가 대상으로 지정할 수 없는 상태가 되고 무리를 강화하며 추가로 무리를 소환하고 이동 속도와 공격력이 증가합니다.",
+      "cooldown": "26/24/22/20/18",
+      "cost": {
+        "amount": "60",
+        "resource": "마나"
+      },
+      "range": "400",
+      "maxRank": 5,
+      "image": "NaafiriR.png"
+    },
+    {
+      "slot": "E",
+      "name": "적출",
+      "description": "나피리가 돌진해 주변 적에게 피해를 입히고 무리를 다시 불러 체력을 최대로 회복시킵니다.",
+      "cooldown": "11/10/9/8/7",
+      "cost": {
+        "amount": "40",
+        "resource": "마나"
+      },
+      "range": "450",
+      "maxRank": 5,
+      "image": "NaafiriE.png"
+    },
+    {
+      "slot": "R",
+      "name": "사냥개의 추적",
+      "description": "나피리와 무리가 챔피언에게 돌진해 피해를 입힙니다. 나피리가 처치 관여를 달성하면 주위 적들을 드러내고 이 스킬을 한 번 재사용할 수 있습니다. 두 번째 사용 시 보호막을 얻습니다.",
+      "cooldown": "110/95/80",
+      "cost": {
+        "amount": "100",
+        "resource": "마나"
+      },
+      "range": "900",
+      "maxRank": 3,
+      "image": "NaafiriW.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "950000",
+      "num": 0,
+      "name": "나피리",
+      "hasChromas": false
+    },
+    {
+      "id": "950001",
+      "num": 1,
+      "name": "소울 파이터 나피리",
+      "hasChromas": true
+    },
+    {
+      "id": "950011",
+      "num": 11,
+      "name": "프로젝트: 나피리",
+      "hasChromas": true
+    },
+    {
+      "id": "950020",
+      "num": 20,
+      "name": "핫도그 나피리",
+      "hasChromas": true
+    },
+    {
+      "id": "950029",
+      "num": 29,
+      "name": "전장의 사냥개 나피리",
+      "hasChromas": true
+    }
+  ]
+}

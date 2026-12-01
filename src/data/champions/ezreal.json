@@ -1,0 +1,244 @@
+{
+  "id": "Ezreal",
+  "key": "81",
+  "name": "이즈리얼",
+  "title": "무모한 탐험가",
+  "roles": [
+    "adc"
+  ],
+  "difficulty": 2,
+  "difficultyScore": 7,
+  "tags": [
+    "Marksman",
+    "Mage"
+  ],
+  "lore": "마법에 타고난 재능을 가진 멋진 모험가 이즈리얼은 오래전에 사라진 지하 묘지를 탐험하고 고대 저주에 맞서 싸우며 힘든 역경을 손쉽게 극복한다. 끝없는 용기와 무모함을 지닌 그는 어떠한 상황에서도 즉흥적으로 헤쳐나가는 것을 선호한다. 기지를 발휘할 때도 있지만, 대부분은 파괴적이고 불가사의한 폭발을 일으키는 슈리마의 신비한 장갑에 의지한다. 한 가지 분명한 사실은 이즈리얼이 가는 곳에 말썽이 있다는 것이다. 혹은 눈앞에 있거나. 아마 사방에 있을지도 모른다.",
+  "resource": "마나",
+  "info": {
+    "attack": 7,
+    "defense": 2,
+    "magic": 6,
+    "difficulty": 7
+  },
+  "stats": {
+    "hp": 600,
+    "hpperlevel": 102,
+    "mp": 375,
+    "mpperlevel": 70,
+    "movespeed": 325,
+    "armor": 24,
+    "armorperlevel": 4.2,
+    "spellblock": 33,
+    "spellblockperlevel": 1.1,
+    "attackrange": 550,
+    "hpregen": 4,
+    "hpregenperlevel": 0.65,
+    "mpregen": 8.5,
+    "mpregenperlevel": 1,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 60,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 2.5,
+    "attackspeed": 0.625
+  },
+  "passive": {
+    "name": "끓어오르는 주문의 힘",
+    "description": "이즈리얼이 스킬을 적중시킬 때마다 공격 속도가 증가합니다. (최대 5회 중첩)",
+    "image": "Ezreal_RisingSpellForce.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "신비한 화살",
+      "description": "이즈리얼이 에너지로 이루어진 화살을 발사합니다. 적 유닛에게 명중하면 모든 스킬의 재사용 대기시간이 약간 감소합니다.",
+      "cooldown": "5.5/5.25/5/4.75/4.5",
+      "cost": {
+        "amount": "28/31/34/37/40",
+        "resource": "마나"
+      },
+      "range": "1150",
+      "maxRank": 5,
+      "image": "EzrealQ.png"
+    },
+    {
+      "slot": "W",
+      "name": "정수의 흐름",
+      "description": "이즈리얼이 구체를 발사해 처음으로 적중한 챔피언이나 목표물에 남아있게 합니다. 구체에 적중된 적을 공격하면 구체가 폭발하며 피해를 입힙니다.",
+      "cooldown": "8",
+      "cost": {
+        "amount": "50",
+        "resource": "마나"
+      },
+      "range": "1150",
+      "maxRank": 5,
+      "image": "EzrealW.png"
+    },
+    {
+      "slot": "E",
+      "name": "비전 이동",
+      "description": "이즈리얼이 목표 위치로 순간이동하여 가장 가까운 적을 향해 유도 화살을 발사합니다. 정수의 흐름에 맞은 대상을 우선적으로 공격합니다.",
+      "cooldown": "26/23/20/17/14",
+      "cost": {
+        "amount": "70",
+        "resource": "마나"
+      },
+      "range": "475",
+      "maxRank": 5,
+      "image": "EzrealE.png"
+    },
+    {
+      "slot": "R",
+      "name": "정조준 일격",
+      "description": "이즈리얼이 힘을 모은 후 강력한 에너지를 발사해 관통하는 적 모두에게 큰 피해를 입힙니다. (에픽 몬스터를 제외한 몬스터와 미니언 대상으로는 피해량이 감소합니다.)",
+      "cooldown": "120/105/90",
+      "cost": {
+        "amount": "100",
+        "resource": "마나"
+      },
+      "range": "전역",
+      "maxRank": 3,
+      "image": "EzrealR.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "81000",
+      "num": 0,
+      "name": "이즈리얼",
+      "hasChromas": false
+    },
+    {
+      "id": "81001",
+      "num": 1,
+      "name": "노팅엄 이즈리얼",
+      "hasChromas": false
+    },
+    {
+      "id": "81002",
+      "num": 2,
+      "name": "공격수 이즈리얼",
+      "hasChromas": false
+    },
+    {
+      "id": "81003",
+      "num": 3,
+      "name": "서릿빛 이즈리얼",
+      "hasChromas": true
+    },
+    {
+      "id": "81004",
+      "num": 4,
+      "name": "탐험가 이즈리얼",
+      "hasChromas": false
+    },
+    {
+      "id": "81005",
+      "num": 5,
+      "name": "펄스 건 이즈리얼",
+      "hasChromas": false
+    },
+    {
+      "id": "81006",
+      "num": 6,
+      "name": "TPA 이즈리얼",
+      "hasChromas": false
+    },
+    {
+      "id": "81007",
+      "num": 7,
+      "name": "연미복 이즈리얼",
+      "hasChromas": true
+    },
+    {
+      "id": "81008",
+      "num": 8,
+      "name": "스페이드의 에이스 이즈리얼",
+      "hasChromas": false
+    },
+    {
+      "id": "81009",
+      "num": 9,
+      "name": "아케이드 이즈리얼",
+      "hasChromas": false
+    },
+    {
+      "id": "81018",
+      "num": 18,
+      "name": "별 수호자 이즈리얼",
+      "hasChromas": false
+    },
+    {
+      "id": "81019",
+      "num": 19,
+      "name": "삼성 갤럭시 이즈리얼",
+      "hasChromas": true
+    },
+    {
+      "id": "81020",
+      "num": 20,
+      "name": "파자마 수호자 이즈리얼",
+      "hasChromas": false
+    },
+    {
+      "id": "81021",
+      "num": 21,
+      "name": "전투사관학교 이즈리얼",
+      "hasChromas": true
+    },
+    {
+      "id": "81022",
+      "num": 22,
+      "name": "초능력특공대 이즈리얼",
+      "hasChromas": false
+    },
+    {
+      "id": "81023",
+      "num": 23,
+      "name": "프레스티지 초능력특공대 이즈리얼",
+      "hasChromas": false
+    },
+    {
+      "id": "81025",
+      "num": 25,
+      "name": "도자기 수호자 이즈리얼",
+      "hasChromas": false
+    },
+    {
+      "id": "81033",
+      "num": 33,
+      "name": "요정 왕국 이즈리얼",
+      "hasChromas": false
+    },
+    {
+      "id": "81043",
+      "num": 43,
+      "name": "HEARTSTEEL 이즈리얼",
+      "hasChromas": false
+    },
+    {
+      "id": "81044",
+      "num": 44,
+      "name": "천상비늘 이즈리얼",
+      "hasChromas": true
+    },
+    {
+      "id": "81054",
+      "num": 54,
+      "name": "프레스티지 천상비늘 이즈리얼",
+      "hasChromas": false
+    },
+    {
+      "id": "81065",
+      "num": 65,
+      "name": "검은 장미단의 가면 무도회 이즈리얼",
+      "hasChromas": false
+    },
+    {
+      "id": "81078",
+      "num": 78,
+      "name": "HEARTSTEEL Live My Life 이즈리얼",
+      "hasChromas": false
+    }
+  ]
+}

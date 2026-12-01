@@ -1,0 +1,184 @@
+{
+  "id": "XinZhao",
+  "key": "5",
+  "name": "신 짜오",
+  "title": "데마시아의 호위무사",
+  "roles": [
+    "jungle"
+  ],
+  "difficulty": 1,
+  "difficultyScore": 2,
+  "tags": [
+    "Fighter",
+    "Tank"
+  ],
+  "lore": "신 짜오는 데마시아를 통치하는 라이트실드 왕조에 충성을 바치는 결의에 가득 찬 전사이다. 신 짜오는 한 때 녹서스의 검투사로 싸우는 형벌에 처해져 셀 수 없이 많은 시합에서 살아남았지만 데마시아 군이 신 짜오를 해방시켜 준 후, 용감한 해방군인 데마시아 군에 목숨을 다해 충성하기로 맹세했다. 손에 익은 삼조창으로 무장한 신 짜오는 이제 자신을 받아들여 준 데마시아 왕국을 위해 어떤 적이 어떠한 상황에서 달려든다 해도 담대하게 맞선다.",
+  "resource": "마나",
+  "info": {
+    "attack": 8,
+    "defense": 6,
+    "magic": 3,
+    "difficulty": 2
+  },
+  "stats": {
+    "hp": 620,
+    "hpperlevel": 106,
+    "mp": 274,
+    "mpperlevel": 55,
+    "movespeed": 345,
+    "armor": 35,
+    "armorperlevel": 4.4,
+    "spellblock": 32,
+    "spellblockperlevel": 2.05,
+    "attackrange": 175,
+    "hpregen": 8,
+    "hpregenperlevel": 0.7,
+    "mpregen": 7.25,
+    "mpregenperlevel": 0.45,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 63,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 3.5,
+    "attackspeed": 0.645
+  },
+  "passive": {
+    "name": "결심",
+    "description": "세 번째 기본 공격 시마다 추가 피해를 입히고 자신의 체력을 회복합니다.",
+    "image": "XinZhaoReworkP.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "삼조격",
+      "description": "신 짜오의 다음 세 번의 기본 공격이 더 큰 피해를 입히고, 세 번째 공격에서 상대를 공중으로 띄웁니다.",
+      "cooldown": "7/6.5/6/5.5/5",
+      "cost": {
+        "amount": "30",
+        "resource": "마나"
+      },
+      "range": "375",
+      "maxRank": 5,
+      "image": "XinZhaoQ.png"
+    },
+    {
+      "slot": "W",
+      "name": "풍전참뢰",
+      "description": "신 짜오가 창으로 앞을 가른 뒤 그대로 찌릅니다. 적중당한 적은 둔화되며 도전 받은 상태가 됩니다.",
+      "cooldown": "12/11/10/9/8",
+      "cost": {
+        "amount": "60",
+        "resource": "마나"
+      },
+      "range": "1000",
+      "maxRank": 5,
+      "image": "XinZhaoW.png"
+    },
+    {
+      "slot": "E",
+      "name": "무쌍돌격",
+      "description": "신 짜오가 적에게 돌격하여 공격 속도를 얻고 그 지점에 있던 모든 적에게 피해를 입히며 잠시 둔화시킵니다. 도전 받은 상태인 대상에게는 이 스킬의 사거리가 증가합니다.",
+      "cooldown": "11",
+      "cost": {
+        "amount": "60",
+        "resource": "마나"
+      },
+      "range": "650",
+      "maxRank": 5,
+      "image": "XinZhaoE.png"
+    },
+    {
+      "slot": "R",
+      "name": "현월수호",
+      "description": "기본 지속 효과로 신 짜오가 자신이 최근에 피해를 입힌 적에게 도전합니다. 사용 시, 신 짜오가 주위 적들에게 각 유닛의 현재 체력에 비례한 피해를 입히고 도전 받지 않은 대상을 뒤로 밀어내며 일정 거리 밖에 있는 적 챔피언에게 피해를 받지 않는 상태가 됩니다.",
+      "cooldown": "120/110/100",
+      "cost": {
+        "amount": "100",
+        "resource": "마나"
+      },
+      "range": "500",
+      "maxRank": 3,
+      "image": "XinZhaoR.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "5000",
+      "num": 0,
+      "name": "신 짜오",
+      "hasChromas": false
+    },
+    {
+      "id": "5001",
+      "num": 1,
+      "name": "특공대 신 짜오",
+      "hasChromas": false
+    },
+    {
+      "id": "5002",
+      "num": 2,
+      "name": "제국의 신 짜오",
+      "hasChromas": false
+    },
+    {
+      "id": "5003",
+      "num": 3,
+      "name": "검투사 신 짜오",
+      "hasChromas": false
+    },
+    {
+      "id": "5004",
+      "num": 4,
+      "name": "윙드후사르 신 짜오",
+      "hasChromas": false
+    },
+    {
+      "id": "5005",
+      "num": 5,
+      "name": "대장군 신 짜오",
+      "hasChromas": true
+    },
+    {
+      "id": "5006",
+      "num": 6,
+      "name": "비밀요원 신 짜오",
+      "hasChromas": false
+    },
+    {
+      "id": "5013",
+      "num": 13,
+      "name": "용 사냥꾼 신 짜오",
+      "hasChromas": true
+    },
+    {
+      "id": "5020",
+      "num": 20,
+      "name": "우주의 수호자 신 짜오",
+      "hasChromas": true
+    },
+    {
+      "id": "5027",
+      "num": 27,
+      "name": "습격자 신 짜오",
+      "hasChromas": true
+    },
+    {
+      "id": "5036",
+      "num": 36,
+      "name": "불꽃놀이 신 짜오",
+      "hasChromas": true
+    },
+    {
+      "id": "5047",
+      "num": 47,
+      "name": "황혼의 시험 신 짜오",
+      "hasChromas": false
+    },
+    {
+      "id": "5053",
+      "num": 53,
+      "name": "T1 신 짜오",
+      "hasChromas": false
+    }
+  ]
+}

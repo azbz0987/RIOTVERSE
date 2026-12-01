@@ -1,0 +1,199 @@
+{
+  "id": "Teemo",
+  "key": "17",
+  "name": "티모",
+  "title": "날쌘 정찰병",
+  "roles": [
+    "top"
+  ],
+  "difficulty": 2,
+  "difficultyScore": 6,
+  "tags": [
+    "Marksman",
+    "Mage"
+  ],
+  "lore": "어떤 위협에도 꿈쩍 않는 티모는 끝 모를 적극성과 쾌활함으로 세상을 정찰한다. 티모는 확고한 도덕성을 가진 요들로, 밴들 시티의 정찰대 강령을 따르는 것을 자랑스럽게 여긴다. 강령을 얼마나 열심히 따르는지 그의 행동이 가져올 더 넓은 결과를 깨닫지 못하기도 한다. 더러 정찰대의 존재에 의문을 품는 자들도 있지만, 한 가지는 분명하다. 티모의 신념은 절대 얕잡아봐서는 안 된다.",
+  "resource": "마나",
+  "info": {
+    "attack": 5,
+    "defense": 3,
+    "magic": 7,
+    "difficulty": 6
+  },
+  "stats": {
+    "hp": 615,
+    "hpperlevel": 104,
+    "mp": 334,
+    "mpperlevel": 25,
+    "movespeed": 330,
+    "armor": 24,
+    "armorperlevel": 4.5,
+    "spellblock": 30,
+    "spellblockperlevel": 1.3,
+    "attackrange": 500,
+    "hpregen": 5.5,
+    "hpregenperlevel": 0.65,
+    "mpregen": 9.6,
+    "mpregenperlevel": 0.45,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 54,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 3.38,
+    "attackspeed": 0.69
+  },
+  "passive": {
+    "name": "유격 전투",
+    "description": "티모가 아무 행동도 하지 않고 잠시 서 있으면 무기한 투명 상태가 됩니다. 수풀 속에서는 이동 중에도 투명 상태에 돌입해 유지할 수 있습니다. 투명 상태에서 벗어나면 기습공격 효과를 얻어 몇 초간 공격 속도가 증가합니다.",
+    "image": "TeemoPassive.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "실명 다트",
+      "description": "강력한 독으로 적의 시야를 가리고 피해를 입힙니다. 지속시간 동안 대상을 실명시킵니다.",
+      "cooldown": "7",
+      "cost": {
+        "amount": "70/75/80/85/90",
+        "resource": "마나"
+      },
+      "range": "680",
+      "maxRank": 5,
+      "image": "TeemoQ.png"
+    },
+    {
+      "slot": "W",
+      "name": "신속한 이동",
+      "description": "티모의 이동 속도가 증가합니다. 포탑이나 적 챔피언에게 공격받으면 효과가 중단됩니다. 티모는 짧은 시간 공격당하지 않으면 다시 이동 속도 증가 효과를 얻을 수 있습니다.",
+      "cooldown": "14",
+      "cost": {
+        "amount": "40",
+        "resource": "마나"
+      },
+      "range": "20",
+      "maxRank": 5,
+      "image": "TeemoW.png"
+    },
+    {
+      "slot": "E",
+      "name": "맹독 다트",
+      "description": "티모의 기본 공격 %i:OnHit% 적중 시 적은 중독되어 4초 동안 매초 피해를 입습니다. 기본 공격을 맞힐 때마다 독 피해도 같이 들어갑니다.",
+      "cooldown": null,
+      "cost": null,
+      "range": "680",
+      "maxRank": 5,
+      "image": "TeemoE.png"
+    },
+    {
+      "slot": "R",
+      "name": "유독성 함정",
+      "description": "티모가 가방에 있던 버섯을 사용하여 폭발성 독 함정을 던집니다. 적이 함정을 밟으면 독 구름이 퍼져 나와 몇 초에 걸쳐 적의 이동 속도를 늦추고 피해를 입힙니다. 버섯 위에 새 버섯을 던져서 튕기면 더 멀리까지 함정을 설치할 수 있습니다.",
+      "cooldown": "0.25",
+      "cost": {
+        "amount": "75/55/35",
+        "resource": "마나"
+      },
+      "range": "600/750/900",
+      "maxRank": 3,
+      "image": "TeemoR.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "17000",
+      "num": 0,
+      "name": "티모",
+      "hasChromas": false
+    },
+    {
+      "id": "17001",
+      "num": 1,
+      "name": "행복한 엘프 티모",
+      "hasChromas": false
+    },
+    {
+      "id": "17002",
+      "num": 2,
+      "name": "정찰부대 티모",
+      "hasChromas": false
+    },
+    {
+      "id": "17003",
+      "num": 3,
+      "name": "오소리 티모",
+      "hasChromas": false
+    },
+    {
+      "id": "17004",
+      "num": 4,
+      "name": "우주비행사 티모",
+      "hasChromas": true
+    },
+    {
+      "id": "17005",
+      "num": 5,
+      "name": "복실복실 티모",
+      "hasChromas": true
+    },
+    {
+      "id": "17006",
+      "num": 6,
+      "name": "슈퍼 티모",
+      "hasChromas": false
+    },
+    {
+      "id": "17007",
+      "num": 7,
+      "name": "판다 티모",
+      "hasChromas": false
+    },
+    {
+      "id": "17008",
+      "num": 8,
+      "name": "오메가 분대 티모",
+      "hasChromas": true
+    },
+    {
+      "id": "17014",
+      "num": 14,
+      "name": "작은 악마 티모",
+      "hasChromas": true
+    },
+    {
+      "id": "17018",
+      "num": 18,
+      "name": "꿀잼 티모",
+      "hasChromas": true
+    },
+    {
+      "id": "17025",
+      "num": 25,
+      "name": "영혼의 꽃 티모",
+      "hasChromas": false
+    },
+    {
+      "id": "17027",
+      "num": 27,
+      "name": "프레스티지 영혼의 꽃 티모",
+      "hasChromas": false
+    },
+    {
+      "id": "17037",
+      "num": 37,
+      "name": "불꽃놀이 티모",
+      "hasChromas": true
+    },
+    {
+      "id": "17047",
+      "num": 47,
+      "name": "우주 그루브 티모",
+      "hasChromas": true
+    },
+    {
+      "id": "17054",
+      "num": 54,
+      "name": "영혼의 꽃 온천 티모",
+      "hasChromas": true
+    }
+  ]
+}

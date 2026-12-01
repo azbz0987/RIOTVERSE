@@ -1,0 +1,185 @@
+{
+  "id": "Senna",
+  "key": "235",
+  "name": "세나",
+  "title": "구원자",
+  "roles": [
+    "support",
+    "adc"
+  ],
+  "difficulty": 2,
+  "difficultyScore": 7,
+  "tags": [
+    "Support",
+    "Marksman"
+  ],
+  "lore": "어린 시절부터 초자연적인 검은 안개에 쫓기는 저주를 받은 세나는 빛의 감시자들이라는 신성한 조직에 합류하여 검은 안개에 맹렬히 저항하지만, 잔혹한 악령 쓰레쉬의 손에 쓰러지고 랜턴에 영혼을 사로잡히게 된다. 그러나 희망을 잃지 않은 그녀는 랜턴 안에서 안개의 힘을 활용하는 법을 배워 완전히 새로운 모습으로 다시 태어난다. 제 빛과 어둠을 모두 다스릴 수 있게 된 세나는 검은 안개를 자멸케 하고자 한다. 세나의 유물 무기가 불을 뿜을 때마다, 검은 안개에 희생된 영혼은 구원을 받는다.",
+  "resource": "마나",
+  "info": {
+    "attack": 7,
+    "defense": 2,
+    "magic": 6,
+    "difficulty": 7
+  },
+  "stats": {
+    "hp": 530,
+    "hpperlevel": 89,
+    "mp": 350,
+    "mpperlevel": 45,
+    "movespeed": 330,
+    "armor": 25,
+    "armorperlevel": 4,
+    "spellblock": 33,
+    "spellblockperlevel": 1.1,
+    "attackrange": 600,
+    "hpregen": 3.5,
+    "hpregenperlevel": 0.55,
+    "mpregen": 11.5,
+    "mpregenperlevel": 0.7,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 50,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 2.6,
+    "attackspeed": 0.625
+  },
+  "passive": {
+    "name": "면죄",
+    "description": "세나 근처에서 유닛이 쓰러지면 그 영혼이 주기적으로 검은 안개에 갇히게 됩니다. 세나는 해당 영혼을 공격하여 영혼을 죽음 속에 가둔 안개를 흡수하고 영혼을 해방시킬 수 있습니다. 안개는 세나의 유물포를 강화시켜 추가 공격력, 공격 사거리, 치명타 확률을 부여합니다.\n\n세나의 유물포 공격 속도가 느려지고 추가 피해를 입히며 잠시 공격 대상의 이동 속도를 일부 흡수합니다.",
+    "image": "Senna_Passive.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "꿰뚫는 어둠",
+      "description": "세나가 유물포의 두 총열에서 대상을 관통하는 빛과 그림자를 발사하여 아군의 체력을 회복시키고 적에게는 피해를 줍니다.",
+      "cooldown": "15",
+      "cost": {
+        "amount": "70/80/90/100/110",
+        "resource": "마나"
+      },
+      "range": "600",
+      "maxRank": 5,
+      "image": "SennaQ.png"
+    },
+    {
+      "slot": "W",
+      "name": "마지막 포옹",
+      "description": "세나가 검은 안개의 파동을 방출합니다. 검은 안개가 적에게 적중하면 맹렬히 달라붙어 잠시 후 해당 적과 주변의 모든 적을 속박합니다.",
+      "cooldown": "11",
+      "cost": {
+        "amount": "50/55/60/65/70",
+        "resource": "마나"
+      },
+      "range": "1250",
+      "maxRank": 5,
+      "image": "SennaW.png"
+    },
+    {
+      "slot": "E",
+      "name": "검은 안개의 저주",
+      "description": "세나가 어둠을 받아들이고 망령이 되어 무기에 흡수된 검은 안개를 폭풍으로 만듭니다. 폭풍 속에 들어간 아군은 위장 상태가 되며 세나처럼 망령이 됩니다. 망령이 되면 추가 이동 속도를 얻고 대상으로 지정할 수 없는 상태가 되며 정체를 숨길 수 있습니다.",
+      "cooldown": "26/24.5/23/21.5/20",
+      "cost": {
+        "amount": "70",
+        "resource": "마나"
+      },
+      "range": "400",
+      "maxRank": 5,
+      "image": "SennaE.png"
+    },
+    {
+      "slot": "R",
+      "name": "여명의 그림자",
+      "description": "세나가 쓰러진 감시자들의 유물석으로부터 힘을 빌려 유물포를 해체한 후 신성한 빛과 그림자로 변형시킵니다. 그리고 전장을 가득 채우는 광선을 쏘아 아군에게 보호막을 부여하고 적에게는 피해를 줍니다.",
+      "cooldown": "140/120/100",
+      "cost": {
+        "amount": "100",
+        "resource": "마나"
+      },
+      "range": "전역",
+      "maxRank": 3,
+      "image": "SennaR.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "235000",
+      "num": 0,
+      "name": "세나",
+      "hasChromas": false
+    },
+    {
+      "id": "235001",
+      "num": 1,
+      "name": "True Damage 세나",
+      "hasChromas": true
+    },
+    {
+      "id": "235009",
+      "num": 9,
+      "name": "프레스티지 True Damage 세나",
+      "hasChromas": false
+    },
+    {
+      "id": "235010",
+      "num": 10,
+      "name": "하이 눈 세나",
+      "hasChromas": true
+    },
+    {
+      "id": "235016",
+      "num": 16,
+      "name": "프로젝트: 세나",
+      "hasChromas": true
+    },
+    {
+      "id": "235026",
+      "num": 26,
+      "name": "달을 삼킨 세나",
+      "hasChromas": true
+    },
+    {
+      "id": "235027",
+      "num": 27,
+      "name": "프레스티지 달을 삼킨 세나",
+      "hasChromas": false
+    },
+    {
+      "id": "235036",
+      "num": 36,
+      "name": "마녀 세나",
+      "hasChromas": true
+    },
+    {
+      "id": "235046",
+      "num": 46,
+      "name": "별 수호자 세나",
+      "hasChromas": true
+    },
+    {
+      "id": "235056",
+      "num": 56,
+      "name": "겨울의 축복 세나",
+      "hasChromas": false
+    },
+    {
+      "id": "235063",
+      "num": 63,
+      "name": "정의의 가면 세나",
+      "hasChromas": false
+    },
+    {
+      "id": "235072",
+      "num": 72,
+      "name": "전장의 사냥개 세나",
+      "hasChromas": false
+    },
+    {
+      "id": "235081",
+      "num": 81,
+      "name": "True Damage Know My Name 세나",
+      "hasChromas": false
+    }
+  ]
+}

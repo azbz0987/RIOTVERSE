@@ -1,0 +1,178 @@
+{
+  "id": "Nautilus",
+  "key": "111",
+  "name": "노틸러스",
+  "title": "심해의 타이탄",
+  "roles": [
+    "support"
+  ],
+  "difficulty": 2,
+  "difficultyScore": 6,
+  "tags": [
+    "Tank",
+    "Support"
+  ],
+  "lore": "빌지워터에는 처음으로 물에 잠긴 부두만큼이나 오래되었다는 쓸쓸한 전설이 하나 있다. 육중한 갑옷을 걸친 노틸러스라는 이름의 거인이 푸른 불꽃 제도 해안가의 검푸른 물을 배회한다는 이야기이다. 이제는 기억나지도 않을 복수심에 사로잡힌 그는 예고도 없이 거대한 닻을 휘둘러 가여운 자들을 구하고 탐욕스러운 자들을 죽음으로 인도한다. '빌지워터의 공물'이라는 절대 어겨선 안 될 약속을 잊은 자들을 바닷속으로 끌고 들어가며, 끌려들어 간 자는 누구도 그곳에서 살아 돌아올 수 없다고 한다.",
+  "resource": "마나",
+  "info": {
+    "attack": 4,
+    "defense": 6,
+    "magic": 6,
+    "difficulty": 6
+  },
+  "stats": {
+    "hp": 646,
+    "hpperlevel": 100,
+    "mp": 400,
+    "mpperlevel": 47,
+    "movespeed": 325,
+    "armor": 39,
+    "armorperlevel": 4.95,
+    "spellblock": 32,
+    "spellblockperlevel": 2.05,
+    "attackrange": 175,
+    "hpregen": 8.5,
+    "hpregenperlevel": 0.55,
+    "mpregen": 8.65,
+    "mpregenperlevel": 0.5,
+    "crit": 0,
+    "critperlevel": 0,
+    "attackdamage": 58,
+    "attackdamageperlevel": 0,
+    "attackspeedperlevel": 1,
+    "attackspeed": 0.706
+  },
+  "passive": {
+    "name": "강력한 일격",
+    "description": "노틸러스가 대상에 대한 첫 기본 공격 시 추가 물리 피해를 입히고 잠시 속박합니다.",
+    "image": "Nautilus_StaggeringBlow.png"
+  },
+  "spells": [
+    {
+      "slot": "Q",
+      "name": "닻줄 견인",
+      "description": "노틸러스가 전방으로 닻을 던집니다.  닻이 적을 맞히면 노틸러스와 대상이 가까이 당겨지며 대상에게 마법 피해를 입힙니다. 닻이 지형을 맞히면 노틸러스가 지형 쪽으로 끌려갑니다.",
+      "cooldown": "14/13/12/11/10",
+      "cost": {
+        "amount": "60",
+        "resource": "마나"
+      },
+      "range": "1150",
+      "maxRank": 5,
+      "image": "NautilusAnchorDrag.png"
+    },
+    {
+      "slot": "W",
+      "name": "타이탄의 분노",
+      "description": "노틸러스가 잠시 보호막을 얻습니다. 보호막이 지속되는 동안 노틸러스의 기본 공격은 대상과 대상 주위의 적에게 지속 피해를 입힙니다.",
+      "cooldown": "12",
+      "cost": {
+        "amount": "60",
+        "resource": "마나"
+      },
+      "range": "350",
+      "maxRank": 5,
+      "image": "NautilusPiercingGaze.png"
+    },
+    {
+      "slot": "E",
+      "name": "역조",
+      "description": "노틸러스가 주위에 세 번의 폭발을 일으킵니다. 폭발할 때마다 적에게 피해를 입히고 둔화시킵니다.",
+      "cooldown": "7/6.5/6/5.5/5",
+      "cost": {
+        "amount": "50/60/70/80/90",
+        "resource": "마나"
+      },
+      "range": "600",
+      "maxRank": 5,
+      "image": "NautilusSplashZone.png"
+    },
+    {
+      "slot": "R",
+      "name": "폭뢰",
+      "description": "지면에 충격파를 발사하면 상대방을 추적해 갑니다. 충격파는 위의 지면을 찢으며 적들을 공중으로 띄웁니다. 충격파가 상대방에게 닿으면 폭발하여 대상을 공중으로 띄우고 기절시킵니다.",
+      "cooldown": "120/100/80",
+      "cost": {
+        "amount": "100",
+        "resource": "마나"
+      },
+      "range": "825",
+      "maxRank": 3,
+      "image": "NautilusGrandLine.png"
+    }
+  ],
+  "skins": [
+    {
+      "id": "111000",
+      "num": 0,
+      "name": "노틸러스",
+      "hasChromas": false
+    },
+    {
+      "id": "111001",
+      "num": 1,
+      "name": "아틀란티스 노틸러스",
+      "hasChromas": false
+    },
+    {
+      "id": "111002",
+      "num": 2,
+      "name": "지하 세계 노틸러스",
+      "hasChromas": false
+    },
+    {
+      "id": "111003",
+      "num": 3,
+      "name": "우주비행사 노틸러스",
+      "hasChromas": true
+    },
+    {
+      "id": "111004",
+      "num": 4,
+      "name": "심판자 노틸러스",
+      "hasChromas": false
+    },
+    {
+      "id": "111005",
+      "num": 5,
+      "name": "파괴의 신 노틸러스",
+      "hasChromas": false
+    },
+    {
+      "id": "111006",
+      "num": 6,
+      "name": "정복자 노틸러스",
+      "hasChromas": false
+    },
+    {
+      "id": "111009",
+      "num": 9,
+      "name": "전설의 산수화 노틸러스",
+      "hasChromas": false
+    },
+    {
+      "id": "111018",
+      "num": 18,
+      "name": "공포의 밤 노틸러스",
+      "hasChromas": false
+    },
+    {
+      "id": "111027",
+      "num": 27,
+      "name": "우주 성기사 노틸러스",
+      "hasChromas": false
+    },
+    {
+      "id": "111036",
+      "num": 36,
+      "name": "야성의 수정 노틸러스",
+      "hasChromas": false
+    },
+    {
+      "id": "111039",
+      "num": 39,
+      "name": "페트리사이트 노틸러스",
+      "hasChromas": false
+    }
+  ]
+}
