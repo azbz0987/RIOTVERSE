@@ -7,7 +7,7 @@ import { cn } from '@/lib/cn';
 import { loadingArt, splashArt } from '@/lib/ddragon';
 import type { ChampionDetail } from '@/types/champion';
 
-/** Time each skin stays on the stage before sliding to the next. */
+/** Time each skin stays on the stage before sliding to the next (the slide animation itself is 0.75 s). */
 const SLIDE_MS = 5000;
 /** After the user swipes the thumbnail strip by touch, autoplay waits this long so it does not fight the swipe. */
 const IDLE_AFTER_STRIP_TOUCH_MS = 3000;
@@ -234,7 +234,7 @@ export function SkinGallery({ champion, selected, onSelect }: SkinGalleryProps) 
 
           {/* Timer bar */}
           {count > 1 && (
-            <span aria-hidden className="absolute inset-x-0 bottom-0 h-1.5 bg-bg/70 md:h-2">
+            <span aria-hidden className="absolute inset-x-0 bottom-0 h-[5px] bg-bg/70">
               <span
                 ref={barRef}
                 className={cn(
