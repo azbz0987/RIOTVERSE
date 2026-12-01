@@ -44,7 +44,11 @@
   "passive": {
     "name": "관통상",
     "description": "스킬 사용 후 다음 기본 공격이 경로에 있는 적을 모두 관통하고 깃털을 남깁니다.",
-    "image": "XayahPassive.png"
+    "image": "XayahPassive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -58,7 +62,11 @@
       },
       "range": "400",
       "maxRank": 5,
-      "image": "XayahQ.png"
+      "image": "XayahQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -71,7 +79,11 @@
       },
       "range": "1000",
       "maxRank": 5,
-      "image": "XayahW.png"
+      "image": "XayahW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -84,7 +96,11 @@
       },
       "range": "2000",
       "maxRank": 5,
-      "image": "XayahE.png"
+      "image": "XayahE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -97,7 +113,11 @@
       },
       "range": "450",
       "maxRank": 3,
-      "image": "XayahR.png"
+      "image": "XayahR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

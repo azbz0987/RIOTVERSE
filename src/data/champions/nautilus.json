@@ -45,7 +45,11 @@
   "passive": {
     "name": "강력한 일격",
     "description": "노틸러스가 대상에 대한 첫 기본 공격 시 추가 물리 피해를 입히고 잠시 속박합니다.",
-    "image": "Nautilus_StaggeringBlow.png"
+    "image": "Nautilus_StaggeringBlow.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "1150",
       "maxRank": 5,
-      "image": "NautilusAnchorDrag.png"
+      "image": "NautilusAnchorDrag.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "350",
       "maxRank": 5,
-      "image": "NautilusPiercingGaze.png"
+      "image": "NautilusPiercingGaze.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "600",
       "maxRank": 5,
-      "image": "NautilusSplashZone.png"
+      "image": "NautilusSplashZone.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "825",
       "maxRank": 3,
-      "image": "NautilusGrandLine.png"
+      "image": "NautilusGrandLine.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

@@ -45,7 +45,11 @@
   "passive": {
     "name": "영원한 기쁨",
     "description": "미니언에게 최후의 일격을 가하면 경험치를 추가로 획득하며, 주변 아군이 부여하는 체력 회복 및 보호막 효과를 강화하고 공유합니다.",
-    "image": "NIlahP.png"
+    "image": "NIlahP.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "600",
       "maxRank": 5,
-      "image": "NilahQ.png"
+      "image": "NilahQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "150",
       "maxRank": 5,
-      "image": "NilahW.png"
+      "image": "NilahW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "550",
       "maxRank": 5,
-      "image": "NilahE.png"
+      "image": "NilahE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "400",
       "maxRank": 3,
-      "image": "NilahR.png"
+      "image": "NilahR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

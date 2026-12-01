@@ -45,7 +45,11 @@
   "passive": {
     "name": "무해한 허수아비",
     "description": "피들스틱의 장신구는 허수아비로 대체됩니다.",
-    "image": "FiddlesticksP.png"
+    "image": "FiddlesticksP.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "575",
       "maxRank": 5,
-      "image": "FiddleSticksQ.png"
+      "image": "FiddleSticksQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "650",
       "maxRank": 5,
-      "image": "FiddleSticksW.png"
+      "image": "FiddleSticksW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "850",
       "maxRank": 5,
-      "image": "FiddleSticksE.png"
+      "image": "FiddleSticksE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "800",
       "maxRank": 3,
-      "image": "FiddleSticksR.png"
+      "image": "FiddleSticksR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

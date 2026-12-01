@@ -45,7 +45,11 @@
   "passive": {
     "name": "타오르는 힘",
     "description": "밀리오의 스킬에 닿은 아군은 다음 공격으로 큰 추가 피해를 입히고 대상을 불태웁니다.",
-    "image": "Milio_P.png"
+    "image": "Milio_P.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "1200",
       "maxRank": 5,
-      "image": "MilioQ.png"
+      "image": "MilioQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "350",
       "maxRank": 5,
-      "image": "MilioW.png"
+      "image": "MilioW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "650",
       "maxRank": 5,
-      "image": "MilioE.png"
+      "image": "MilioE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "700",
       "maxRank": 3,
-      "image": "MilioR.png"
+      "image": "MilioR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

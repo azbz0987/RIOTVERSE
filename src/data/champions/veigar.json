@@ -44,7 +44,11 @@
   "passive": {
     "name": "극악무도",
     "description": "룬테라에서 가장 강력한 악의 원천인 베이가는 점점 더 강해지고 있습니다. 적 챔피언에게 스킬을 적중시키거나 처치에 관여할 때마다 주문력이 영구적으로 증가합니다.",
-    "image": "VeigarEntropy.png"
+    "image": "VeigarEntropy.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -58,7 +62,11 @@
       },
       "range": "1000",
       "maxRank": 5,
-      "image": "VeigarBalefulStrike.png"
+      "image": "VeigarBalefulStrike.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -71,7 +79,11 @@
       },
       "range": "950",
       "maxRank": 5,
-      "image": "VeigarDarkMatter.png"
+      "image": "VeigarDarkMatter.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -84,7 +96,11 @@
       },
       "range": "725",
       "maxRank": 5,
-      "image": "VeigarEventHorizon.png"
+      "image": "VeigarEventHorizon.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -97,7 +113,11 @@
       },
       "range": "650",
       "maxRank": 3,
-      "image": "VeigarR.png"
+      "image": "VeigarR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

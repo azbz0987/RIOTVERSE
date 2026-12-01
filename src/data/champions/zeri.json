@@ -44,7 +44,11 @@
   "passive": {
     "name": "살아있는 배터리",
     "description": "제리의 기본 공격은 마법 피해를 입히며 스킬로 간주됩니다. 이동하거나 집중 사격을 사용하면 제리의 스파크 팩에 에너지가 쌓입니다. 완전히 충전되면 제리의 다음 기본 공격이 추가 피해를 입힙니다.",
-    "image": "ZeriP.png"
+    "image": "ZeriP.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -55,7 +59,11 @@
       "cost": null,
       "range": "700",
       "maxRank": 5,
-      "image": "ZeriQ.png"
+      "image": "ZeriQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -68,7 +76,11 @@
       },
       "range": "1150",
       "maxRank": 5,
-      "image": "ZeriW.png"
+      "image": "ZeriW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -81,7 +93,11 @@
       },
       "range": "전역",
       "maxRank": 5,
-      "image": "ZeriE.png"
+      "image": "ZeriE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -94,7 +110,11 @@
       },
       "range": "800",
       "maxRank": 3,
-      "image": "ZeriR.png"
+      "image": "ZeriR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

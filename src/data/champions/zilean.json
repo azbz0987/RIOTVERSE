@@ -45,7 +45,11 @@
   "passive": {
     "name": "시간의 유리병",
     "description": "질리언은 시간을 경험치의 형태로 보존하여 아군에게 줄 수 있습니다. 아군의 레벨을 올려줄 수 있을 만큼 경험치가 모이면 해당 아군을 우클릭하여 건네줄 수 있습니다. 질리언 역시 아군에게 준 만큼의 경험치를 얻습니다.",
-    "image": "Zilean_Passive.png"
+    "image": "Zilean_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "900",
       "maxRank": 5,
-      "image": "ZileanQ.png"
+      "image": "ZileanQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -69,7 +77,11 @@
       "cost": null,
       "range": "600",
       "maxRank": 5,
-      "image": "ZileanW.png"
+      "image": "ZileanW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -82,7 +94,10 @@
       },
       "range": "550",
       "maxRank": 5,
-      "image": "TimeWarp.png"
+      "image": "TimeWarp.png",
+      "video": [
+        "webm"
+      ]
     },
     {
       "slot": "R",
@@ -95,7 +110,11 @@
       },
       "range": "900",
       "maxRank": 3,
-      "image": "ChronoShift.png"
+      "image": "ChronoShift.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

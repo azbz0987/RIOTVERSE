@@ -45,7 +45,11 @@
   "passive": {
     "name": "죽음 극복",
     "description": "카서스가 죽으면 영혼이 되어 스킬을 사용할 수 있습니다.",
-    "image": "Karthus_Passive.png"
+    "image": "Karthus_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "875",
       "maxRank": 5,
-      "image": "KarthusLayWasteA1.png"
+      "image": "KarthusLayWasteA1.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "1000",
       "maxRank": 5,
-      "image": "KarthusWallOfPain.png"
+      "image": "KarthusWallOfPain.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -82,7 +94,11 @@
       "cost": null,
       "range": "550",
       "maxRank": 5,
-      "image": "KarthusDefile.png"
+      "image": "KarthusDefile.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -95,7 +111,11 @@
       },
       "range": "10000",
       "maxRank": 3,
-      "image": "KarthusFallenOne.png"
+      "image": "KarthusFallenOne.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

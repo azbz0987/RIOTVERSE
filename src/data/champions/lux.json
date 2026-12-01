@@ -46,7 +46,11 @@
   "passive": {
     "name": "광채",
     "description": "럭스의 공격 스킬은 몇 초 동안 적을 빛의 에너지로 가득 채웁니다. 럭스의 기본 공격으로 이 에너지를 불태우면 적은 럭스의 레벨에 비례하는 추가 마법 피해를 받습니다.",
-    "image": "LuxIlluminatingFraulein.png"
+    "image": "LuxIlluminatingFraulein.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -60,7 +64,11 @@
       },
       "range": "1175",
       "maxRank": 5,
-      "image": "LuxLightBinding.png"
+      "image": "LuxLightBinding.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -73,7 +81,11 @@
       },
       "range": "1150",
       "maxRank": 5,
-      "image": "LuxPrismaticWave.png"
+      "image": "LuxPrismaticWave.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -86,7 +98,11 @@
       },
       "range": "1100",
       "maxRank": 5,
-      "image": "LuxLightStrikeKugel.png"
+      "image": "LuxLightStrikeKugel.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -99,7 +115,11 @@
       },
       "range": "3340",
       "maxRank": 3,
-      "image": "LuxR.png"
+      "image": "LuxR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

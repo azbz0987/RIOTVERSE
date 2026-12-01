@@ -44,7 +44,11 @@
   "passive": {
     "name": "반짝반짝!",
     "description": "스킬 사용 후 기본 공격 시 추가 마법 피해를 입힙니다.",
-    "image": "Zoe_P.png"
+    "image": "Zoe_P.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -58,7 +62,11 @@
       },
       "range": "800",
       "maxRank": 5,
-      "image": "ZoeQ.png"
+      "image": "ZoeQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -68,7 +76,11 @@
       "cost": null,
       "range": "3000/4500/6000/3000/3000",
       "maxRank": 5,
-      "image": "ZoeW.png"
+      "image": "ZoeW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -81,7 +93,11 @@
       },
       "range": "800",
       "maxRank": 5,
-      "image": "ZoeE.png"
+      "image": "ZoeE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -94,7 +110,11 @@
       },
       "range": "575",
       "maxRank": 3,
-      "image": "ZoeR.png"
+      "image": "ZoeR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

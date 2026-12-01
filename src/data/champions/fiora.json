@@ -45,7 +45,11 @@
   "passive": {
     "name": "치명적인 검무",
     "description": "피오라가 챔피언의 급소 하나를 드러냅니다. 급소를 가격하면 체력을 회복하고 이동 속도가 상승합니다.",
-    "image": "Fiora_P.png"
+    "image": "Fiora_P.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "400",
       "maxRank": 5,
-      "image": "FioraQ.png"
+      "image": "FioraQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "750",
       "maxRank": 5,
-      "image": "FioraW.png"
+      "image": "FioraW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "425",
       "maxRank": 5,
-      "image": "FioraE.png"
+      "image": "FioraE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "500",
       "maxRank": 3,
-      "image": "FioraR.png"
+      "image": "FioraR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

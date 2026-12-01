@@ -46,7 +46,8 @@
   "passive": {
     "name": "바위 피부",
     "description": "오공이 챔피언 및 몬스터와 싸우는 동안 방어력이 점점 높아지며 최대 체력 재생 효과를 얻습니다.",
-    "image": "MonkeyKingStoneSkin.png"
+    "image": "MonkeyKingStoneSkin.png",
+    "video": []
   },
   "spells": [
     {
@@ -60,7 +61,11 @@
       },
       "range": "250/275/300/325/350",
       "maxRank": 5,
-      "image": "MonkeyKingDoubleAttack.png"
+      "image": "MonkeyKingDoubleAttack.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -73,7 +78,11 @@
       },
       "range": "275",
       "maxRank": 5,
-      "image": "MonkeyKingDecoy.png"
+      "image": "MonkeyKingDecoy.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -86,7 +95,11 @@
       },
       "range": "650",
       "maxRank": 5,
-      "image": "MonkeyKingNimbus.png"
+      "image": "MonkeyKingNimbus.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -99,7 +112,11 @@
       },
       "range": "315",
       "maxRank": 3,
-      "image": "MonkeyKingSpinToWin.png"
+      "image": "MonkeyKingSpinToWin.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

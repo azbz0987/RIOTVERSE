@@ -46,7 +46,11 @@
   "passive": {
     "name": "낭인의 길",
     "description": "야스오의 치명타 확률이 증가합니다. 또한, 야스오는 이동할 때마다 보호막이 충전되며, 챔피언이나 몬스터로부터 피해를 입으면 보호막이 발동됩니다.",
-    "image": "Yasuo_Passive.png"
+    "image": "Yasuo_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -57,7 +61,11 @@
       "cost": null,
       "range": "475",
       "maxRank": 5,
-      "image": "YasuoQ1Wrapper.png"
+      "image": "YasuoQ1Wrapper.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -67,7 +75,11 @@
       "cost": null,
       "range": "400",
       "maxRank": 5,
-      "image": "YasuoW.png"
+      "image": "YasuoW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -77,7 +89,11 @@
       "cost": null,
       "range": "475",
       "maxRank": 5,
-      "image": "YasuoE.png"
+      "image": "YasuoE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -87,7 +103,11 @@
       "cost": null,
       "range": "1400",
       "maxRank": 3,
-      "image": "YasuoR.png"
+      "image": "YasuoR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

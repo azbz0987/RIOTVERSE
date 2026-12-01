@@ -45,7 +45,11 @@
   "passive": {
     "name": "과다출혈",
     "description": "다리우스의 기본 공격과 스킬 공격은 적에게 출혈을 일으켜 5초 동안 물리 피해를 입힙니다. 최대 5회까지 중첩됩니다. 최대 중첩 시 다리우스가 분노하며 공격력이 크게 증가합니다.",
-    "image": "Darius_Icon_Hemorrhage.png"
+    "image": "Darius_Icon_Hemorrhage.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "1",
       "maxRank": 5,
-      "image": "DariusCleave.png"
+      "image": "DariusCleave.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "300",
       "maxRank": 5,
-      "image": "DariusNoxianTacticsONH.png"
+      "image": "DariusNoxianTacticsONH.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "535",
       "maxRank": 5,
-      "image": "DariusAxeGrabCone.png"
+      "image": "DariusAxeGrabCone.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "460",
       "maxRank": 3,
-      "image": "DariusExecute.png"
+      "image": "DariusExecute.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

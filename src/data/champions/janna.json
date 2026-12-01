@@ -45,7 +45,11 @@
   "passive": {
     "name": "순풍",
     "description": "아군이 잔나를 향해 움직일 때 이동 속도가 증가합니다.\n\n잔나가 적중 시 및 서풍으로 추가 이동 속도의 일정 비율만큼 추가 마법 피해를 입힙니다.",
-    "image": "JannaP.png"
+    "image": "JannaP.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "1075",
       "maxRank": 5,
-      "image": "HowlingGale.png"
+      "image": "HowlingGale.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "전역",
       "maxRank": 5,
-      "image": "SowTheWind.png"
+      "image": "SowTheWind.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "800",
       "maxRank": 5,
-      "image": "EyeOfTheStorm.png"
+      "image": "EyeOfTheStorm.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "725",
       "maxRank": 3,
-      "image": "ReapTheWhirlwind.png"
+      "image": "ReapTheWhirlwind.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

@@ -45,7 +45,10 @@
   "passive": {
     "name": "거룩한 승천",
     "description": "챔피언 레벨 및 스킬 레벨이 오를수록 케일의 공격이 천상의 힘을 받아 강화됩니다. 케일의 날개가 불타오르면서 점차 공격 속도, 이동 속도, 공격 사거리, 기본 공격 시 화염파 발사 효과를 얻습니다.",
-    "image": "Kayle_P.png"
+    "image": "Kayle_P.png",
+    "video": [
+      "webm"
+    ]
   },
   "spells": [
     {
@@ -59,7 +62,11 @@
       },
       "range": "900",
       "maxRank": 5,
-      "image": "KayleQ.png"
+      "image": "KayleQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +79,11 @@
       },
       "range": "900",
       "maxRank": 5,
-      "image": "KayleW.png"
+      "image": "KayleW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -82,7 +93,11 @@
       "cost": null,
       "range": "550",
       "maxRank": 5,
-      "image": "KayleE.png"
+      "image": "KayleE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -95,7 +110,11 @@
       },
       "range": "900",
       "maxRank": 3,
-      "image": "KayleR.png"
+      "image": "KayleR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

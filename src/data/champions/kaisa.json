@@ -45,7 +45,11 @@
   "passive": {
     "name": "두 번째 피부",
     "description": "카이사는 기본 공격으로 플라즈마 중첩을 쌓아 그에 따른 추가 마법 피해를 입힙니다. 아군의 이동 불가 효과가 적에게 적용됐을 때에도 플라즈마 중첩이 쌓입니다. 살아있는 무기 효과는 카이사가 구입하는 아이템에 따라 스킬을 강화시킵니다.",
-    "image": "Kaisa_Passive.png"
+    "image": "Kaisa_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "600",
       "maxRank": 5,
-      "image": "KaisaQ.png"
+      "image": "KaisaQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "3000",
       "maxRank": 5,
-      "image": "KaisaW.png"
+      "image": "KaisaW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "1",
       "maxRank": 5,
-      "image": "KaisaE.png"
+      "image": "KaisaE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "2000/2500/3000",
       "maxRank": 3,
-      "image": "KaisaR.png"
+      "image": "KaisaR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

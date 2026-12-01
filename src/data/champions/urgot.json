@@ -45,7 +45,11 @@
   "passive": {
     "name": "화염의 메아리",
     "description": "우르곳은 기본 공격과 심판의 원으로 다리에서 불꽃을 발사해 물리 피해를 입힙니다.",
-    "image": "Urgot_Passive.png"
+    "image": "Urgot_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "800",
       "maxRank": 5,
-      "image": "UrgotQ.png"
+      "image": "UrgotQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "490",
       "maxRank": 5,
-      "image": "UrgotW.png"
+      "image": "UrgotW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "475",
       "maxRank": 5,
-      "image": "UrgotE.png"
+      "image": "UrgotE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "2500",
       "maxRank": 3,
-      "image": "UrgotR.png"
+      "image": "UrgotR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

@@ -45,7 +45,11 @@
   "passive": {
     "name": "영광스러운 죽음",
     "description": "사이온은 사망한 이후 잠시 되살아나지만 체력이 급속히 떨어집니다. 이 동안 사이온은 매우 빠르게 공격하며 체력을 회복합니다. 공격 적중 시 대상 최대 체력에 비례해 추가 피해를 입힙니다.",
-    "image": "Sion_Passive1.png"
+    "image": "Sion_Passive1.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "10000",
       "maxRank": 5,
-      "image": "SionQ.png"
+      "image": "SionQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "500",
       "maxRank": 5,
-      "image": "SionW.png"
+      "image": "SionW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "800",
       "maxRank": 5,
-      "image": "SionE.png"
+      "image": "SionE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "7500",
       "maxRank": 3,
-      "image": "SionR.png"
+      "image": "SionR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

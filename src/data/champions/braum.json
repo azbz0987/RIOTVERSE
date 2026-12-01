@@ -45,7 +45,11 @@
   "passive": {
     "name": "뇌진탕 펀치",
     "description": "브라움의 기본 공격은 뇌진탕 펀치를 적용시킵니다. 첫 번째 중첩이 적용된 후에는 아군의 기본 공격 역시 뇌진탕 펀치 중첩을 적용합니다.\n\n중첩이 4번 쌓이면 대상은 기절하며 마법 피해를 입습니다. 다음 몇 초 동안은 중첩이 새로 쌓이지 않는 대신 브라움의 공격으로부터 추가 마법 피해를 입습니다.",
-    "image": "Braum_Passive.png"
+    "image": "Braum_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "1000",
       "maxRank": 5,
-      "image": "BraumQ.png"
+      "image": "BraumQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "650",
       "maxRank": 5,
-      "image": "BraumW.png"
+      "image": "BraumW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "전역",
       "maxRank": 5,
-      "image": "BraumE.png"
+      "image": "BraumE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "1250",
       "maxRank": 3,
-      "image": "BraumRWrapper.png"
+      "image": "BraumRWrapper.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

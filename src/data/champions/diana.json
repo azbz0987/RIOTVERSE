@@ -46,7 +46,11 @@
   "passive": {
     "name": "서늘한 달빛 검",
     "description": "3번째 공격마다 근처 적들을 베어 추가 마법 피해를 입힙니다. 스킬 사용 후 5초 동안 공격 속도가 증가합니다.",
-    "image": "Diana_Passive_LunarBlade.png"
+    "image": "Diana_Passive_LunarBlade.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -60,7 +64,11 @@
       },
       "range": "900",
       "maxRank": 5,
-      "image": "DianaQ.png"
+      "image": "DianaQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -73,7 +81,11 @@
       },
       "range": "800",
       "maxRank": 5,
-      "image": "DianaOrbs.png"
+      "image": "DianaOrbs.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -86,7 +98,11 @@
       },
       "range": "825",
       "maxRank": 5,
-      "image": "DianaTeleport.png"
+      "image": "DianaTeleport.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -99,7 +115,11 @@
       },
       "range": "475",
       "maxRank": 3,
-      "image": "DianaR.png"
+      "image": "DianaR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

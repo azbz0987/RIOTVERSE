@@ -45,7 +45,11 @@
   "passive": {
     "name": "승리의 포효",
     "description": "근처에서 적이 죽거나, 알리스타가 적 챔피언을 기절 혹은 이동시킬 때마다 포효를 중첩시킵니다. 최대치까지 중첩되면 근처의 모든 아군 챔피언과 자신의 체력을 회복시킵니다.",
-    "image": "Alistar_E.png"
+    "image": "Alistar_E.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "365",
       "maxRank": 5,
-      "image": "Pulverize.png"
+      "image": "Pulverize.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "650",
       "maxRank": 5,
-      "image": "Headbutt.png"
+      "image": "Headbutt.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "350",
       "maxRank": 5,
-      "image": "AlistarE.png"
+      "image": "AlistarE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "1",
       "maxRank": 3,
-      "image": "FerociousHowl.png"
+      "image": "FerociousHowl.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

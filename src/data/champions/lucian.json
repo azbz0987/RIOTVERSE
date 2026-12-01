@@ -46,7 +46,11 @@
   "passive": {
     "name": "빛의 사수",
     "description": "루시안이 스킬을 사용할 때마다 다음 공격이 2연속으로 발사됩니다. 아군이 루시안에게 회복 또는 보호막 효과를 부여하거나, 근처 적 챔피언이 이동 불가 상태가 되면 루시안의 다음 기본 공격 2회가 추가 마법 피해를 입힙니다.",
-    "image": "Lucian_Passive.png"
+    "image": "Lucian_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -60,7 +64,11 @@
       },
       "range": "500",
       "maxRank": 5,
-      "image": "LucianQ.png"
+      "image": "LucianQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -73,7 +81,11 @@
       },
       "range": "900",
       "maxRank": 5,
-      "image": "LucianW.png"
+      "image": "LucianW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -86,7 +98,11 @@
       },
       "range": "445",
       "maxRank": 5,
-      "image": "LucianE.png"
+      "image": "LucianE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -99,7 +115,11 @@
       },
       "range": "1400",
       "maxRank": 3,
-      "image": "LucianR.png"
+      "image": "LucianR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

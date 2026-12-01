@@ -45,7 +45,11 @@
   "passive": {
     "name": "전장의 군가",
     "description": "자르반의 첫 기본 공격이 적의 현재 체력에 비례하여 추가 물리 피해를 입힙니다. 이 효과에 이미 당한 적은 몇 초 동안 이 효과로 인한 피해를 다시 받지 않습니다.",
-    "image": "JarvanIVP.png"
+    "image": "JarvanIVP.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "770",
       "maxRank": 5,
-      "image": "JarvanIVDragonStrike.png"
+      "image": "JarvanIVDragonStrike.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "625",
       "maxRank": 5,
-      "image": "JarvanIVGoldenAegis.png"
+      "image": "JarvanIVGoldenAegis.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "860",
       "maxRank": 5,
-      "image": "JarvanIVDemacianStandard.png"
+      "image": "JarvanIVDemacianStandard.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "650",
       "maxRank": 3,
-      "image": "JarvanIVCataclysm.png"
+      "image": "JarvanIVCataclysm.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

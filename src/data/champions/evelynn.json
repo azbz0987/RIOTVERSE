@@ -45,7 +45,11 @@
   "passive": {
     "name": "악의 장막",
     "description": "이블린은 전투에서 벗어나 있을 때 악의 장막에 휩싸입니다. 악의 장막에 싸이면 낮은 체력에서 체력이 회복되며 6레벨부터는 위장 효과도 제공합니다.",
-    "image": "Evelynn_Passive.png"
+    "image": "Evelynn_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "800",
       "maxRank": 5,
-      "image": "EvelynnQ.png"
+      "image": "EvelynnQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "1200/1300/1400/1500/1600",
       "maxRank": 5,
-      "image": "EvelynnW.png"
+      "image": "EvelynnW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "210",
       "maxRank": 5,
-      "image": "EvelynnE.png"
+      "image": "EvelynnE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "전역",
       "maxRank": 3,
-      "image": "EvelynnR.png"
+      "image": "EvelynnR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

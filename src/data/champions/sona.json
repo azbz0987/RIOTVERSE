@@ -45,7 +45,11 @@
   "passive": {
     "name": "파워 코드",
     "description": "아첼레란도: 소나가 기본 스킬을 잘 사용하면 최대치가 될 때까지 영구적으로 궁극기를 제외한 스킬 가속 효과를 얻습니다. 최대치에 도달한 후 스킬을 성공적으로 사용하면 중첩이 쌓이는 대신 남은 궁극기 재사용 대기시간이 감소합니다.\n\n파워 코드소나가 스킬을 특정 횟수 사용하고 나면 다음 기본 공격이 추가 마법 피해를 입히고, 소나가 마지막으로 사용한 기본 스킬에 따라 그 효과가 더 증폭될 수 있습니다.",
-    "image": "Sona_Passive_Charged.png"
+    "image": "Sona_Passive_Charged.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "825",
       "maxRank": 5,
-      "image": "SonaQ.png"
+      "image": "SonaQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "1000",
       "maxRank": 5,
-      "image": "SonaW.png"
+      "image": "SonaW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "430",
       "maxRank": 5,
-      "image": "SonaE.png"
+      "image": "SonaE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "900",
       "maxRank": 3,
-      "image": "SonaR.png"
+      "image": "SonaR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

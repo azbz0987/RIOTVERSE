@@ -46,7 +46,11 @@
   "passive": {
     "name": "맹독",
     "description": "트위치의 기본 공격 %i:OnHit% 적중 시 대상을 중독시켜 초당 고정 피해를 입힙니다.",
-    "image": "Twitch_Passive.png"
+    "image": "Twitch_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -60,7 +64,11 @@
       },
       "range": "20",
       "maxRank": 5,
-      "image": "TwitchHideInShadows.png"
+      "image": "TwitchHideInShadows.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -73,7 +81,11 @@
       },
       "range": "950",
       "maxRank": 5,
-      "image": "TwitchVenomCask.png"
+      "image": "TwitchVenomCask.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -86,7 +98,11 @@
       },
       "range": "1200",
       "maxRank": 5,
-      "image": "TwitchExpunge.png"
+      "image": "TwitchExpunge.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -99,7 +115,10 @@
       },
       "range": "1200",
       "maxRank": 3,
-      "image": "TwitchFullAutomatic.png"
+      "image": "TwitchFullAutomatic.png",
+      "video": [
+        "webm"
+      ]
     }
   ],
   "skins": [

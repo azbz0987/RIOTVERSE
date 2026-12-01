@@ -46,7 +46,11 @@
   "passive": {
     "name": "유기물 분해",
     "description": "벨코즈가 스킬을 적중시키면 대상에게 유기물 분해 중첩이 쌓입니다. 3회 중첩 시 대상은 큰 고정 피해를 입습니다.",
-    "image": "VelKoz_Passive.png"
+    "image": "VelKoz_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -60,7 +64,11 @@
       },
       "range": "1050",
       "maxRank": 5,
-      "image": "VelkozQ.png"
+      "image": "VelkozQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -73,7 +81,11 @@
       },
       "range": "1050",
       "maxRank": 5,
-      "image": "VelkozW.png"
+      "image": "VelkozW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -86,7 +98,11 @@
       },
       "range": "810",
       "maxRank": 5,
-      "image": "VelkozE.png"
+      "image": "VelkozE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -99,7 +115,11 @@
       },
       "range": "1575",
       "maxRank": 3,
-      "image": "VelkozR.png"
+      "image": "VelkozR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

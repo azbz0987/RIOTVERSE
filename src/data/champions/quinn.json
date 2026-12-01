@@ -45,7 +45,11 @@
   "passive": {
     "name": "매사냥",
     "description": "데마시아 독수리 발러가 주기적으로 적에게 매사냥 표식을 남깁니다. 매사냥 대상에 대한 퀸의 첫 번째 기본 공격은 추가 물리 피해를 입힙니다.",
-    "image": "Quinn_Passive.png"
+    "image": "Quinn_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "1025",
       "maxRank": 5,
-      "image": "QuinnQ.png"
+      "image": "QuinnQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -69,7 +77,11 @@
       "cost": null,
       "range": "2100",
       "maxRank": 5,
-      "image": "QuinnW.png"
+      "image": "QuinnW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -82,7 +94,11 @@
       },
       "range": "675",
       "maxRank": 5,
-      "image": "QuinnE.png"
+      "image": "QuinnE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -95,7 +111,11 @@
       },
       "range": "700",
       "maxRank": 3,
-      "image": "QuinnR.png"
+      "image": "QuinnR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

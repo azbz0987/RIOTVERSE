@@ -46,7 +46,11 @@
   "passive": {
     "name": "사냥꾼의 길",
     "description": "요네가 두 번째 공격을 할 때마다 마법 피해를 입힙니다. 또한 요네의 치명타 확률이 증가합니다.",
-    "image": "YonePassive.png"
+    "image": "YonePassive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -57,7 +61,11 @@
       "cost": null,
       "range": "450",
       "maxRank": 5,
-      "image": "YoneQ.png"
+      "image": "YoneQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -67,7 +75,11 @@
       "cost": null,
       "range": "700",
       "maxRank": 5,
-      "image": "YoneW.png"
+      "image": "YoneW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -77,7 +89,11 @@
       "cost": null,
       "range": "전역",
       "maxRank": 5,
-      "image": "YoneE.png"
+      "image": "YoneE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -87,7 +103,11 @@
       "cost": null,
       "range": "1000",
       "maxRank": 3,
-      "image": "YoneR.png"
+      "image": "YoneR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

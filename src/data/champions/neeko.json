@@ -46,7 +46,11 @@
   "passive": {
     "name": "태고의 마력",
     "description": "니코가 아군 챔피언 또는 맵에 있는 다른 유닛 중 하나로 변신합니다. 이동 불가 군중 제어기에 당하거나 피해를 입히는 스킬을 사용하거나 챔피언이 아닌 상태에서 적 포탑에 피해를 입히거나 변장한 유닛의 체력만큼 피해를 입으면 변신이 풀립니다.",
-    "image": "Neeko_P.png"
+    "image": "Neeko_P.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -60,7 +64,11 @@
       },
       "range": "800",
       "maxRank": 5,
-      "image": "NeekoQ.png"
+      "image": "NeekoQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -70,7 +78,11 @@
       "cost": null,
       "range": "900",
       "maxRank": 5,
-      "image": "NeekoW.png"
+      "image": "NeekoW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -83,7 +95,11 @@
       },
       "range": "1000",
       "maxRank": 5,
-      "image": "NeekoE.png"
+      "image": "NeekoE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -96,7 +112,11 @@
       },
       "range": "600",
       "maxRank": 3,
-      "image": "NeekoR.png"
+      "image": "NeekoR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

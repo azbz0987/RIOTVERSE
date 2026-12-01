@@ -46,7 +46,11 @@
   "passive": {
     "name": "마나 쇄도",
     "description": "제라스의 기본 공격이 주기적으로 마나를 회복해 줍니다. 제라스가 유닛을 처치하면 이 스킬의 재사용 대기시간이 감소합니다.",
-    "image": "Xerath_Passive1.png"
+    "image": "Xerath_Passive1.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -60,7 +64,11 @@
       },
       "range": "750",
       "maxRank": 5,
-      "image": "XerathArcanopulseChargeUp.png"
+      "image": "XerathArcanopulseChargeUp.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -73,7 +81,11 @@
       },
       "range": "1000",
       "maxRank": 5,
-      "image": "XerathArcaneBarrage2.png"
+      "image": "XerathArcaneBarrage2.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -86,7 +98,11 @@
       },
       "range": "1050",
       "maxRank": 5,
-      "image": "XerathMageSpear.png"
+      "image": "XerathMageSpear.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -99,7 +115,11 @@
       },
       "range": "5000",
       "maxRank": 3,
-      "image": "XerathLocusOfPower2.png"
+      "image": "XerathLocusOfPower2.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

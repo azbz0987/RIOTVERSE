@@ -45,7 +45,11 @@
   "passive": {
     "name": "암흑 탄생",
     "description": "모데카이저가 적 챔피언이나 몬스터에게 공격 또는 스킬을 3회 적중시키면 강력한 피해를 입히는 오라를 얻고 이동 속도가 증가합니다.",
-    "image": "MordekaiserPassive.png"
+    "image": "MordekaiserPassive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -56,7 +60,11 @@
       "cost": null,
       "range": "675",
       "maxRank": 5,
-      "image": "MordekaiserQ.png"
+      "image": "MordekaiserQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -66,7 +74,11 @@
       "cost": null,
       "range": "전역",
       "maxRank": 5,
-      "image": "MordekaiserW.png"
+      "image": "MordekaiserW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -76,7 +88,11 @@
       "cost": null,
       "range": "700",
       "maxRank": 5,
-      "image": "MordekaiserE.png"
+      "image": "MordekaiserE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -86,7 +102,11 @@
       "cost": null,
       "range": "650",
       "maxRank": 3,
-      "image": "MordekaiserR.png"
+      "image": "MordekaiserR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

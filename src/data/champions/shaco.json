@@ -44,7 +44,11 @@
   "passive": {
     "name": "암습",
     "description": "샤코의 기본 공격과 양날 독을 뒤에서 사용하면 추가 피해를 입힙니다.",
-    "image": "Jester_CarefulStrikes.png"
+    "image": "Jester_CarefulStrikes.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -58,7 +62,11 @@
       },
       "range": "400",
       "maxRank": 5,
-      "image": "Deceive.png"
+      "image": "Deceive.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -71,7 +79,11 @@
       },
       "range": "500",
       "maxRank": 5,
-      "image": "JackInTheBox.png"
+      "image": "JackInTheBox.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -84,7 +96,11 @@
       },
       "range": "625",
       "maxRank": 5,
-      "image": "TwoShivPoison.png"
+      "image": "TwoShivPoison.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -97,7 +113,11 @@
       },
       "range": "200",
       "maxRank": 3,
-      "image": "HallucinateFull.png"
+      "image": "HallucinateFull.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

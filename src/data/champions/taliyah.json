@@ -46,7 +46,11 @@
   "passive": {
     "name": "바위타기",
     "description": "벽 근처에서 이동 속도가 상승합니다.",
-    "image": "Taliyah_Passive.png"
+    "image": "Taliyah_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -60,7 +64,11 @@
       },
       "range": "1000",
       "maxRank": 5,
-      "image": "TaliyahQ.png"
+      "image": "TaliyahQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -73,7 +81,11 @@
       },
       "range": "900",
       "maxRank": 5,
-      "image": "TaliyahWVC.png"
+      "image": "TaliyahWVC.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -86,7 +98,11 @@
       },
       "range": "950",
       "maxRank": 5,
-      "image": "TaliyahE.png"
+      "image": "TaliyahE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -99,7 +115,11 @@
       },
       "range": "2500/4500/6500",
       "maxRank": 3,
-      "image": "TaliyahR.png"
+      "image": "TaliyahR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

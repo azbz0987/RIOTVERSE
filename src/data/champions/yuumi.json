@@ -45,7 +45,11 @@
   "passive": {
     "name": "야옹이 친구",
     "description": "기본 공격이나 스킬로 챔피언을 맞히면 주기적으로 유미가 체력을 회복하고 다음으로 밀착하는 아군의 체력을 회복시킵니다.\n\n유미는 밀착한 아군과 특별한 유대를 형성합니다. 가장 유대가 긴밀한 아군에게 밀착한 동안 유미의 스킬이 강화됩니다.",
-    "image": "YuumiP2.png"
+    "image": "YuumiP2.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "전역",
       "maxRank": 6,
-      "image": "YuumiQ.png"
+      "image": "YuumiQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -69,7 +77,11 @@
       "cost": null,
       "range": "전역",
       "maxRank": 5,
-      "image": "YuumiW.png"
+      "image": "YuumiW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -82,7 +94,11 @@
       },
       "range": "500",
       "maxRank": 5,
-      "image": "YuumiE.png"
+      "image": "YuumiE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -95,7 +111,11 @@
       },
       "range": "1100",
       "maxRank": 3,
-      "image": "YuumiR.png"
+      "image": "YuumiR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

@@ -45,7 +45,11 @@
   "passive": {
     "name": "시계태엽 감기",
     "description": "오리아나의 기본 공격은 추가 마법 피해를 입힙니다. 같은 적을 연속으로 공격할수록 추가 마법 피해량도 커집니다.",
-    "image": "OriannaPassive.png"
+    "image": "OriannaPassive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "815",
       "maxRank": 5,
-      "image": "OrianaIzunaCommand.png"
+      "image": "OrianaIzunaCommand.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "225",
       "maxRank": 5,
-      "image": "OrianaDissonanceCommand.png"
+      "image": "OrianaDissonanceCommand.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "1095",
       "maxRank": 5,
-      "image": "OrianaRedactCommand.png"
+      "image": "OrianaRedactCommand.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "410",
       "maxRank": 3,
-      "image": "OrianaDetonateCommand.png"
+      "image": "OrianaDetonateCommand.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

@@ -45,7 +45,11 @@
   "passive": {
     "name": "용 훈련",
     "description": "스킬로 챔피언을 맞히고 초강력 화염 숨결 스킬로 적을 처치하면 용 훈련 중첩을 1회 얻습니다. 중첩이 쌓이면 스몰더 기본 스킬의 피해량이 증가합니다.",
-    "image": "Icons_Smolder_Passive.png"
+    "image": "Icons_Smolder_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "550",
       "maxRank": 5,
-      "image": "SmolderQ.png"
+      "image": "SmolderQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "1500",
       "maxRank": 5,
-      "image": "SmolderW.png"
+      "image": "SmolderW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "700",
       "maxRank": 5,
-      "image": "SmolderE.png"
+      "image": "SmolderE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "4200",
       "maxRank": 3,
-      "image": "SmolderR.png"
+      "image": "SmolderR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

@@ -45,7 +45,11 @@
   "passive": {
     "name": "분노 유전자",
     "description": "나르는 전투 중 분노가 생성됩니다. 분노가 최고치에 도달하면 다음번 스킬을 사용할 때 메가 나르로 변신하여 생존력이 커지고 스킬이 바뀝니다.",
-    "image": "Gnar_Passive.png"
+    "image": "Gnar_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -56,7 +60,11 @@
       "cost": null,
       "range": "1100",
       "maxRank": 5,
-      "image": "GnarQ.png"
+      "image": "GnarQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -66,7 +74,11 @@
       "cost": null,
       "range": null,
       "maxRank": 5,
-      "image": "GnarW.png"
+      "image": "GnarW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -76,7 +88,11 @@
       "cost": null,
       "range": "475",
       "maxRank": 5,
-      "image": "GnarE.png"
+      "image": "GnarE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -86,7 +102,11 @@
       "cost": null,
       "range": "590",
       "maxRank": 3,
-      "image": "GnarR.png"
+      "image": "GnarR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

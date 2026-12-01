@@ -45,7 +45,8 @@
   "passive": {
     "name": "은빛 말뚝",
     "description": "기본 공격 적중 시 추가 마법 피해를 입힙니다. 피해량은 적이 잃은 체력에 비례해 증가합니다.",
-    "image": "Locke_Passive.png"
+    "image": "Locke_Passive.png",
+    "video": []
   },
   "spells": [
     {
@@ -59,7 +60,8 @@
       },
       "range": "950",
       "maxRank": 5,
-      "image": "LockeQ.png"
+      "image": "LockeQ.png",
+      "video": []
     },
     {
       "slot": "W",
@@ -69,7 +71,8 @@
       "cost": null,
       "range": "250",
       "maxRank": 5,
-      "image": "LockeW.png"
+      "image": "LockeW.png",
+      "video": []
     },
     {
       "slot": "E",
@@ -82,7 +85,8 @@
       },
       "range": "425",
       "maxRank": 5,
-      "image": "LockeE.png"
+      "image": "LockeE.png",
+      "video": []
     },
     {
       "slot": "R",
@@ -95,7 +99,8 @@
       },
       "range": "1000",
       "maxRank": 3,
-      "image": "LockeR.png"
+      "image": "LockeR.png",
+      "video": []
     }
   ],
   "skins": [

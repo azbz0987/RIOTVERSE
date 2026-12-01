@@ -45,7 +45,11 @@
   "passive": {
     "name": "죽지 않는 복수심",
     "description": "적을 처치하거나 어시스트를 올리면 잠시 바루스의 공격력과 주문력이 상승합니다. 대상이 챔피언인 경우 공격력과 주문력이 더 큰 폭으로 상승합니다.",
-    "image": "VarusPassive.png"
+    "image": "VarusPassive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "925",
       "maxRank": 5,
-      "image": "VarusQ.png"
+      "image": "VarusQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -69,7 +77,11 @@
       "cost": null,
       "range": "750",
       "maxRank": 5,
-      "image": "VarusW.png"
+      "image": "VarusW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -82,7 +94,11 @@
       },
       "range": "925",
       "maxRank": 5,
-      "image": "VarusE.png"
+      "image": "VarusE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -95,7 +111,11 @@
       },
       "range": "1300",
       "maxRank": 3,
-      "image": "VarusR.png"
+      "image": "VarusR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

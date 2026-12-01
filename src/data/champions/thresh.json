@@ -45,7 +45,11 @@
   "passive": {
     "name": "지옥살이",
     "description": "쓰레쉬는 근처에서 처치된 적의 영혼을 포획해 방어력과 주문력을 영구적으로 올릴 수 있습니다.",
-    "image": "Thresh_Passive.png"
+    "image": "Thresh_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "1075",
       "maxRank": 5,
-      "image": "ThreshQ.png"
+      "image": "ThreshQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "950",
       "maxRank": 5,
-      "image": "ThreshW.png"
+      "image": "ThreshW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "500",
       "maxRank": 5,
-      "image": "ThreshE.png"
+      "image": "ThreshE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "450",
       "maxRank": 3,
-      "image": "ThreshRPenta.png"
+      "image": "ThreshRPenta.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

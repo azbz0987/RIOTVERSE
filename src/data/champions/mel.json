@@ -45,7 +45,11 @@
   "passive": {
     "name": "이글거리는 광휘",
     "description": "멜이 스킬을 사용할 때마다 다음 기본 공격 시 투사체가 3개 (최대 9개) 추가됩니다.\n\n멜이 스킬 또는 기본 공격으로 피해를 입히면 무한히 중첩할 수 있는 압도를 적용합니다. 압도 피해가 충분한 상태에서 멜의 공격이 적에게 적중하면 중첩을 소모하여 대상을 처형합니다.",
-    "image": "Mel_Passive.png"
+    "image": "Mel_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "950",
       "maxRank": 5,
-      "image": "MelQ.png"
+      "image": "MelQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "400",
       "maxRank": 5,
-      "image": "MelW.png"
+      "image": "MelW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "1000",
       "maxRank": 5,
-      "image": "MelE.png"
+      "image": "MelE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "전역",
       "maxRank": 3,
-      "image": "MelR.png"
+      "image": "MelR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

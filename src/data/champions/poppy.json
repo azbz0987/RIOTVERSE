@@ -46,7 +46,11 @@
   "passive": {
     "name": "강철의 외교관",
     "description": "뽀삐가 던진 방패가 대상을 맞히고 튕겨나갑니다. 뽀삐는 방패를 다시 주워 일시적인 보호막 효과를 얻을 수 있습니다.",
-    "image": "Poppy_Passive.png"
+    "image": "Poppy_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -60,7 +64,11 @@
       },
       "range": "430",
       "maxRank": 5,
-      "image": "PoppyQ.png"
+      "image": "PoppyQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -73,7 +81,11 @@
       },
       "range": "400",
       "maxRank": 5,
-      "image": "PoppyW.png"
+      "image": "PoppyW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -86,7 +98,11 @@
       },
       "range": "475",
       "maxRank": 5,
-      "image": "PoppyE.png"
+      "image": "PoppyE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -99,7 +115,11 @@
       },
       "range": "500",
       "maxRank": 3,
-      "image": "PoppyR.png"
+      "image": "PoppyR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

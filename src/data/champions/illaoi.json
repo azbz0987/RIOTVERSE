@@ -45,7 +45,11 @@
   "passive": {
     "name": "고대신의 예언자",
     "description": "일라오이와 그녀의 숙주는 근처의 통과할 수 없는 지형에 촉수를 소환합니다. 촉수는 영혼과 숙주, 그리고 혹독한 가르침 스킬의 희생양을 공격합니다. 촉수에게 맞는 적들은 물리 피해를 입습니다.",
-    "image": "Illaoi_P.png"
+    "image": "Illaoi_P.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "850",
       "maxRank": 5,
-      "image": "IllaoiQ.png"
+      "image": "IllaoiQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "400",
       "maxRank": 5,
-      "image": "IllaoiW.png"
+      "image": "IllaoiW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "900",
       "maxRank": 5,
-      "image": "IllaoiE.png"
+      "image": "IllaoiE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "450",
       "maxRank": 3,
-      "image": "IllaoiR.png"
+      "image": "IllaoiR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

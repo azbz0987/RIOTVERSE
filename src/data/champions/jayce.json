@@ -46,7 +46,11 @@
   "passive": {
     "name": "마법공학 축전기",
     "description": "제이스가 무기를 바꾸면 잠시 동안 이동 속도가 증가합니다.",
-    "image": "Jayce_Passive.png"
+    "image": "Jayce_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -60,7 +64,11 @@
       },
       "range": "600",
       "maxRank": 6,
-      "image": "JayceToTheSkies.png"
+      "image": "JayceToTheSkies.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -73,7 +81,11 @@
       },
       "range": "285",
       "maxRank": 6,
-      "image": "JayceStaticField.png"
+      "image": "JayceStaticField.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -86,7 +98,11 @@
       },
       "range": "240",
       "maxRank": 6,
-      "image": "JayceThunderingBlow.png"
+      "image": "JayceThunderingBlow.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -96,7 +112,11 @@
       "cost": null,
       "range": "600",
       "maxRank": 1,
-      "image": "JayceStanceHtG.png"
+      "image": "JayceStanceHtG.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

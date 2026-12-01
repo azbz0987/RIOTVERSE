@@ -46,7 +46,11 @@
   "passive": {
     "name": "필멸자의 의지",
     "description": "스킬 사용 또는 공격을 몇 차례 하고 나면 다음 스킬이 강화됩니다.",
-    "image": "Pantheon_Passive.png"
+    "image": "Pantheon_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -60,7 +64,11 @@
       },
       "range": "575",
       "maxRank": 5,
-      "image": "PantheonQ.png"
+      "image": "PantheonQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -73,7 +81,11 @@
       },
       "range": "600",
       "maxRank": 5,
-      "image": "PantheonW.png"
+      "image": "PantheonW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -86,7 +98,11 @@
       },
       "range": "400",
       "maxRank": 5,
-      "image": "PantheonE.png"
+      "image": "PantheonE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -99,7 +115,11 @@
       },
       "range": "5500",
       "maxRank": 3,
-      "image": "PantheonR.png"
+      "image": "PantheonR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

@@ -44,7 +44,11 @@
   "passive": {
     "name": "겁쟁이 도마뱀 스칼",
     "description": "클레드는 듬직한 친구 스칼을 타고 다닙니다. 스칼은 클레드 대신 피해를 입고, 스칼의 체력이 모두 소진되면 클레드가 스칼에게서 내립니다.\n\n스칼에게서 내리면 클레드의 스킬이 바뀌고 챔피언에 대한 피해량이 줄어듭니다. 적과 싸우면 스칼의 용기를 회복시킬 수 있습니다. 용기가 최대치에 도달하면 스칼이 일부 체력을 회복한 채 나타나 클레드를 다시 태웁니다.",
-    "image": "Kled_P.png"
+    "image": "Kled_P.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -55,7 +59,11 @@
       "cost": null,
       "range": "800",
       "maxRank": 5,
-      "image": "KledQ.png"
+      "image": "KledQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -65,7 +73,11 @@
       "cost": null,
       "range": null,
       "maxRank": 5,
-      "image": "KledW.png"
+      "image": "KledW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -75,7 +87,11 @@
       "cost": null,
       "range": "550",
       "maxRank": 5,
-      "image": "KledE.png"
+      "image": "KledE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -85,7 +101,11 @@
       "cost": null,
       "range": "3500/4000/4500",
       "maxRank": 3,
-      "image": "KledR.png"
+      "image": "KledR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

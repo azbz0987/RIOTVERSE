@@ -46,7 +46,11 @@
   "passive": {
     "name": "저주의 손길",
     "description": "아무무의 기본 공격을 받은 대상은 저주에 걸려 마법 피해를 입을 때마다 추가 고정 피해를 받습니다.",
-    "image": "Amumu_Passive.png"
+    "image": "Amumu_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -60,7 +64,11 @@
       },
       "range": "1100",
       "maxRank": 5,
-      "image": "BandageToss.png"
+      "image": "BandageToss.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -70,7 +78,11 @@
       "cost": null,
       "range": "300",
       "maxRank": 5,
-      "image": "AuraofDespair.png"
+      "image": "AuraofDespair.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -83,7 +95,11 @@
       },
       "range": "350",
       "maxRank": 5,
-      "image": "Tantrum.png"
+      "image": "Tantrum.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -96,7 +112,11 @@
       },
       "range": "550",
       "maxRank": 3,
-      "image": "CurseoftheSadMummy.png"
+      "image": "CurseoftheSadMummy.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

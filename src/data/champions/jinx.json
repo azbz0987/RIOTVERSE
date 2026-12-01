@@ -44,7 +44,11 @@
   "passive": {
     "name": "신난다!",
     "description": "징크스는 적 챔피언이나 에픽 정글 몬스터 처치에 관여하거나 구조물 파괴를 도우면 이동 속도와 공격 속도가 대폭 상승합니다.",
-    "image": "Jinx_Passive.png"
+    "image": "Jinx_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -55,7 +59,11 @@
       "cost": null,
       "range": "600",
       "maxRank": 5,
-      "image": "JinxQ.png"
+      "image": "JinxQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -68,7 +76,11 @@
       },
       "range": "1450",
       "maxRank": 5,
-      "image": "JinxW.png"
+      "image": "JinxW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -81,7 +93,11 @@
       },
       "range": "925",
       "maxRank": 5,
-      "image": "JinxE.png"
+      "image": "JinxE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -94,7 +110,11 @@
       },
       "range": "전역",
       "maxRank": 3,
-      "image": "JinxR.png"
+      "image": "JinxR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

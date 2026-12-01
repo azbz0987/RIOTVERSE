@@ -4,7 +4,8 @@ import { SectionTitle } from '@/components/ui/SectionTitle';
 import { transition } from '@/components/motion/tokens';
 import { cn } from '@/lib/cn';
 import { passiveIcon, spellIcon } from '@/lib/ddragon';
-import type { ChampionDetail } from '@/types/champion';
+import type { ChampionDetail, VideoFormat } from '@/types/champion';
+import { AbilityVideo } from './AbilityVideo';
 
 interface Ability {
   key: 'P' | 'Q' | 'W' | 'E' | 'R';
@@ -13,6 +14,7 @@ interface Ability {
   description: string;
   icon: string;
   meta: { label: string; value: string }[];
+  video: VideoFormat[];
 }
 
 function toAbilities(champion: ChampionDetail): Ability[] {
@@ -23,6 +25,7 @@ function toAbilities(champion: ChampionDetail): Ability[] {
     description: champion.passive.description,
     icon: passiveIcon(champion.passive.image),
     meta: [],
+    video: champion.passive.video,
   };
   const spells = champion.spells.map<Ability>((s) => {
     // Only values Data Dragon actually provides are shown.
@@ -37,6 +40,7 @@ function toAbilities(champion: ChampionDetail): Ability[] {
       description: s.description,
       icon: spellIcon(s.image),
       meta,
+      video: s.video,
     };
   });
   return [passive, ...spells];
@@ -142,35 +146,48 @@ export function AbilitiesSection({ champion }: { champion: ChampionDetail }) {
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -8 }}
                 transition={transition.base}
+                className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:items-start lg:gap-8"
               >
-                <div className="flex items-start gap-5">
-                  <img
-                    src={current.icon}
-                    alt=""
-                    width={64}
-                    height={64}
-                    className="h-16 w-16 shrink-0 rounded-md border border-primary/50 md:h-20 md:w-20"
-                  />
-                  <div className="min-w-0">
-                    <p className="eyebrow">
-                      {current.key} · {current.label}
-                    </p>
-                    <h3 className="mt-1.5 text-heading-lg text-text">{current.name}</h3>
+                {/* Text: left on PC, above the clip on tablet / mobile */}
+                <div className="min-w-0">
+                  <div className="flex items-start gap-5">
+                    <img
+                      src={current.icon}
+                      alt=""
+                      width={64}
+                      height={64}
+                      className="h-16 w-16 shrink-0 rounded-md border border-primary/50 md:h-20 md:w-20"
+                    />
+                    <div className="min-w-0">
+                      <p className="eyebrow">
+                        {current.key} · {current.label}
+                      </p>
+                      <h3 className="mt-1.5 text-heading-lg text-text">{current.name}</h3>
+                    </div>
                   </div>
+
+                  {current.meta.length > 0 && (
+                    <dl className="mt-6 flex flex-wrap gap-x-8 gap-y-3 border-y border-border py-4">
+                      {current.meta.map((m) => (
+                        <div key={m.label}>
+                          <dt className="text-caption text-text-muted">{m.label}</dt>
+                          <dd className="text-data mt-0.5 text-body-sm text-text">{m.value}</dd>
+                        </div>
+                      ))}
+                    </dl>
+                  )}
+
+                  <p className="mt-6 whitespace-pre-line text-body text-text-secondary">{current.description}</p>
                 </div>
 
-                {current.meta.length > 0 && (
-                  <dl className="mt-6 flex flex-wrap gap-x-8 gap-y-3 border-y border-border py-4">
-                    {current.meta.map((m) => (
-                      <div key={m.label}>
-                        <dt className="text-caption text-text-muted">{m.label}</dt>
-                        <dd className="text-data mt-0.5 text-body-sm text-text">{m.value}</dd>
-                      </div>
-                    ))}
-                  </dl>
-                )}
-
-                <p className="mt-6 whitespace-pre-line text-body text-text-secondary">{current.description}</p>
+                {/* Official preview clip: right side on PC */}
+                <AbilityVideo
+                  key={`${champion.key}-${current.key}`}
+                  championKey={champion.key}
+                  slot={current.key}
+                  formats={current.video}
+                  abilityName={current.name}
+                />
               </motion.div>
             </AnimatePresence>
           </div>

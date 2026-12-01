@@ -45,7 +45,11 @@
   "passive": {
     "name": "밀려오는 파도",
     "description": "나미의 스킬에 맞은 아군 챔피언은 짧은 시간 동안 이동 속도가 상승합니다.",
-    "image": "NamiPassive.png"
+    "image": "NamiPassive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "875",
       "maxRank": 5,
-      "image": "NamiQ.png"
+      "image": "NamiQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "725",
       "maxRank": 5,
-      "image": "NamiW.png"
+      "image": "NamiW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "800",
       "maxRank": 5,
-      "image": "NamiE.png"
+      "image": "NamiE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "2550",
       "maxRank": 3,
-      "image": "NamiR.png"
+      "image": "NamiR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

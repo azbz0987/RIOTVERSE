@@ -45,7 +45,11 @@
   "passive": {
     "name": "2연속 공격",
     "description": "마스터 이는 몇 차례 연속으로 기본 공격을 한 이후에 2번 연속 공격합니다.",
-    "image": "MasterYi_Passive1.png"
+    "image": "MasterYi_Passive1.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "600",
       "maxRank": 5,
-      "image": "AlphaStrike.png"
+      "image": "AlphaStrike.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -69,7 +77,11 @@
       "cost": null,
       "range": "20",
       "maxRank": 5,
-      "image": "Meditate.png"
+      "image": "Meditate.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -79,7 +91,11 @@
       "cost": null,
       "range": "20",
       "maxRank": 5,
-      "image": "WujuStyle.png"
+      "image": "WujuStyle.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -92,7 +108,11 @@
       },
       "range": "1",
       "maxRank": 3,
-      "image": "Highlander.png"
+      "image": "Highlander.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

@@ -45,7 +45,11 @@
   "passive": {
     "name": "담대함",
     "description": "타릭이 스킬을 사용하면 다음 2회의 기본 공격에 추가 마법 피해가 적용되고 공격 속도가 빨라지며 스킬의 재사용 대기시간이 단축됩니다.",
-    "image": "Taric_Passive.png"
+    "image": "Taric_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -56,7 +60,11 @@
       "cost": null,
       "range": "325",
       "maxRank": 5,
-      "image": "TaricQ.png"
+      "image": "TaricQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -69,7 +77,11 @@
       },
       "range": "800",
       "maxRank": 5,
-      "image": "TaricW.png"
+      "image": "TaricW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -82,7 +94,11 @@
       },
       "range": "610",
       "maxRank": 5,
-      "image": "TaricE.png"
+      "image": "TaricE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -95,7 +111,11 @@
       },
       "range": "400",
       "maxRank": 3,
-      "image": "TaricR.png"
+      "image": "TaricR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

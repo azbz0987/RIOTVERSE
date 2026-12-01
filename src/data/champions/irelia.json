@@ -46,7 +46,11 @@
   "passive": {
     "name": "아이오니아의 열정",
     "description": "이렐리아의 스킬이 적에게 적중하면 중첩이 쌓이며, 중첩에 따라 추가 공격 속도가 적용됩니다. 최대 중첩이 쌓이면 적중 시 피해도 증가합니다.",
-    "image": "Irelia_Passive.png"
+    "image": "Irelia_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -60,7 +64,11 @@
       },
       "range": "600",
       "maxRank": 5,
-      "image": "IreliaQ.png"
+      "image": "IreliaQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -73,7 +81,11 @@
       },
       "range": "825",
       "maxRank": 5,
-      "image": "IreliaW.png"
+      "image": "IreliaW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -86,7 +98,11 @@
       },
       "range": "850",
       "maxRank": 5,
-      "image": "IreliaE.png"
+      "image": "IreliaE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -99,7 +115,11 @@
       },
       "range": "950",
       "maxRank": 3,
-      "image": "IreliaR.png"
+      "image": "IreliaR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

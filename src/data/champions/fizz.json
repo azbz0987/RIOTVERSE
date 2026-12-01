@@ -45,7 +45,11 @@
   "passive": {
     "name": "영리한 싸움꾼",
     "description": "피즈는 유닛을 통과할 수 있으며 모든 공격으로부터 받는 피해가 고정된 수치만큼 감소합니다.",
-    "image": "Fizz_P.png"
+    "image": "Fizz_P.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "550",
       "maxRank": 5,
-      "image": "FizzQ.png"
+      "image": "FizzQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "600",
       "maxRank": 5,
-      "image": "FizzW.png"
+      "image": "FizzW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "400",
       "maxRank": 5,
-      "image": "FizzE.png"
+      "image": "FizzE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "1300",
       "maxRank": 3,
-      "image": "FizzR.png"
+      "image": "FizzR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

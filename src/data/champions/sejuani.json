@@ -44,7 +44,11 @@
   "passive": {
     "name": "혹한의 분노",
     "description": "세주아니는 일정 시간 동안 피해를 입지 않으면 서리 갑옷이 생겨 추가 방어력과 마법 저항력을 얻고 둔화 효과에 면역됩니다. 서리 갑옷은 세주아니가 피해를 입은 후에도 잠깐 동안 유지됩니다. 기절한 적을 공격하면 막대한 마법 피해를 입힐 수 있습니다.",
-    "image": "Sejuani_passive.png"
+    "image": "Sejuani_passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -58,7 +62,11 @@
       },
       "range": "650",
       "maxRank": 5,
-      "image": "SejuaniQ.png"
+      "image": "SejuaniQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -71,7 +79,11 @@
       },
       "range": "600",
       "maxRank": 5,
-      "image": "SejuaniW.png"
+      "image": "SejuaniW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -84,7 +96,11 @@
       },
       "range": "560",
       "maxRank": 5,
-      "image": "SejuaniE.png"
+      "image": "SejuaniE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -97,7 +113,11 @@
       },
       "range": "1300",
       "maxRank": 3,
-      "image": "SejuaniR.png"
+      "image": "SejuaniR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

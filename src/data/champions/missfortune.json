@@ -45,7 +45,11 @@
   "passive": {
     "name": "사랑의 한 방",
     "description": "미스 포츈은 새로운 대상에게 기본 공격을 가할 때마다 추가 물리 피해를 입힙니다.",
-    "image": "MissFortune_W.png"
+    "image": "MissFortune_W.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "650",
       "maxRank": 5,
-      "image": "MissFortuneRicochetShot.png"
+      "image": "MissFortuneRicochetShot.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "600",
       "maxRank": 5,
-      "image": "MissFortuneViciousStrikes.png"
+      "image": "MissFortuneViciousStrikes.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "1000",
       "maxRank": 5,
-      "image": "MissFortuneScattershot.png"
+      "image": "MissFortuneScattershot.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "전역",
       "maxRank": 3,
-      "image": "MissFortuneBulletTime.png"
+      "image": "MissFortuneBulletTime.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

@@ -46,7 +46,11 @@
   "passive": {
     "name": "비열한 싸움",
     "description": "아크샨의 기본 공격 및 스킬이 세 번 적중할 때마다 추가 물리 피해를 입힙니다. 대상이 챔피언인 경우 아크샨이 보호막을 얻습니다.\n\n아크샨이 기본 공격 후 피해량이 감소한 두 번째 공격을 발사합니다. 추가 공격을 도중에 취소하면 대신 이동 속도가 증가합니다.",
-    "image": "akshan_p.png"
+    "image": "akshan_p.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -60,7 +64,11 @@
       },
       "range": "850",
       "maxRank": 5,
-      "image": "AkshanQ.png"
+      "image": "AkshanQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -73,7 +81,11 @@
       },
       "range": "5500",
       "maxRank": 5,
-      "image": "AkshanW.png"
+      "image": "AkshanW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -86,7 +98,11 @@
       },
       "range": "800",
       "maxRank": 5,
-      "image": "AkshanE.png"
+      "image": "AkshanE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -99,7 +115,11 @@
       },
       "range": "2500",
       "maxRank": 3,
-      "image": "AkshanR.png"
+      "image": "AkshanR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

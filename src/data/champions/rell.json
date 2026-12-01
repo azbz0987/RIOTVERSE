@@ -45,7 +45,11 @@
   "passive": {
     "name": "갑옷 파쇄",
     "description": "렐의 기본 공격과 스킬이 적중 시 추가 마법 피해를 입히고 방어력과 마법 저항력을 훔칩니다.",
-    "image": "RellP.png"
+    "image": "RellP.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "600",
       "maxRank": 5,
-      "image": "RellQ.png"
+      "image": "RellQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "450",
       "maxRank": 5,
-      "image": "RellW_Dismount.png"
+      "image": "RellW_Dismount.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "1200",
       "maxRank": 5,
-      "image": "RellE.png"
+      "image": "RellE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "200",
       "maxRank": 3,
-      "image": "RellR.png"
+      "image": "RellR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

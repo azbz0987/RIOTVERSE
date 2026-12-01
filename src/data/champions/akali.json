@@ -45,7 +45,11 @@
   "passive": {
     "name": "암살자의 표식",
     "description": "스킬 공격으로 챔피언에게 피해를 입히면 해당 챔피언의 주변에 원이 생깁니다. 이 원의 경계를 넘어가면 다음 기본 공격의 사거리가 길어지고 추가 피해를 입힙니다.",
-    "image": "Akali_P.png"
+    "image": "Akali_P.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "550",
       "maxRank": 5,
-      "image": "AkaliQ.png"
+      "image": "AkaliQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -69,7 +77,11 @@
       "cost": null,
       "range": "350",
       "maxRank": 5,
-      "image": "AkaliW.png"
+      "image": "AkaliW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -82,7 +94,11 @@
       },
       "range": "825",
       "maxRank": 5,
-      "image": "AkaliE.png"
+      "image": "AkaliE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -92,7 +108,11 @@
       "cost": null,
       "range": "675",
       "maxRank": 3,
-      "image": "AkaliR.png"
+      "image": "AkaliR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

@@ -45,7 +45,8 @@
   "passive": {
     "name": "제르사이의 분노",
     "description": "렉사이의 기본 공격과 기본 스킬이 적중할 때마다 분노가 생성됩니다. 생성된 분노는 매복 상태일 때 체력 회복에 사용됩니다.",
-    "image": "RekSai_Passive.png"
+    "image": "RekSai_Passive.png",
+    "video": []
   },
   "spells": [
     {
@@ -56,7 +57,11 @@
       "cost": null,
       "range": "325",
       "maxRank": 5,
-      "image": "RekSaiQ.png"
+      "image": "RekSaiQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -66,7 +71,11 @@
       "cost": null,
       "range": "1650",
       "maxRank": 5,
-      "image": "RekSaiW.png"
+      "image": "RekSaiW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -76,7 +85,11 @@
       "cost": null,
       "range": "250",
       "maxRank": 5,
-      "image": "RekSaiE.png"
+      "image": "RekSaiE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -86,7 +99,11 @@
       "cost": null,
       "range": "1500",
       "maxRank": 3,
-      "image": "RekSaiR.png"
+      "image": "RekSaiR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

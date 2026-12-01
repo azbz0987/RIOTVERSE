@@ -45,7 +45,10 @@
   "passive": {
     "name": "가라앉은 자들의 축복",
     "description": "파이크가 적에게 보이지 않는 상태가 되면 최근 적 챔피언에게 잃었던 체력의 일부를 빠르게 회복합니다. 또한, 어떤 방법으로든 파이크가 획득한 추가 최대 체력은 모두 추가 공격력으로 전환됩니다.",
-    "image": "PykePassive.png"
+    "image": "PykePassive.png",
+    "video": [
+      "webm"
+    ]
   },
   "spells": [
     {
@@ -59,7 +62,10 @@
       },
       "range": "400",
       "maxRank": 5,
-      "image": "PykeQ.png"
+      "image": "PykeQ.png",
+      "video": [
+        "webm"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +78,10 @@
       },
       "range": "600",
       "maxRank": 5,
-      "image": "PykeW.png"
+      "image": "PykeW.png",
+      "video": [
+        "webm"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +94,10 @@
       },
       "range": "550",
       "maxRank": 5,
-      "image": "PykeE.png"
+      "image": "PykeE.png",
+      "video": [
+        "webm"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +110,10 @@
       },
       "range": "750",
       "maxRank": 3,
-      "image": "PykeR.png"
+      "image": "PykeR.png",
+      "video": [
+        "webm"
+      ]
     }
   ],
   "skins": [

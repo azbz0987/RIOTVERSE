@@ -44,7 +44,11 @@
   "passive": {
     "name": "재빠른 발놀림",
     "description": "시비르가 적 챔피언을 공격할 때 짧은 시간 동안 이동 속도가 대폭 상승합니다.",
-    "image": "Sivir_Passive.png"
+    "image": "Sivir_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -58,7 +62,11 @@
       },
       "range": "1200",
       "maxRank": 5,
-      "image": "SivirQ.png"
+      "image": "SivirQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -71,7 +79,11 @@
       },
       "range": "20",
       "maxRank": 5,
-      "image": "SivirW.png"
+      "image": "SivirW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -81,7 +93,11 @@
       "cost": null,
       "range": "20",
       "maxRank": 5,
-      "image": "SivirE.png"
+      "image": "SivirE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -94,7 +110,11 @@
       },
       "range": "1000",
       "maxRank": 3,
-      "image": "SivirR.png"
+      "image": "SivirR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

@@ -46,7 +46,11 @@
   "passive": {
     "name": "화강암 방패",
     "description": "말파이트는 여러 겹의 돌로 감싸여 있어 자신의 최대 체력 10%만큼의 피해를 흡수할 수 있습니다. 말파이트가 몇 초 동안 공격 받지 않으면 보호막이 재생성됩니다.",
-    "image": "Malphite_GraniteShield.png"
+    "image": "Malphite_GraniteShield.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -60,7 +64,11 @@
       },
       "range": "625",
       "maxRank": 5,
-      "image": "SeismicShard.png"
+      "image": "SeismicShard.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -73,7 +81,11 @@
       },
       "range": "400",
       "maxRank": 5,
-      "image": "Obduracy.png"
+      "image": "Obduracy.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -86,7 +98,11 @@
       },
       "range": "400",
       "maxRank": 5,
-      "image": "Landslide.png"
+      "image": "Landslide.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -99,7 +115,11 @@
       },
       "range": "1000",
       "maxRank": 3,
-      "image": "UFSlash.png"
+      "image": "UFSlash.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

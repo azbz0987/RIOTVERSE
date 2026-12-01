@@ -46,7 +46,11 @@
   "passive": {
     "name": "굶주린 새떼",
     "description": "까마귀가 스웨인의 체력을 회복시키고 최대 체력을 영구적으로 증가시키는 '영혼 조각'을 모읍니다.",
-    "image": "Swain_P.png"
+    "image": "Swain_P.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -60,7 +64,11 @@
       },
       "range": "750",
       "maxRank": 5,
-      "image": "SwainQ.png"
+      "image": "SwainQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -73,7 +81,11 @@
       },
       "range": "5500/6000/6500/7000/7500",
       "maxRank": 5,
-      "image": "SwainW.png"
+      "image": "SwainW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -86,7 +98,11 @@
       },
       "range": "850",
       "maxRank": 5,
-      "image": "SwainE.png"
+      "image": "SwainE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -99,7 +115,11 @@
       },
       "range": "650",
       "maxRank": 3,
-      "image": "SwainR.png"
+      "image": "SwainR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

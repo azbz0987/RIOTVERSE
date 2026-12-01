@@ -45,7 +45,8 @@
   "passive": {
     "name": "출정",
     "description": "헤카림의 공격력이 추가 이동 속도의 일정 비율만큼 증가합니다.",
-    "image": "Hecarim_Passive.png"
+    "image": "Hecarim_Passive.png",
+    "video": []
   },
   "spells": [
     {
@@ -59,7 +60,11 @@
       },
       "range": "350",
       "maxRank": 5,
-      "image": "HecarimRapidSlash.png"
+      "image": "HecarimRapidSlash.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +77,11 @@
       },
       "range": "525",
       "maxRank": 5,
-      "image": "HecarimW.png"
+      "image": "HecarimW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +94,11 @@
       },
       "range": "300",
       "maxRank": 5,
-      "image": "HecarimRamp.png"
+      "image": "HecarimRamp.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +111,11 @@
       },
       "range": "전역",
       "maxRank": 3,
-      "image": "HecarimUlt.png"
+      "image": "HecarimUlt.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

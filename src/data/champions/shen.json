@@ -44,7 +44,11 @@
   "passive": {
     "name": "기 보호막",
     "description": "스킬을 사용하면 쉔이 보호막을 얻습니다. 다른 챔피언에게 스킬로 영향을 주면 이 효과의 재사용 대기시간이 감소합니다.",
-    "image": "Shen_Passive.png"
+    "image": "Shen_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -58,7 +62,11 @@
       },
       "range": "400",
       "maxRank": 5,
-      "image": "ShenQ.png"
+      "image": "ShenQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -71,7 +79,11 @@
       },
       "range": "400",
       "maxRank": 5,
-      "image": "ShenW.png"
+      "image": "ShenW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -84,7 +96,11 @@
       },
       "range": "600",
       "maxRank": 5,
-      "image": "ShenE.png"
+      "image": "ShenE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -94,7 +110,11 @@
       "cost": null,
       "range": "전역",
       "maxRank": 3,
-      "image": "ShenR.png"
+      "image": "ShenR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

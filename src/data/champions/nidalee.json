@@ -45,7 +45,11 @@
   "passive": {
     "name": "수풀 배회",
     "description": "수풀을 통과하면 니달리의 이동 속도가 2초간 10% 상승하며, 1400 범위 안의 눈에 보이는 적 챔피언 쪽으로 갈 때는 30%까지 올라갑니다.\n\n챔피언이나 몬스터에게 창 투척 또는 매복 덫을 맞히면 사냥이 발동되어 4초간 대상에 대한 절대 시야를 얻습니다. 이 동안 니달리는 이동 속도가 10% 상승하고 (사냥 당하는 대상을 향해 갈 때 30% 상승) 이들을 사냥할 때 숨통 끊기와 급습이 강화됩니다.",
-    "image": "Nidalee_Passive.png"
+    "image": "Nidalee_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "1500",
       "maxRank": 5,
-      "image": "JavelinToss.png"
+      "image": "JavelinToss.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "900",
       "maxRank": 5,
-      "image": "Bushwhack.png"
+      "image": "Bushwhack.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "900",
       "maxRank": 5,
-      "image": "PrimalSurge.png"
+      "image": "PrimalSurge.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -95,7 +111,11 @@
       "cost": null,
       "range": "20",
       "maxRank": 4,
-      "image": "AspectOfTheCougar.png"
+      "image": "AspectOfTheCougar.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

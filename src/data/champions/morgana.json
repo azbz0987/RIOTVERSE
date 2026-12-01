@@ -45,7 +45,10 @@
   "passive": {
     "name": "영혼 흡수",
     "description": "모르가나가 적의 영혼을 흡수하여 챔피언, 대형 미니언, 중형 및 대형 정글 몬스터에게 피해를 입힐 때 체력을 회복합니다.",
-    "image": "FallenAngel_Empathize.png"
+    "image": "FallenAngel_Empathize.png",
+    "video": [
+      "webm"
+    ]
   },
   "spells": [
     {
@@ -59,7 +62,11 @@
       },
       "range": "1250",
       "maxRank": 5,
-      "image": "MorganaQ.png"
+      "image": "MorganaQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +79,11 @@
       },
       "range": "900",
       "maxRank": 5,
-      "image": "MorganaW.png"
+      "image": "MorganaW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +96,11 @@
       },
       "range": "800",
       "maxRank": 5,
-      "image": "MorganaE.png"
+      "image": "MorganaE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +113,11 @@
       },
       "range": "625",
       "maxRank": 3,
-      "image": "MorganaR.png"
+      "image": "MorganaR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

@@ -44,7 +44,11 @@
   "passive": {
     "name": "공허 태세",
     "description": "일정 시간 동안 군중 제어기에 적중당하거나 피해를 입지 않으면 받는 피해량이 큰 폭으로 감소하고 군중 제어기에 면역이 됩니다. 이 효과는 피해를 입거나 군중 제어기에 적중당하면 잠시 후 사라집니다.",
-    "image": "Malzahar_Passive.png"
+    "image": "Malzahar_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -58,7 +62,11 @@
       },
       "range": "900",
       "maxRank": 5,
-      "image": "MalzaharQ.png"
+      "image": "MalzaharQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -71,7 +79,11 @@
       },
       "range": "150",
       "maxRank": 5,
-      "image": "MalzaharW.png"
+      "image": "MalzaharW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -84,7 +96,11 @@
       },
       "range": "650",
       "maxRank": 5,
-      "image": "MalzaharE.png"
+      "image": "MalzaharE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -97,7 +113,11 @@
       },
       "range": "700",
       "maxRank": 3,
-      "image": "MalzaharR.png"
+      "image": "MalzaharR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

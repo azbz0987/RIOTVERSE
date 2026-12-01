@@ -44,7 +44,11 @@
   "passive": {
     "name": "가위 난도질",
     "description": "그웬의 기본 공격이 대상의 체력에 비례해 추가 마법 피해를 입힙니다. 챔피언을 상대로 기본 공격 시 해당 피해의 일부만큼 체력을 회복합니다.",
-    "image": "Gwen_Passive.png"
+    "image": "Gwen_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -58,7 +62,11 @@
       },
       "range": "450",
       "maxRank": 5,
-      "image": "GwenQ.png"
+      "image": "GwenQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -71,7 +79,11 @@
       },
       "range": null,
       "maxRank": 5,
-      "image": "GwenW.png"
+      "image": "GwenW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -84,7 +96,11 @@
       },
       "range": "400",
       "maxRank": 5,
-      "image": "GwenE.png"
+      "image": "GwenE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -97,7 +113,11 @@
       },
       "range": "1200",
       "maxRank": 3,
-      "image": "GwenR.png"
+      "image": "GwenR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

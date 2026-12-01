@@ -46,7 +46,11 @@
   "passive": {
     "name": "영혼 방호술",
     "description": "오로라가 스킬 또는 공격으로 피해를 입힌 적의 영혼을 제령합니다. 제령된 영혼은 오로라 주위를 따라다니며 체력을 회복시킵니다.",
-    "image": "AuroraPassive.png"
+    "image": "AuroraPassive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -60,7 +64,11 @@
       },
       "range": "900",
       "maxRank": 5,
-      "image": "AuroraQ.png"
+      "image": "AuroraQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -73,7 +81,11 @@
       },
       "range": "700",
       "maxRank": 5,
-      "image": "AuroraW.png"
+      "image": "AuroraW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -86,7 +98,11 @@
       },
       "range": "825",
       "maxRank": 5,
-      "image": "AuroraE.png"
+      "image": "AuroraE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -99,7 +115,11 @@
       },
       "range": "250",
       "maxRank": 3,
-      "image": "AuroraR.png"
+      "image": "AuroraR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

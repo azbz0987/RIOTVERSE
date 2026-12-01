@@ -46,7 +46,11 @@
   "passive": {
     "name": "무대 장악",
     "description": "세라핀이 세 번째 기본 스킬을 사용할 때마다 두 번 사용됩니다. 추가로 아군 근처에서 스킬을 사용하면 다음 기본 공격이 추가 마법 피해를 입히고 사거리가 증가합니다.",
-    "image": "Seraphine_Passive.png"
+    "image": "Seraphine_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -60,7 +64,11 @@
       },
       "range": "900",
       "maxRank": 5,
-      "image": "SeraphineQ.png"
+      "image": "SeraphineQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -73,7 +81,11 @@
       },
       "range": "800",
       "maxRank": 5,
-      "image": "SeraphineW.png"
+      "image": "SeraphineW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -86,7 +98,11 @@
       },
       "range": "1300",
       "maxRank": 5,
-      "image": "SeraphineE.png"
+      "image": "SeraphineE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -99,7 +115,11 @@
       },
       "range": "전역",
       "maxRank": 3,
-      "image": "SeraphineR.png"
+      "image": "SeraphineR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

@@ -45,7 +45,11 @@
   "passive": {
     "name": "유격 전투",
     "description": "티모가 아무 행동도 하지 않고 잠시 서 있으면 무기한 투명 상태가 됩니다. 수풀 속에서는 이동 중에도 투명 상태에 돌입해 유지할 수 있습니다. 투명 상태에서 벗어나면 기습공격 효과를 얻어 몇 초간 공격 속도가 증가합니다.",
-    "image": "TeemoPassive.png"
+    "image": "TeemoPassive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "680",
       "maxRank": 5,
-      "image": "TeemoQ.png"
+      "image": "TeemoQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "20",
       "maxRank": 5,
-      "image": "TeemoW.png"
+      "image": "TeemoW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -82,7 +94,11 @@
       "cost": null,
       "range": "680",
       "maxRank": 5,
-      "image": "TeemoE.png"
+      "image": "TeemoE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -95,7 +111,11 @@
       },
       "range": "600/750/900",
       "maxRank": 3,
-      "image": "TeemoR.png"
+      "image": "TeemoR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

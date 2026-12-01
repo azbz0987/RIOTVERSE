@@ -45,7 +45,11 @@
   "passive": {
     "name": "거미 여왕",
     "description": "인간 형태: 엘리스의 스킬이 적에 적중하면 휴면 상태의 새끼 거미가 생깁니다.\n\n거미 형태: 기본 공격 시 추가 마법 피해를 입히고, 엘리스의 체력이 회복됩니다.",
-    "image": "ElisePassive.png"
+    "image": "ElisePassive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "615",
       "maxRank": 5,
-      "image": "EliseHumanQ.png"
+      "image": "EliseHumanQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "950",
       "maxRank": 5,
-      "image": "EliseHumanW.png"
+      "image": "EliseHumanW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "1075",
       "maxRank": 5,
-      "image": "EliseHumanE.png"
+      "image": "EliseHumanE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -95,7 +111,11 @@
       "cost": null,
       "range": "20",
       "maxRank": 4,
-      "image": "EliseR.png"
+      "image": "EliseR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

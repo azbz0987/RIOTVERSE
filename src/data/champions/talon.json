@@ -45,7 +45,11 @@
   "passive": {
     "name": "검의 최후",
     "description": "탈론이 챔피언이나 대형 몬스터에게 스킬을 사용하면 최대 3회까지 중첩되는 상처가 남습니다. 상처가 3회 중첩된 챔피언에게 기본 공격을 가하면 출혈을 일으켜 일정 시간 동안 큰 피해를 입힙니다.",
-    "image": "TalonP.png"
+    "image": "TalonP.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "575",
       "maxRank": 5,
-      "image": "TalonQ.png"
+      "image": "TalonQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "650",
       "maxRank": 5,
-      "image": "TalonW.png"
+      "image": "TalonW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -82,7 +94,11 @@
       "cost": null,
       "range": "725",
       "maxRank": 5,
-      "image": "TalonE.png"
+      "image": "TalonE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -95,7 +111,11 @@
       },
       "range": "550",
       "maxRank": 3,
-      "image": "TalonR.png"
+      "image": "TalonR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

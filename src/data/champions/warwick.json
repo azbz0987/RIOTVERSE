@@ -46,7 +46,11 @@
   "passive": {
     "name": "끝없는 허기",
     "description": "워윅이 기본 공격 시 추가 마법 피해를 입힙니다. 워윅의 체력이 50% 아래로 내려가면 추가 피해량만큼 체력을 회복합니다. 체력이 25% 아래로 내려가면 체력 회복량이 세 배로 증가합니다.",
-    "image": "WarwickP.png"
+    "image": "WarwickP.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -60,7 +64,11 @@
       },
       "range": "365",
       "maxRank": 5,
-      "image": "WarwickQ.png"
+      "image": "WarwickQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -73,7 +81,11 @@
       },
       "range": "4000",
       "maxRank": 5,
-      "image": "WarwickW.png"
+      "image": "WarwickW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -86,7 +98,11 @@
       },
       "range": "375",
       "maxRank": 5,
-      "image": "WarwickE.png"
+      "image": "WarwickE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -99,7 +115,11 @@
       },
       "range": "전역",
       "maxRank": 3,
-      "image": "WarwickR.png"
+      "image": "WarwickR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

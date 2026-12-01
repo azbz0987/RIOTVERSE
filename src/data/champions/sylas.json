@@ -46,7 +46,11 @@
   "passive": {
     "name": "페트리사이트 폭발",
     "description": "스킬 사용 후 사일러스가 페트리사이트 폭발을 1회 충전합니다. 다음 기본 공격 시 충전량을 하나 소모하여 사슬을 세차게 휘두르며 적중한 적들에게 추가 마법 피해를 입힙니다. 페트리사이트 폭발이 충전되어 있으면 사일러스의 공격 속도가 증가합니다.",
-    "image": "SylasP.png"
+    "image": "SylasP.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -60,7 +64,11 @@
       },
       "range": "775",
       "maxRank": 5,
-      "image": "SylasQ.png"
+      "image": "SylasQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -73,7 +81,10 @@
       },
       "range": "400",
       "maxRank": 5,
-      "image": "SylasW.png"
+      "image": "SylasW.png",
+      "video": [
+        "webm"
+      ]
     },
     {
       "slot": "E",
@@ -86,7 +97,11 @@
       },
       "range": "400",
       "maxRank": 5,
-      "image": "SylasE.png"
+      "image": "SylasE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -99,7 +114,11 @@
       },
       "range": "950",
       "maxRank": 3,
-      "image": "SylasR.png"
+      "image": "SylasR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

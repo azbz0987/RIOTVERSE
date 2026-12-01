@@ -45,7 +45,11 @@
   "passive": {
     "name": "용사냥개의 발걸음",
     "description": "스킬을 사용하는 동안 기본 공격 또는 이동 명령을 하면 암베사가 스킬을 사용한 후 짧은 거리를 돌진하며 다음 기본 공격의 사거리, 피해량, 공격 속도가 증가하고 기력을 돌려받습니다.",
-    "image": "Icon_Ambessa_Passive.png"
+    "image": "Icon_Ambessa_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "650",
       "maxRank": 5,
-      "image": "AmbessaQ.png"
+      "image": "AmbessaQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "325",
       "maxRank": 5,
-      "image": "AmbessaW.png"
+      "image": "AmbessaW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "325",
       "maxRank": 5,
-      "image": "AmbessaE.png"
+      "image": "AmbessaE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -95,7 +111,11 @@
       "cost": null,
       "range": "1250",
       "maxRank": 3,
-      "image": "AmbessaR.png"
+      "image": "AmbessaR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

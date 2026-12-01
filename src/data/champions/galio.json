@@ -46,7 +46,11 @@
   "passive": {
     "name": "석상의 강타",
     "description": "몇 초마다 갈리오의 다음 기본 공격이 일정 영역에 추가 마법 피해를 입힙니다.",
-    "image": "Galio_Passive.png"
+    "image": "Galio_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -60,7 +64,11 @@
       },
       "range": "825",
       "maxRank": 5,
-      "image": "GalioQ.png"
+      "image": "GalioQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -73,7 +81,11 @@
       },
       "range": "275",
       "maxRank": 5,
-      "image": "GalioW.png"
+      "image": "GalioW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -86,7 +98,11 @@
       },
       "range": "650",
       "maxRank": 5,
-      "image": "GalioE.png"
+      "image": "GalioE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -99,7 +115,11 @@
       },
       "range": "4000/4750/5500",
       "maxRank": 3,
-      "image": "GalioR.png"
+      "image": "GalioR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

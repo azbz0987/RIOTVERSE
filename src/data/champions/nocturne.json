@@ -45,7 +45,11 @@
   "passive": {
     "name": "그림자 칼날",
     "description": "몇 초마다 녹턴의 기본 공격이 주변 적에게 추가 물리 피해를 입히고 녹턴의 체력을 회복시킵니다.\n\n녹턴이 기본 공격 시 이 효과의 재사용 대기시간이 감소합니다.",
-    "image": "Nocturne_UmbraBlades.png"
+    "image": "Nocturne_UmbraBlades.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "1125",
       "maxRank": 5,
-      "image": "NocturneDuskbringer.png"
+      "image": "NocturneDuskbringer.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "20",
       "maxRank": 5,
-      "image": "NocturneShroudofDarkness.png"
+      "image": "NocturneShroudofDarkness.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "425",
       "maxRank": 5,
-      "image": "NocturneUnspeakableHorror.png"
+      "image": "NocturneUnspeakableHorror.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "2500/3250/4000",
       "maxRank": 3,
-      "image": "NocturneParanoia.png"
+      "image": "NocturneParanoia.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

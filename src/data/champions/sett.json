@@ -45,7 +45,11 @@
   "passive": {
     "name": "투기장의 투지",
     "description": "세트는 기본 공격 시 양 주먹을 번갈아 사용합니다. 오른쪽 주먹이 약간 더 강하고 빠릅니다. 또한 세트는 불굴의 의지로 잃은 체력에 비례해 추가로 체력을 회복합니다.",
-    "image": "Sett_P.png"
+    "image": "Sett_P.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -56,7 +60,11 @@
       "cost": null,
       "range": null,
       "maxRank": 5,
-      "image": "SettQ.png"
+      "image": "SettQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -66,7 +74,11 @@
       "cost": null,
       "range": "전역",
       "maxRank": 5,
-      "image": "SettW.png"
+      "image": "SettW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -76,7 +88,11 @@
       "cost": null,
       "range": "490",
       "maxRank": 5,
-      "image": "SettE.png"
+      "image": "SettE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -86,7 +102,11 @@
       "cost": null,
       "range": "400",
       "maxRank": 3,
-      "image": "SettR.png"
+      "image": "SettR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

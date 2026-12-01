@@ -46,7 +46,11 @@
   "passive": {
     "name": "Z 드라이브 공진",
     "description": "같은 대상에 대한 세 번째 기본 공격 및 스킬 공격마다 추가 마법 피해를 입힙니다. 대상이 챔피언일 경우, 에코의 이동 속도가 상승합니다.",
-    "image": "Ekko_P.png"
+    "image": "Ekko_P.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -60,7 +64,11 @@
       },
       "range": "1075",
       "maxRank": 5,
-      "image": "EkkoQ.png"
+      "image": "EkkoQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -73,7 +81,11 @@
       },
       "range": "1600",
       "maxRank": 5,
-      "image": "EkkoW.png"
+      "image": "EkkoW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -86,7 +98,11 @@
       },
       "range": "325",
       "maxRank": 5,
-      "image": "EkkoE.png"
+      "image": "EkkoE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -99,7 +115,11 @@
       },
       "range": "850",
       "maxRank": 3,
-      "image": "EkkoR.png"
+      "image": "EkkoR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

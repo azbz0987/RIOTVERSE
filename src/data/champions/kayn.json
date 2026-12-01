@@ -45,7 +45,11 @@
   "passive": {
     "name": "다르킨의 낫",
     "description": "케인은 다르킨 무기 라아스트를 휘두르는 한편 제압하려고 하고, 라아스트는 케인을 잠식하려 합니다. 다르킨이 승리하거나, 아니면 케인이 라아스트를 제압해 그림자 암살자가 될 수도 있습니다.\n\n다르킨: 챔피언에게 가한 스킬 피해에 비례해 체력을 회복합니다.\n\n그림자 암살자: 적 챔피언과 전투 시작 후 첫 몇 초 동안 추가 피해를 입힙니다.",
-    "image": "Kayn_Passive_Primary.png"
+    "image": "Kayn_Passive_Primary.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "350",
       "maxRank": 5,
-      "image": "KaynQ.png"
+      "image": "KaynQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "700",
       "maxRank": 5,
-      "image": "KaynW.png"
+      "image": "KaynW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "400",
       "maxRank": 5,
-      "image": "KaynE.png"
+      "image": "KaynE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "550",
       "maxRank": 3,
-      "image": "KaynR.png"
+      "image": "KaynR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

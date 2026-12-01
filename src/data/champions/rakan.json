@@ -44,7 +44,11 @@
   "passive": {
     "name": "요술 망토",
     "description": "라칸에게 주기적으로 보호막이 생성됩니다.",
-    "image": "Rakan_P.png"
+    "image": "Rakan_P.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -58,7 +62,11 @@
       },
       "range": "850",
       "maxRank": 5,
-      "image": "RakanQ.png"
+      "image": "RakanQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -71,7 +79,11 @@
       },
       "range": "600",
       "maxRank": 5,
-      "image": "RakanW.png"
+      "image": "RakanW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -84,7 +96,11 @@
       },
       "range": "650",
       "maxRank": 5,
-      "image": "RakanE.png"
+      "image": "RakanE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -97,7 +113,11 @@
       },
       "range": "150",
       "maxRank": 3,
-      "image": "RakanR.png"
+      "image": "RakanR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

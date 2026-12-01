@@ -44,7 +44,11 @@
   "passive": {
     "name": "연보랏빛 죽음 ",
     "description": "벨베스가 대형 미니언과 몬스터 및 챔피언 처치에 관여한 후 공격 속도 영구 중첩을 얻습니다. 또한 스킬을 사용한 후 일시적인 추가 공격 속도를 얻습니다.",
-    "image": "Belveth_Passive.png"
+    "image": "Belveth_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -55,7 +59,11 @@
       "cost": null,
       "range": "450",
       "maxRank": 5,
-      "image": "BelvethQ.png"
+      "image": "BelvethQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -65,7 +73,11 @@
       "cost": null,
       "range": "715",
       "maxRank": 5,
-      "image": "BelvethW.png"
+      "image": "BelvethW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -75,7 +87,11 @@
       "cost": null,
       "range": "500",
       "maxRank": 5,
-      "image": "BelvethE.png"
+      "image": "BelvethE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -85,7 +101,11 @@
       "cost": null,
       "range": "450",
       "maxRank": 3,
-      "image": "BelvethR.png"
+      "image": "BelvethR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

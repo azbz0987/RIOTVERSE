@@ -45,7 +45,11 @@
   "passive": {
     "name": "영혼의 길잡이",
     "description": "저주받은 무리: 요릭이 안개 망령 무리를 소환해 주변 적을 공격합니다.",
-    "image": "Yorick_P.png"
+    "image": "Yorick_P.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": null,
       "maxRank": 5,
-      "image": "YorickQ.png"
+      "image": "YorickQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "600",
       "maxRank": 5,
-      "image": "YorickW.png"
+      "image": "YorickW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "700",
       "maxRank": 5,
-      "image": "YorickE.png"
+      "image": "YorickE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "600",
       "maxRank": 3,
-      "image": "YorickR.png"
+      "image": "YorickR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

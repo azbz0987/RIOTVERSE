@@ -44,7 +44,11 @@
   "passive": {
     "name": "불의 심판",
     "description": "몇 초에 한 번씩 갱플랭크의 근접 공격이 적에게 불을 붙입니다.",
-    "image": "Gangplank_Passive.png"
+    "image": "Gangplank_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -58,7 +62,11 @@
       },
       "range": "625",
       "maxRank": 5,
-      "image": "GangplankQWrapper.png"
+      "image": "GangplankQWrapper.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -71,7 +79,11 @@
       },
       "range": "400",
       "maxRank": 5,
-      "image": "GangplankW.png"
+      "image": "GangplankW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -81,7 +93,11 @@
       "cost": null,
       "range": "1000",
       "maxRank": 5,
-      "image": "GangplankE.png"
+      "image": "GangplankE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -94,7 +110,11 @@
       },
       "range": "전역",
       "maxRank": 3,
-      "image": "GangplankR.png"
+      "image": "GangplankR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

@@ -44,7 +44,11 @@
   "passive": {
     "name": "전투 태세",
     "description": "칼리스타가 기본 공격이나 꿰뚫는 창의 준비 동작을 하는 동안 이동 명령을 하면, 칼리스타가 기본 공격과 함께 해당 위치로 도약합니다.",
-    "image": "Kalista_Passive.png"
+    "image": "Kalista_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -58,7 +62,11 @@
       },
       "range": "1150",
       "maxRank": 5,
-      "image": "KalistaMysticShot.png"
+      "image": "KalistaMysticShot.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -68,7 +76,11 @@
       "cost": null,
       "range": "5000",
       "maxRank": 5,
-      "image": "KalistaW.png"
+      "image": "KalistaW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -81,7 +93,11 @@
       },
       "range": "1000",
       "maxRank": 5,
-      "image": "KalistaExpungeWrapper.png"
+      "image": "KalistaExpungeWrapper.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -94,7 +110,11 @@
       },
       "range": "1000",
       "maxRank": 3,
-      "image": "KalistaRx.png"
+      "image": "KalistaRx.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

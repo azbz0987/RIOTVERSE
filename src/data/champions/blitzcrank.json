@@ -45,7 +45,11 @@
   "passive": {
     "name": "마나 보호막",
     "description": "체력이 낮아지면 블리츠크랭크가 마나에 비례하여 보호막을 얻습니다.",
-    "image": "Blitzcrank_ManaBarrier.png"
+    "image": "Blitzcrank_ManaBarrier.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "1079",
       "maxRank": 5,
-      "image": "RocketGrab.png"
+      "image": "RocketGrab.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "1",
       "maxRank": 5,
-      "image": "Overdrive.png"
+      "image": "Overdrive.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "300",
       "maxRank": 5,
-      "image": "PowerFist.png"
+      "image": "PowerFist.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "600",
       "maxRank": 3,
-      "image": "StaticField.png"
+      "image": "StaticField.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

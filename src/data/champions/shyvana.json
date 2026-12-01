@@ -45,7 +45,8 @@
   "passive": {
     "name": "미늘갑옷",
     "description": "적 챔피언, 대형 미니언, 대형 몬스터 처치 관여 시 쉬바나가 미늘갑옷 중첩을 얻어 방어력 및 마법 저항력이 증가합니다.",
-    "image": "Shyvana_Passive.png"
+    "image": "Shyvana_Passive.png",
+    "video": []
   },
   "spells": [
     {
@@ -56,7 +57,11 @@
       "cost": null,
       "range": "전역",
       "maxRank": 5,
-      "image": "ShyvanaQ.png"
+      "image": "ShyvanaQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -66,7 +71,11 @@
       "cost": null,
       "range": "350",
       "maxRank": 5,
-      "image": "ShyvanaW.png"
+      "image": "ShyvanaW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -76,7 +85,11 @@
       "cost": null,
       "range": "800",
       "maxRank": 5,
-      "image": "ShyvanaE.png"
+      "image": "ShyvanaE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -86,7 +99,11 @@
       "cost": null,
       "range": "1050",
       "maxRank": 3,
-      "image": "ShyvanaR.png"
+      "image": "ShyvanaR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

@@ -44,7 +44,11 @@
   "passive": {
     "name": "킨드레드의 표식",
     "description": "킨드레드는 사냥감에게 표식을 남길 수 있습니다. 사냥에 성공하면 영구적으로 킨드레드의 기본 스킬이 강화됩니다. 사냥에 4회 성공하면 킨드레드의 기본 공격 사거리가 증가합니다.",
-    "image": "Kindred_Passive.png"
+    "image": "Kindred_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -58,7 +62,11 @@
       },
       "range": "340",
       "maxRank": 5,
-      "image": "KindredQ.png"
+      "image": "KindredQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -71,7 +79,11 @@
       },
       "range": "560",
       "maxRank": 5,
-      "image": "KindredW.png"
+      "image": "KindredW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -81,7 +93,11 @@
       "cost": null,
       "range": "500",
       "maxRank": 5,
-      "image": "KindredEWrapper.png"
+      "image": "KindredEWrapper.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -94,7 +110,11 @@
       },
       "range": "500",
       "maxRank": 3,
-      "image": "KindredR.png"
+      "image": "KindredR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

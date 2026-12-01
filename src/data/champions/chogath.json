@@ -46,7 +46,11 @@
   "passive": {
     "name": "육식",
     "description": "초가스는 유닛을 죽이면 체력과 마나를 회복합니다. 회복량은 초가스의 레벨이 높아질수록 증가합니다.",
-    "image": "GreenTerror_TailSpike.png"
+    "image": "GreenTerror_TailSpike.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -60,7 +64,11 @@
       },
       "range": "950",
       "maxRank": 5,
-      "image": "Rupture.png"
+      "image": "Rupture.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -73,7 +81,11 @@
       },
       "range": "300",
       "maxRank": 5,
-      "image": "FeralScream.png"
+      "image": "FeralScream.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -86,7 +98,11 @@
       },
       "range": "40",
       "maxRank": 5,
-      "image": "VorpalSpikes.png"
+      "image": "VorpalSpikes.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -99,7 +115,11 @@
       },
       "range": "175",
       "maxRank": 3,
-      "image": "Feast.png"
+      "image": "Feast.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

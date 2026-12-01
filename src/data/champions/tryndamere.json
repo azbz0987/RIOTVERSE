@@ -45,7 +45,11 @@
   "passive": {
     "name": "격노",
     "description": "트린다미어가 일반 공격, 치명타 공격 그리고 마지막 일격을 날릴 때마다 분노를 획득합니다. 분노는 트린다미어의 치명타 확률을 높이며 피의 갈망을 사용하면 소모됩니다.",
-    "image": "Tryndamere_Passive.png"
+    "image": "Tryndamere_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -56,7 +60,11 @@
       "cost": null,
       "range": "400",
       "maxRank": 5,
-      "image": "TryndamereQ.png"
+      "image": "TryndamereQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -66,7 +74,11 @@
       "cost": null,
       "range": "850",
       "maxRank": 5,
-      "image": "TryndamereW.png"
+      "image": "TryndamereW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -76,7 +88,11 @@
       "cost": null,
       "range": "650",
       "maxRank": 5,
-      "image": "TryndamereE.png"
+      "image": "TryndamereE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -86,7 +102,11 @@
       "cost": null,
       "range": "400",
       "maxRank": 3,
-      "image": "UndyingRage.png"
+      "image": "UndyingRage.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

@@ -46,7 +46,11 @@
   "passive": {
     "name": "어둠 사냥꾼",
     "description": "베인이 악당을 무자비하게 사냥합니다. 근처 적 챔피언에게 접근할 때 이동 속도가 증가합니다.",
-    "image": "Vayne_NightHunter.png"
+    "image": "Vayne_NightHunter.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -60,7 +64,11 @@
       },
       "range": "300",
       "maxRank": 5,
-      "image": "VayneTumble.png"
+      "image": "VayneTumble.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -70,7 +78,11 @@
       "cost": null,
       "range": "750",
       "maxRank": 5,
-      "image": "VayneSilveredBolts.png"
+      "image": "VayneSilveredBolts.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -83,7 +95,11 @@
       },
       "range": "550",
       "maxRank": 5,
-      "image": "VayneCondemn.png"
+      "image": "VayneCondemn.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -96,7 +112,11 @@
       },
       "range": "1",
       "maxRank": 3,
-      "image": "VayneInquisition.png"
+      "image": "VayneInquisition.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

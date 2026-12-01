@@ -45,7 +45,11 @@
   "passive": {
     "name": "질풍격",
     "description": "리 신이 스킬을 사용하면 다음 두 번의 기본 공격 속도가 증가하며 기력을 회복합니다.",
-    "image": "LeeSinPassive.png"
+    "image": "LeeSinPassive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "1100",
       "maxRank": 5,
-      "image": "LeeSinQOne.png"
+      "image": "LeeSinQOne.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "700",
       "maxRank": 5,
-      "image": "LeeSinWOne.png"
+      "image": "LeeSinWOne.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "450",
       "maxRank": 5,
-      "image": "LeeSinEOne.png"
+      "image": "LeeSinEOne.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -95,7 +111,11 @@
       "cost": null,
       "range": "375",
       "maxRank": 3,
-      "image": "LeeSinR.png"
+      "image": "LeeSinR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

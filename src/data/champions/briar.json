@@ -45,7 +45,11 @@
   "passive": {
     "name": "진홍빛 저주",
     "description": "브라이어는 기본 공격과 스킬로 중첩 가능한 출혈 효과를 적용하며, 출혈 피해의 일정 비율만큼 체력을 회복합니다. 늘 허기진 브라이어는 잃은 체력에 비례해 체력 회복량이 증가하는 대신 기본 체력 재생이 없습니다.",
-    "image": "BriarP.png"
+    "image": "BriarP.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -56,7 +60,11 @@
       "cost": null,
       "range": "475",
       "maxRank": 5,
-      "image": "BriarQ.png"
+      "image": "BriarQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -66,7 +74,11 @@
       "cost": null,
       "range": "350",
       "maxRank": 5,
-      "image": "BriarW.png"
+      "image": "BriarW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -76,7 +88,11 @@
       "cost": null,
       "range": "400",
       "maxRank": 5,
-      "image": "BriarE.png"
+      "image": "BriarE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -86,7 +102,11 @@
       "cost": null,
       "range": "12000",
       "maxRank": 3,
-      "image": "BriarR.png"
+      "image": "BriarR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

@@ -45,7 +45,11 @@
   "passive": {
     "name": "짧은 도화선",
     "description": "주기적으로 직스의 다음 기본 공격이 추가 마법 피해를 입힙니다. 직스가 스킬을 사용할 때마다 재사용 대기시간이 감소합니다.",
-    "image": "ZiggsPassiveReady.png"
+    "image": "ZiggsPassiveReady.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "850",
       "maxRank": 5,
-      "image": "ZiggsQ.png"
+      "image": "ZiggsQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "1000",
       "maxRank": 5,
-      "image": "ZiggsW.png"
+      "image": "ZiggsW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "900",
       "maxRank": 5,
-      "image": "ZiggsE.png"
+      "image": "ZiggsE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "5000",
       "maxRank": 3,
-      "image": "ZiggsR.png"
+      "image": "ZiggsR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

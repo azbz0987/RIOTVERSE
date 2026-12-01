@@ -45,7 +45,11 @@
   "passive": {
     "name": "적응형 방어 체계",
     "description": "챔피언에게 기본 공격 시 잠시 동안 카밀 최대 체력의 일부에 해당하는 피해를 흡수하는 보호막이 생깁니다. 적 챔피언이 어떤 피해를 주는지에 따라 물리 혹은 마법 보호막 중 하나만 생성됩니다.",
-    "image": "Camille_Passive.png"
+    "image": "Camille_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "325",
       "maxRank": 5,
-      "image": "CamilleQ.png"
+      "image": "CamilleQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "610",
       "maxRank": 5,
-      "image": "CamilleW.png"
+      "image": "CamilleW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "800",
       "maxRank": 5,
-      "image": "CamilleE.png"
+      "image": "CamilleE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,10 @@
       },
       "range": "475",
       "maxRank": 3,
-      "image": "CamilleR.png"
+      "image": "CamilleR.png",
+      "video": [
+        "webm"
+      ]
     }
   ],
   "skins": [

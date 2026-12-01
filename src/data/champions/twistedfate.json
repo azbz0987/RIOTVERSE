@@ -45,7 +45,11 @@
   "passive": {
     "name": "사기 주사위",
     "description": "트위스티드 페이트는 유닛을 하나 처치할 때마다 '행운'의 주사위를 굴려 1에서 6까지의 골드를 추가로 얻습니다.",
-    "image": "Cardmaster_SealFate.png"
+    "image": "Cardmaster_SealFate.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "10000",
       "maxRank": 5,
-      "image": "WildCards.png"
+      "image": "WildCards.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "200",
       "maxRank": 5,
-      "image": "PickACard.png"
+      "image": "PickACard.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -82,7 +94,11 @@
       "cost": null,
       "range": null,
       "maxRank": 5,
-      "image": "CardmasterStack.png"
+      "image": "CardmasterStack.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -95,7 +111,11 @@
       },
       "range": "5500",
       "maxRank": 3,
-      "image": "Destiny.png"
+      "image": "Destiny.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

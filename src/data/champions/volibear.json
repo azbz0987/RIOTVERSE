@@ -46,7 +46,11 @@
   "passive": {
     "name": "무자비한 폭풍",
     "description": "볼리베어가 기본 공격을 하거나 스킬을 사용하면 공격 속도가 증가하며 최대 중첩 상태에서 공격 시 주변 적들에게 추가 마법 피해를 입힙니다.",
-    "image": "Volibear_Icon_P.png"
+    "image": "Volibear_Icon_P.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -60,7 +64,11 @@
       },
       "range": "300",
       "maxRank": 5,
-      "image": "VolibearQ.png"
+      "image": "VolibearQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -73,7 +81,11 @@
       },
       "range": "325",
       "maxRank": 5,
-      "image": "VolibearW.png"
+      "image": "VolibearW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -86,7 +98,11 @@
       },
       "range": "1200",
       "maxRank": 5,
-      "image": "VolibearE.png"
+      "image": "VolibearE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -99,7 +115,11 @@
       },
       "range": "550",
       "maxRank": 3,
-      "image": "VolibearR.png"
+      "image": "VolibearR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

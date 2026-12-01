@@ -45,7 +45,11 @@
   "passive": {
     "name": "꿈나무 지팡이",
     "description": "챔피언 또는 몬스터에게 스킬이 적중하면 지속시간 동안 최대 체력에 비례한 피해를 추가로 입힙니다.",
-    "image": "Lillia_Icon_Passive.png"
+    "image": "Lillia_Icon_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "450",
       "maxRank": 5,
-      "image": "LilliaQ.png"
+      "image": "LilliaQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "500",
       "maxRank": 5,
-      "image": "LilliaW.png"
+      "image": "LilliaW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "700",
       "maxRank": 5,
-      "image": "LilliaE.png"
+      "image": "LilliaE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "1600",
       "maxRank": 3,
-      "image": "LilliaR.png"
+      "image": "LilliaR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

@@ -57,6 +57,9 @@ export interface Champion {
 
 export type SpellSlot = 'Q' | 'W' | 'E' | 'R';
 
+/** Formats of Riot's official ability preview clip that exist; empty = no clip. */
+export type VideoFormat = 'webm' | 'mp4';
+
 export interface Spell {
   slot: SpellSlot;
   name: string;
@@ -69,6 +72,7 @@ export interface Spell {
   maxRank: number;
   /** File name under cdn/<version>/img/spell/. */
   image: string;
+  video: VideoFormat[];
 }
 
 export interface Skin {
@@ -106,7 +110,7 @@ export interface ChampionDetail extends Champion {
   /** Riot's 1–10 playstyle ratings. */
   info: { attack: number; defense: number; magic: number; difficulty: number };
   stats: ChampionStats;
-  passive: { name: string; description: string; image: string };
+  passive: { name: string; description: string; image: string; video: VideoFormat[] };
   spells: Spell[];
   skins: Skin[];
 }

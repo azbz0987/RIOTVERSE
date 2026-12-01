@@ -45,7 +45,11 @@
   "passive": {
     "name": "가차없는 맹공",
     "description": "잭스가 연속해서 기본 공격을 가하면 공격 속도가 상승합니다.",
-    "image": "Armsmaster_MasterOfArms.png"
+    "image": "Armsmaster_MasterOfArms.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "700",
       "maxRank": 5,
-      "image": "JaxQ.png"
+      "image": "JaxQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "300",
       "maxRank": 5,
-      "image": "JaxW.png"
+      "image": "JaxW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "300",
       "maxRank": 5,
-      "image": "JaxE.png"
+      "image": "JaxE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "260",
       "maxRank": 3,
-      "image": "JaxR.png"
+      "image": "JaxR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

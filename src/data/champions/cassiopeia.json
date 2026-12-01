@@ -44,7 +44,11 @@
   "passive": {
     "name": "독사의 품격",
     "description": "카시오페아의 모든 이동 속도 추가 효과가 증가합니다.",
-    "image": "Cassiopeia_Passive.png"
+    "image": "Cassiopeia_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -58,7 +62,11 @@
       },
       "range": "850",
       "maxRank": 5,
-      "image": "CassiopeiaQ.png"
+      "image": "CassiopeiaQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -71,7 +79,11 @@
       },
       "range": "700",
       "maxRank": 5,
-      "image": "CassiopeiaW.png"
+      "image": "CassiopeiaW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -84,7 +96,11 @@
       },
       "range": "700",
       "maxRank": 5,
-      "image": "CassiopeiaE.png"
+      "image": "CassiopeiaE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -97,7 +113,11 @@
       },
       "range": "825",
       "maxRank": 3,
-      "image": "CassiopeiaR.png"
+      "image": "CassiopeiaR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

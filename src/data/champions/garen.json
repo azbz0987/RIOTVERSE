@@ -45,7 +45,11 @@
   "passive": {
     "name": "인내심",
     "description": "가렌이 잠시 적의 기본 공격 및 스킬 공격에 맞지 않으면 1초마다 총 체력의 일정 비율씩 회복됩니다.",
-    "image": "Garen_Passive.png"
+    "image": "Garen_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -56,7 +60,11 @@
       "cost": null,
       "range": "300",
       "maxRank": 5,
-      "image": "GarenQ.png"
+      "image": "GarenQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -66,7 +74,11 @@
       "cost": null,
       "range": null,
       "maxRank": 5,
-      "image": "GarenW.png"
+      "image": "GarenW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -76,7 +88,11 @@
       "cost": null,
       "range": "325",
       "maxRank": 5,
-      "image": "GarenE.png"
+      "image": "GarenE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -86,7 +102,11 @@
       "cost": null,
       "range": "400",
       "maxRank": 3,
-      "image": "GarenR.png"
+      "image": "GarenR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

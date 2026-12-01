@@ -45,7 +45,11 @@
   "passive": {
     "name": "가시 정원",
     "description": "자이라 주변에 주기적으로 씨앗이 생성되며 생성 속도는 레벨에 따라 더 빨라집니다. 씨앗 근처에서 치명적인 가시나 휘감는 뿌리를 사용하면 식물이 자라나 자이라와 함께 싸웁니다.",
-    "image": "ZyraP.png"
+    "image": "ZyraP.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "800",
       "maxRank": 5,
-      "image": "ZyraQ.png"
+      "image": "ZyraQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -69,7 +77,11 @@
       "cost": null,
       "range": "850",
       "maxRank": 5,
-      "image": "ZyraW.png"
+      "image": "ZyraW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -82,7 +94,11 @@
       },
       "range": "1100",
       "maxRank": 5,
-      "image": "ZyraE.png"
+      "image": "ZyraE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -95,7 +111,11 @@
       },
       "range": "700",
       "maxRank": 3,
-      "image": "ZyraR.png"
+      "image": "ZyraR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

@@ -45,7 +45,11 @@
   "passive": {
     "name": "왕가의 특권",
     "description": "키아나의 첫 기본 공격이나 스킬은 적에게 적중하면 추가 피해를 입힙니다.",
-    "image": "Qiyana_Passive.png"
+    "image": "Qiyana_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "525",
       "maxRank": 5,
-      "image": "QiyanaQ.png"
+      "image": "QiyanaQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "1100",
       "maxRank": 5,
-      "image": "QiyanaW.png"
+      "image": "QiyanaW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "650",
       "maxRank": 5,
-      "image": "QiyanaE.png"
+      "image": "QiyanaE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "950",
       "maxRank": 3,
-      "image": "QiyanaR.png"
+      "image": "QiyanaR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

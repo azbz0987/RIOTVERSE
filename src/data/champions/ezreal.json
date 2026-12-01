@@ -45,7 +45,8 @@
   "passive": {
     "name": "끓어오르는 주문의 힘",
     "description": "이즈리얼이 스킬을 적중시킬 때마다 공격 속도가 증가합니다. (최대 5회 중첩)",
-    "image": "Ezreal_RisingSpellForce.png"
+    "image": "Ezreal_RisingSpellForce.png",
+    "video": []
   },
   "spells": [
     {
@@ -59,7 +60,11 @@
       },
       "range": "1150",
       "maxRank": 5,
-      "image": "EzrealQ.png"
+      "image": "EzrealQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +77,11 @@
       },
       "range": "1150",
       "maxRank": 5,
-      "image": "EzrealW.png"
+      "image": "EzrealW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +94,11 @@
       },
       "range": "475",
       "maxRank": 5,
-      "image": "EzrealE.png"
+      "image": "EzrealE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +111,11 @@
       },
       "range": "전역",
       "maxRank": 3,
-      "image": "EzrealR.png"
+      "image": "EzrealR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

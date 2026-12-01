@@ -44,7 +44,11 @@
   "passive": {
     "name": "파멸과 우울",
     "description": "벡스가 주기적으로 강화 상태가 되어 다음 기본 스킬로 적 챔피언을 공포에 빠뜨리고 돌진을 방해합니다. 주변 적이 돌진할 때마다 벡스가 적에게 표식을 남깁니다. 표식을 소모해 추가 피해를 입힐 수 있으며 강화 상태의 재사용 대기시간이 감소합니다.",
-    "image": "Icons_Vex_Passive.png"
+    "image": "Icons_Vex_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -58,7 +62,11 @@
       },
       "range": "1200",
       "maxRank": 5,
-      "image": "VexQ.png"
+      "image": "VexQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -71,7 +79,11 @@
       },
       "range": "475",
       "maxRank": 5,
-      "image": "VexW.png"
+      "image": "VexW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -84,7 +96,11 @@
       },
       "range": "800",
       "maxRank": 5,
-      "image": "VexE.png"
+      "image": "VexE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -97,7 +113,11 @@
       },
       "range": "2000/2500/3000",
       "maxRank": 3,
-      "image": "VexR.png"
+      "image": "VexR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

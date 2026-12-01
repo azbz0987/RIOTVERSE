@@ -45,7 +45,11 @@
   "passive": {
     "name": "늘어나는 무리",
     "description": "나피리가 자신이 공격하거나 스킬을 사용하는 대상을 함께 공격하는 무리를 소환합니다.",
-    "image": "Icons_Naafiri_P.png"
+    "image": "Icons_Naafiri_P.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "900",
       "maxRank": 5,
-      "image": "NaafiriQ.png"
+      "image": "NaafiriQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "400",
       "maxRank": 5,
-      "image": "NaafiriR.png"
+      "image": "NaafiriR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "450",
       "maxRank": 5,
-      "image": "NaafiriE.png"
+      "image": "NaafiriE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "900",
       "maxRank": 3,
-      "image": "NaafiriW.png"
+      "image": "NaafiriW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

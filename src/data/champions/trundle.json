@@ -46,7 +46,11 @@
   "passive": {
     "name": "헌납",
     "description": "트런들은 근처에서 적 유닛이 쓰러질 때마다 죽은 유닛의 최대 체력의 일정 비율만큼 체력이 회복됩니다.",
-    "image": "Trundle_Passive.png"
+    "image": "Trundle_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -60,7 +64,11 @@
       },
       "range": "300",
       "maxRank": 5,
-      "image": "TrundleTrollSmash.png"
+      "image": "TrundleTrollSmash.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -73,7 +81,11 @@
       },
       "range": "750",
       "maxRank": 5,
-      "image": "trundledesecrate.png"
+      "image": "trundledesecrate.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -86,7 +98,11 @@
       },
       "range": "1000",
       "maxRank": 5,
-      "image": "TrundleCircle.png"
+      "image": "TrundleCircle.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -99,7 +115,11 @@
       },
       "range": "650",
       "maxRank": 3,
-      "image": "TrundlePain.png"
+      "image": "TrundlePain.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

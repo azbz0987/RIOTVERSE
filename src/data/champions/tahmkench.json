@@ -46,7 +46,11 @@
   "passive": {
     "name": "절대 미각",
     "description": "탐 켄치가 어마어마한 체구를 이용해 기본 공격 시 총 체력에 기반해 추가 피해를 입힙니다. 적 챔피언에게 피해를 입히면 이들에게 절대 미각 중첩이 쌓입니다. 중첩이 3번 쌓이면 집어삼키기 스킬을 사용하여 적 챔피언을 집어삼킬 수 있습니다.",
-    "image": "TahmKenchP.png"
+    "image": "TahmKenchP.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -60,7 +64,11 @@
       },
       "range": "900",
       "maxRank": 5,
-      "image": "TahmKenchQ.png"
+      "image": "TahmKenchQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -73,7 +81,11 @@
       },
       "range": "1000/1050/1100/1150/1200",
       "maxRank": 5,
-      "image": "TahmKenchW.png"
+      "image": "TahmKenchW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -83,7 +95,11 @@
       "cost": null,
       "range": "2400",
       "maxRank": 5,
-      "image": "TahmKenchE.png"
+      "image": "TahmKenchE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -93,7 +109,11 @@
       "cost": null,
       "range": "전역",
       "maxRank": 3,
-      "image": "TahmKenchRWrapper.png"
+      "image": "TahmKenchRWrapper.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

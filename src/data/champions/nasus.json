@@ -45,7 +45,11 @@
   "passive": {
     "name": "영혼의 포식자",
     "description": "나서스는 적의 영혼을 흡수하여 추가 생명력 흡수 효과를 얻습니다.",
-    "image": "Nasus_Passive.png"
+    "image": "Nasus_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "255",
       "maxRank": 5,
-      "image": "NasusQ.png"
+      "image": "NasusQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "700",
       "maxRank": 5,
-      "image": "NasusW.png"
+      "image": "NasusW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "650",
       "maxRank": 5,
-      "image": "NasusE.png"
+      "image": "NasusE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "400",
       "maxRank": 3,
-      "image": "NasusR.png"
+      "image": "NasusR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

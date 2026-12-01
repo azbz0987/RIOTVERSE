@@ -45,7 +45,10 @@
   "passive": {
     "name": "비전 연마",
     "description": "라이즈의 스킬이 추가 마나에 따라 추가 피해를 입히고, 최대 마나가 주문력에 비례해 증가합니다.",
-    "image": "Ryze_P.png"
+    "image": "Ryze_P.png",
+    "video": [
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +62,11 @@
       },
       "range": "1000",
       "maxRank": 5,
-      "image": "RyzeQWrapper.png"
+      "image": "RyzeQWrapper.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +79,11 @@
       },
       "range": "615",
       "maxRank": 5,
-      "image": "RyzeW.png"
+      "image": "RyzeW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +96,11 @@
       },
       "range": "615",
       "maxRank": 5,
-      "image": "RyzeE.png"
+      "image": "RyzeE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +113,11 @@
       },
       "range": "3000",
       "maxRank": 3,
-      "image": "RyzeR.png"
+      "image": "RyzeR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

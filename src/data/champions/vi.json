@@ -45,7 +45,11 @@
   "passive": {
     "name": "폭발 보호막",
     "description": "바이는 시간이 흐르면 보호막이 1회 충전됩니다. 이 보호막은 적을 스킬로 적중시키면 활성화됩니다.",
-    "image": "ViPassive.png"
+    "image": "ViPassive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "250",
       "maxRank": 5,
-      "image": "ViQ.png"
+      "image": "ViQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -69,7 +77,11 @@
       "cost": null,
       "range": "750",
       "maxRank": 5,
-      "image": "ViW.png"
+      "image": "ViW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -82,7 +94,11 @@
       },
       "range": "400",
       "maxRank": 5,
-      "image": "ViE.png"
+      "image": "ViE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -95,7 +111,11 @@
       },
       "range": "800",
       "maxRank": 3,
-      "image": "ViR.png"
+      "image": "ViR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

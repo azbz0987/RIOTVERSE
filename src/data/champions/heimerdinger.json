@@ -46,7 +46,8 @@
   "passive": {
     "name": "마법공학 전문가",
     "description": "아군 포탑이나 하이머딩거가 설치한 포탑 주변에서 이동 속도가 증가합니다.",
-    "image": "Heimerdinger_Passive.png"
+    "image": "Heimerdinger_Passive.png",
+    "video": []
   },
   "spells": [
     {
@@ -57,7 +58,11 @@
       "cost": null,
       "range": "350",
       "maxRank": 5,
-      "image": "HeimerdingerQ.png"
+      "image": "HeimerdingerQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -70,7 +75,11 @@
       },
       "range": "1325",
       "maxRank": 5,
-      "image": "HeimerdingerW.png"
+      "image": "HeimerdingerW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -83,7 +92,11 @@
       },
       "range": "970",
       "maxRank": 5,
-      "image": "HeimerdingerE.png"
+      "image": "HeimerdingerE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -96,7 +109,11 @@
       },
       "range": "1",
       "maxRank": 3,
-      "image": "HeimerdingerR.png"
+      "image": "HeimerdingerR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

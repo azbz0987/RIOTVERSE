@@ -45,7 +45,11 @@
   "passive": {
     "name": "마법공학 탄약",
     "description": "코르키의 기본 공격 피해량의 일부가 추가 고정 피해로 전환됩니다.",
-    "image": "Corki_RapidReload.png"
+    "image": "Corki_RapidReload.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "825",
       "maxRank": 5,
-      "image": "PhosphorusBomb.png"
+      "image": "PhosphorusBomb.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "600",
       "maxRank": 5,
-      "image": "CarpetBomb.png"
+      "image": "CarpetBomb.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "600",
       "maxRank": 5,
-      "image": "GGun.png"
+      "image": "GGun.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "1225",
       "maxRank": 3,
-      "image": "MissileBarrage.png"
+      "image": "MissileBarrage.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

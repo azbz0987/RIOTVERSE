@@ -44,7 +44,11 @@
   "passive": {
     "name": "헤드샷",
     "description": "케이틀린은 덫 또는 투망에 걸린 대상을 공격할 때나 일정 횟수 이상의 기본 공격을 했을 때 헤드샷을 발사하여 치명타 확률에 비례한 추가 피해를 입힙니다. 덫에 걸리거나 투망에 맞은 대상에게는 케이틀린의 헤드샷 공격 사거리가 두 배가 됩니다.",
-    "image": "Caitlyn_Headshot.png"
+    "image": "Caitlyn_Headshot.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -58,7 +62,11 @@
       },
       "range": "1250",
       "maxRank": 5,
-      "image": "CaitlynQ.png"
+      "image": "CaitlynQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -71,7 +79,11 @@
       },
       "range": "800",
       "maxRank": 5,
-      "image": "CaitlynW.png"
+      "image": "CaitlynW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -84,7 +96,11 @@
       },
       "range": "750",
       "maxRank": 5,
-      "image": "CaitlynE.png"
+      "image": "CaitlynE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -97,7 +113,11 @@
       },
       "range": "3500",
       "maxRank": 3,
-      "image": "CaitlynR.png"
+      "image": "CaitlynR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

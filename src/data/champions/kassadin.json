@@ -45,7 +45,8 @@
   "passive": {
     "name": "공허석",
     "description": "카사딘이 받는 마법 피해가 감소하며, 유닛과의 충돌을 무시합니다.",
-    "image": "Kassadin_Passive.png"
+    "image": "Kassadin_Passive.png",
+    "video": []
   },
   "spells": [
     {
@@ -59,7 +60,11 @@
       },
       "range": "650",
       "maxRank": 5,
-      "image": "NullLance.png"
+      "image": "NullLance.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +77,11 @@
       },
       "range": "1",
       "maxRank": 5,
-      "image": "NetherBlade.png"
+      "image": "NetherBlade.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +94,11 @@
       },
       "range": "400",
       "maxRank": 5,
-      "image": "ForcePulse.png"
+      "image": "ForcePulse.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +111,11 @@
       },
       "range": "500",
       "maxRank": 3,
-      "image": "RiftWalk.png"
+      "image": "RiftWalk.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

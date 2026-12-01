@@ -46,7 +46,11 @@
   "passive": {
     "name": "진동의 가닥",
     "description": "스카너의 기본 공격, 부서진 대지, 지반 돌출, 꿰뚫기가 전율을 적용합니다. 전율 최대 중첩 시 지속시간 동안 적들이 최대 체력 비례 마법 피해를 입습니다.",
-    "image": "Skarner_Passive.png"
+    "image": "Skarner_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -60,7 +64,11 @@
       },
       "range": "400",
       "maxRank": 5,
-      "image": "SkarnerQ.png"
+      "image": "SkarnerQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -73,7 +81,11 @@
       },
       "range": "700",
       "maxRank": 5,
-      "image": "SkarnerW.png"
+      "image": "SkarnerW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -86,7 +98,11 @@
       },
       "range": "1700",
       "maxRank": 5,
-      "image": "SkarnerE.png"
+      "image": "SkarnerE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -99,7 +115,11 @@
       },
       "range": "625",
       "maxRank": 3,
-      "image": "SkarnerR.png"
+      "image": "SkarnerR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

@@ -46,7 +46,8 @@
   "passive": {
     "name": "정조준",
     "description": "레벨이 올라갈수록 공격 사거리도 올라갑니다.",
-    "image": "Tristana_Passive.png"
+    "image": "Tristana_Passive.png",
+    "video": []
   },
   "spells": [
     {
@@ -60,7 +61,11 @@
       },
       "range": "20",
       "maxRank": 5,
-      "image": "TristanaQ.png"
+      "image": "TristanaQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -73,7 +78,11 @@
       },
       "range": "900",
       "maxRank": 5,
-      "image": "TristanaW.png"
+      "image": "TristanaW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -86,7 +95,11 @@
       },
       "range": "550",
       "maxRank": 5,
-      "image": "TristanaE.png"
+      "image": "TristanaE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -99,7 +112,11 @@
       },
       "range": "550",
       "maxRank": 3,
-      "image": "TristanaR.png"
+      "image": "TristanaR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

@@ -46,7 +46,11 @@
   "passive": {
     "name": "마법 흡수",
     "description": "마오카이는 기본 지속 효과로 기본 공격 시 체력을 회복하고 추가 피해를 입힙니다. 적 스킬에 맞거나 직접 스킬을 사용하면 기본 지속 효과의 재사용 대기시간이 감소합니다.",
-    "image": "Maokai_Passive.png"
+    "image": "Maokai_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -60,7 +64,11 @@
       },
       "range": "600",
       "maxRank": 5,
-      "image": "MaokaiQ.png"
+      "image": "MaokaiQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -73,7 +81,11 @@
       },
       "range": "525",
       "maxRank": 5,
-      "image": "MaokaiW.png"
+      "image": "MaokaiW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -86,7 +98,11 @@
       },
       "range": "1100",
       "maxRank": 5,
-      "image": "MaokaiE.png"
+      "image": "MaokaiE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -99,7 +115,11 @@
       },
       "range": "3000",
       "maxRank": 3,
-      "image": "MaokaiR.png"
+      "image": "MaokaiR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

@@ -45,7 +45,8 @@
   "passive": {
     "name": "결심",
     "description": "세 번째 기본 공격 시마다 추가 피해를 입히고 자신의 체력을 회복합니다.",
-    "image": "XinZhaoReworkP.png"
+    "image": "XinZhaoReworkP.png",
+    "video": []
   },
   "spells": [
     {
@@ -59,7 +60,8 @@
       },
       "range": "375",
       "maxRank": 5,
-      "image": "XinZhaoQ.png"
+      "image": "XinZhaoQ.png",
+      "video": []
     },
     {
       "slot": "W",
@@ -72,7 +74,8 @@
       },
       "range": "1000",
       "maxRank": 5,
-      "image": "XinZhaoW.png"
+      "image": "XinZhaoW.png",
+      "video": []
     },
     {
       "slot": "E",
@@ -85,7 +88,8 @@
       },
       "range": "650",
       "maxRank": 5,
-      "image": "XinZhaoE.png"
+      "image": "XinZhaoE.png",
+      "video": []
     },
     {
       "slot": "R",
@@ -98,7 +102,8 @@
       },
       "range": "500",
       "maxRank": 3,
-      "image": "XinZhaoR.png"
+      "image": "XinZhaoR.png",
+      "video": []
     }
   ],
   "skins": [

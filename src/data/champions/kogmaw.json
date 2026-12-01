@@ -45,7 +45,11 @@
   "passive": {
     "name": "이케시아식 마무리",
     "description": "코그모가 죽으면 4초 후 폭발하여 주변 적에게 고정 피해를 입힙니다.",
-    "image": "KogMaw_IcathianSurprise.png"
+    "image": "KogMaw_IcathianSurprise.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "1175",
       "maxRank": 5,
-      "image": "KogMawQ.png"
+      "image": "KogMawQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "530",
       "maxRank": 5,
-      "image": "KogMawBioArcaneBarrage.png"
+      "image": "KogMawBioArcaneBarrage.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "1200",
       "maxRank": 5,
-      "image": "KogMawVoidOoze.png"
+      "image": "KogMawVoidOoze.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "1300/1550/1800",
       "maxRank": 3,
-      "image": "KogMawLivingArtillery.png"
+      "image": "KogMawLivingArtillery.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

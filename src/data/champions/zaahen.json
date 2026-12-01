@@ -44,7 +44,11 @@
   "passive": {
     "name": "전쟁 단련",
     "description": "적 챔피언에게 기본 공격 및 스킬 적중 시 결심 중첩이 쌓이며, 자헨이 중첩당 추가 공격력을 얻습니다. 결심이 가득 차면 자헨이 얻는 추가 공격력이 증가하고 부활할 수 있습니다.",
-    "image": "ZaahenP.png"
+    "image": "ZaahenP.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -58,7 +62,8 @@
       },
       "range": "전역",
       "maxRank": 5,
-      "image": "ZaahenQ.png"
+      "image": "ZaahenQ.png",
+      "video": []
     },
     {
       "slot": "W",
@@ -71,7 +76,11 @@
       },
       "range": "850",
       "maxRank": 5,
-      "image": "ZaahenW.png"
+      "image": "ZaahenW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -84,7 +93,11 @@
       },
       "range": "전역",
       "maxRank": 5,
-      "image": "ZaahenE.png"
+      "image": "ZaahenE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -97,7 +110,11 @@
       },
       "range": "600",
       "maxRank": 3,
-      "image": "ZaahenR.png"
+      "image": "ZaahenR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

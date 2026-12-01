@@ -45,7 +45,11 @@
   "passive": {
     "name": "독성 급류",
     "description": "신지드가 근처 챔피언을 회피하며 일시적으로 이동 속도가 증가합니다.",
-    "image": "Singed_Passive.png"
+    "image": "Singed_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -56,7 +60,11 @@
       "cost": null,
       "range": "20",
       "maxRank": 5,
-      "image": "PoisonTrail.png"
+      "image": "PoisonTrail.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -69,7 +77,11 @@
       },
       "range": "1000",
       "maxRank": 5,
-      "image": "MegaAdhesive.png"
+      "image": "MegaAdhesive.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -82,7 +94,11 @@
       },
       "range": "125",
       "maxRank": 5,
-      "image": "Fling.png"
+      "image": "Fling.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -95,7 +111,11 @@
       },
       "range": "20",
       "maxRank": 3,
-      "image": "InsanityPotion.png"
+      "image": "InsanityPotion.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

@@ -46,7 +46,11 @@
   "passive": {
     "name": "가고 싶은 데로 간다",
     "description": "문도 박사가 처음으로 적중하는 이동 불가 효과에 저항하며, 체력을 잃고 근처에 화학 물질이 든 통을 떨어뜨립니다. 통 위로 이동하면 통을 주워 체력을 회복하고 이 스킬의 재사용 대기시간을 줄입니다.\n\n또한 문도 박사의 체력 재생이 크게 증가합니다.",
-    "image": "DrMundo_P.png"
+    "image": "DrMundo_P.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -57,7 +61,11 @@
       "cost": null,
       "range": "975",
       "maxRank": 5,
-      "image": "DrMundoQ.png"
+      "image": "DrMundoQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -67,7 +75,11 @@
       "cost": null,
       "range": "325",
       "maxRank": 5,
-      "image": "DrMundoW.png"
+      "image": "DrMundoW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -77,7 +89,11 @@
       "cost": null,
       "range": null,
       "maxRank": 5,
-      "image": "DrMundoE.png"
+      "image": "DrMundoE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -87,7 +103,11 @@
       "cost": null,
       "range": "20",
       "maxRank": 3,
-      "image": "DrMundoR.png"
+      "image": "DrMundoR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

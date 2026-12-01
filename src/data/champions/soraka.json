@@ -45,7 +45,11 @@
   "passive": {
     "name": "구원",
     "description": "소라카는 체력이 낮은 아군 쪽으로 이동할 때 속도가 더 빨라집니다.",
-    "image": "Soraka_Passive.png"
+    "image": "Soraka_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "810",
       "maxRank": 5,
-      "image": "SorakaQ.png"
+      "image": "SorakaQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -69,7 +77,11 @@
       "cost": null,
       "range": "550",
       "maxRank": 5,
-      "image": "SorakaW.png"
+      "image": "SorakaW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -82,7 +94,11 @@
       },
       "range": "925",
       "maxRank": 5,
-      "image": "SorakaE.png"
+      "image": "SorakaE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -95,7 +111,11 @@
       },
       "range": "전역",
       "maxRank": 3,
-      "image": "SorakaR.png"
+      "image": "SorakaR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

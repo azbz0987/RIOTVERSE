@@ -44,7 +44,8 @@
   "passive": {
     "name": "가시박힌 껍질",
     "description": "람머스가 방어력 및 마법 저항력에 비례해 추가 공격력을 얻습니다.",
-    "image": "Armordillo_ScavengeArmor.png"
+    "image": "Armordillo_ScavengeArmor.png",
+    "video": []
   },
   "spells": [
     {
@@ -58,7 +59,11 @@
       },
       "range": "300",
       "maxRank": 5,
-      "image": "PowerBall.png"
+      "image": "PowerBall.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -71,7 +76,11 @@
       },
       "range": "300",
       "maxRank": 5,
-      "image": "DefensiveBallCurl.png"
+      "image": "DefensiveBallCurl.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -84,7 +93,11 @@
       },
       "range": "325",
       "maxRank": 5,
-      "image": "PuncturingTaunt.png"
+      "image": "PuncturingTaunt.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -97,7 +110,11 @@
       },
       "range": "전역",
       "maxRank": 3,
-      "image": "Tremors2.png"
+      "image": "Tremors2.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

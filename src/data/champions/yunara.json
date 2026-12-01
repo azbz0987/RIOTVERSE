@@ -44,7 +44,11 @@
   "passive": {
     "name": "최초의 땅의 맹세",
     "description": "유나라의 치명타가 추가 마법 피해를 입힙니다.",
-    "image": "Yunara_Passive.png"
+    "image": "Yunara_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -55,7 +59,11 @@
       "cost": null,
       "range": null,
       "maxRank": 5,
-      "image": "YunaraQ.png"
+      "image": "YunaraQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -65,7 +73,11 @@
       "cost": null,
       "range": "1150",
       "maxRank": 5,
-      "image": "YunaraW.png"
+      "image": "YunaraW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -75,7 +87,11 @@
       "cost": null,
       "range": null,
       "maxRank": 5,
-      "image": "YunaraE.png"
+      "image": "YunaraE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -88,7 +104,11 @@
       },
       "range": null,
       "maxRank": 3,
-      "image": "YunaraR.png"
+      "image": "YunaraR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

@@ -45,7 +45,11 @@
   "passive": {
     "name": "햇빛",
     "description": "공격 스킬은 대상에게 1.5초 동안 햇빛 효과를 부여합니다. 아군 챔피언이 햇빛에 걸린 적을 공격하면 햇빛 효과가 사라지며 추가 마법 피해를 줍니다.",
-    "image": "LeonaSunlight.png"
+    "image": "LeonaSunlight.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "100",
       "maxRank": 5,
-      "image": "LeonaShieldOfDaybreak.png"
+      "image": "LeonaShieldOfDaybreak.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "450",
       "maxRank": 5,
-      "image": "LeonaSolarBarrier.png"
+      "image": "LeonaSolarBarrier.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "875",
       "maxRank": 5,
-      "image": "LeonaZenithBlade.png"
+      "image": "LeonaZenithBlade.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "1200",
       "maxRank": 3,
-      "image": "LeonaSolarFlare.png"
+      "image": "LeonaSolarFlare.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

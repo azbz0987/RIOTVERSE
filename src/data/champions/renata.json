@@ -45,7 +45,11 @@
   "passive": {
     "name": "영향력",
     "description": "레나타의 기본 공격이 추가 피해를 입히고 표식을 남깁니다. 아군은 표식이 남은 적을 공격해 추가 피해를 입힐 수 있습니다.",
-    "image": "Renata_P.png"
+    "image": "Renata_P.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "900",
       "maxRank": 5,
-      "image": "RenataQ.png"
+      "image": "RenataQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "800",
       "maxRank": 5,
-      "image": "RenataW.png"
+      "image": "RenataW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "800",
       "maxRank": 5,
-      "image": "RenataE.png"
+      "image": "RenataE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "2000",
       "maxRank": 3,
-      "image": "RenataR.png"
+      "image": "RenataR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

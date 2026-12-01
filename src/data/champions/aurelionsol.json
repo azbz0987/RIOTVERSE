@@ -44,7 +44,11 @@
   "passive": {
     "name": "우주의 창조자",
     "description": "아우렐리온 솔이 스킬로 피해를 입히면 각 스킬을 영구히 강화하는 별가루를 획득합니다.",
-    "image": "AurelionSolP.png"
+    "image": "AurelionSolP.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -55,7 +59,11 @@
       "cost": null,
       "range": "750",
       "maxRank": 5,
-      "image": "AurelionSolQ.png"
+      "image": "AurelionSolQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -68,7 +76,11 @@
       },
       "range": "1500",
       "maxRank": 5,
-      "image": "AurelionSolW.png"
+      "image": "AurelionSolW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -81,7 +93,11 @@
       },
       "range": "750",
       "maxRank": 5,
-      "image": "AurelionSolE.png"
+      "image": "AurelionSolE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -94,7 +110,11 @@
       },
       "range": "1250",
       "maxRank": 3,
-      "image": "AurelionSolR.png"
+      "image": "AurelionSolR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

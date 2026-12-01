@@ -46,7 +46,11 @@
   "passive": {
     "name": "광전사의 분노",
     "description": "올라프가 잃은 체력에 비례해 공격 속도와 생명력 흡수를 얻습니다.",
-    "image": "Olaf_Passive.png"
+    "image": "Olaf_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -60,7 +64,11 @@
       },
       "range": "1000",
       "maxRank": 5,
-      "image": "OlafAxeThrowCast.png"
+      "image": "OlafAxeThrowCast.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -73,7 +81,11 @@
       },
       "range": "700",
       "maxRank": 5,
-      "image": "OlafFrenziedStrikes.png"
+      "image": "OlafFrenziedStrikes.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -83,7 +95,11 @@
       "cost": null,
       "range": "325",
       "maxRank": 5,
-      "image": "OlafRecklessStrike.png"
+      "image": "OlafRecklessStrike.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -96,7 +112,11 @@
       },
       "range": "400",
       "maxRank": 3,
-      "image": "OlafRagnarok.png"
+      "image": "OlafRagnarok.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

@@ -44,7 +44,11 @@
   "passive": {
     "name": "폭풍의 표식",
     "description": "케넨의 스킬에 3번 적중당한 적은 기절합니다.",
-    "image": "Kennen_Passive.png"
+    "image": "Kennen_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -58,7 +62,11 @@
       },
       "range": "950",
       "maxRank": 5,
-      "image": "KennenShurikenHurlMissile1.png"
+      "image": "KennenShurikenHurlMissile1.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -71,7 +79,11 @@
       },
       "range": "725",
       "maxRank": 5,
-      "image": "KennenBringTheLight.png"
+      "image": "KennenBringTheLight.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -84,7 +96,11 @@
       },
       "range": "170",
       "maxRank": 5,
-      "image": "KennenLightningRush.png"
+      "image": "KennenLightningRush.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -94,7 +110,11 @@
       "cost": null,
       "range": "550",
       "maxRank": 3,
-      "image": "KennenShurikenStorm.png"
+      "image": "KennenShurikenStorm.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

@@ -45,7 +45,11 @@
   "passive": {
     "name": "불굴의 본능",
     "description": "크산테의 스킬이 대상에게 표식을 남겨 다음번 기본 공격 시 추가 피해를 입힙니다.\n\n총공세 시 크산테가 모든 기본 공격과 스킬로 입히는 피해량이 증가합니다.",
-    "image": "Icons_KSante_P.png"
+    "image": "Icons_KSante_P.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -59,7 +63,11 @@
       },
       "range": "450",
       "maxRank": 5,
-      "image": "KSanteQ.png"
+      "image": "KSanteQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -72,7 +80,11 @@
       },
       "range": "600",
       "maxRank": 5,
-      "image": "KSanteW.png"
+      "image": "KSanteW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -85,7 +97,11 @@
       },
       "range": "525",
       "maxRank": 5,
-      "image": "KSanteE.png"
+      "image": "KSanteE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -98,7 +114,11 @@
       },
       "range": "250",
       "maxRank": 3,
-      "image": "KSanteR.png"
+      "image": "KSanteR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

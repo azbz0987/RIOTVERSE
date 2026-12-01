@@ -45,7 +45,11 @@
   "passive": {
     "name": "룬 검",
     "description": "리븐이 스킬을 사용하면 검이 충전됩니다. 기본 공격을 가하면 충전 횟수를 소모해 추가 피해를 입힙니다.",
-    "image": "RivenRunicBlades.png"
+    "image": "RivenRunicBlades.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -56,7 +60,11 @@
       "cost": null,
       "range": "275",
       "maxRank": 5,
-      "image": "RivenTriCleave.png"
+      "image": "RivenTriCleave.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -66,7 +74,11 @@
       "cost": null,
       "range": "260",
       "maxRank": 5,
-      "image": "RivenMartyr.png"
+      "image": "RivenMartyr.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -76,7 +88,11 @@
       "cost": null,
       "range": "250",
       "maxRank": 5,
-      "image": "RivenFeint.png"
+      "image": "RivenFeint.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -86,7 +102,11 @@
       "cost": null,
       "range": "200",
       "maxRank": 3,
-      "image": "RivenFengShuiEngine.png"
+      "image": "RivenFengShuiEngine.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

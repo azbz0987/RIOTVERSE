@@ -46,7 +46,11 @@
   "passive": {
     "name": "방화광",
     "description": "애니가 스킬을 4번 사용한 후 다음 공격 스킬에 맞은 적은 기절합니다.\n\n애니가 게임을 시작하고 방화광을 사용할 수 있는 상태로 재생성됩니다.",
-    "image": "Annie_Passive.png"
+    "image": "Annie_Passive.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -60,7 +64,11 @@
       },
       "range": "625",
       "maxRank": 5,
-      "image": "AnnieQ.png"
+      "image": "AnnieQ.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -73,7 +81,11 @@
       },
       "range": "600",
       "maxRank": 5,
-      "image": "AnnieW.png"
+      "image": "AnnieW.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -86,7 +98,11 @@
       },
       "range": "800",
       "maxRank": 5,
-      "image": "AnnieE.png"
+      "image": "AnnieE.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -99,7 +115,11 @@
       },
       "range": "600",
       "maxRank": 3,
-      "image": "AnnieR.png"
+      "image": "AnnieR.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [

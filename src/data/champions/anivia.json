@@ -44,7 +44,11 @@
   "passive": {
     "name": "환생",
     "description": "애니비아는 치명적인 피해를 입으면 알 형태로 돌아가 체력을 완전히 회복한 후 환생합니다.",
-    "image": "Anivia_P.png"
+    "image": "Anivia_P.png",
+    "video": [
+      "webm",
+      "mp4"
+    ]
   },
   "spells": [
     {
@@ -58,7 +62,11 @@
       },
       "range": "1075",
       "maxRank": 5,
-      "image": "FlashFrost.png"
+      "image": "FlashFrost.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "W",
@@ -71,7 +79,11 @@
       },
       "range": "1000",
       "maxRank": 5,
-      "image": "Crystallize.png"
+      "image": "Crystallize.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "E",
@@ -84,7 +96,11 @@
       },
       "range": "650",
       "maxRank": 5,
-      "image": "Frostbite.png"
+      "image": "Frostbite.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     },
     {
       "slot": "R",
@@ -94,7 +110,11 @@
       "cost": null,
       "range": "750",
       "maxRank": 3,
-      "image": "GlacialStorm.png"
+      "image": "GlacialStorm.png",
+      "video": [
+        "webm",
+        "mp4"
+      ]
     }
   ],
   "skins": [
