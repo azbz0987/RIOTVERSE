@@ -56,6 +56,24 @@
     @apply font-sans text-overline uppercase text-primary;
   }
 
+  /* Visible, grabbable horizontal scrollbar in brand colors (thumbnail strips). */
+  .scrollbar-gold {
+    scrollbar-width: thin;
+    scrollbar-color: rgb(var(--color-primary) / 0.55) rgb(var(--color-surface-overlay));
+  }
+  .scrollbar-gold::-webkit-scrollbar {
+    height: 8px;
+  }
+  .scrollbar-gold::-webkit-scrollbar-track {
+    @apply rounded-full bg-surface-overlay;
+  }
+  .scrollbar-gold::-webkit-scrollbar-thumb {
+    @apply rounded-full bg-primary/55;
+  }
+  .scrollbar-gold::-webkit-scrollbar-thumb:hover {
+    @apply bg-primary;
+  }
+
   .text-data {
     @apply font-data tabular-nums;
   }
