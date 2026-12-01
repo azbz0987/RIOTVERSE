@@ -212,7 +212,7 @@ export function SkinGallery({ champion, selected, onSelect }: SkinGalleryProps) 
           </div>
           <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-scrim-bottom" />
 
-          <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-4 md:p-7">
+          <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-4 pb-6 md:p-7 md:pb-9">
             <div aria-live={playing ? 'off' : 'polite'}>
               <p className="text-data text-caption text-primary">
                 {String(selected + 1).padStart(2, '0')} / {String(count).padStart(2, '0')}
@@ -234,10 +234,13 @@ export function SkinGallery({ champion, selected, onSelect }: SkinGalleryProps) 
 
           {/* Timer bar */}
           {count > 1 && (
-            <span aria-hidden className="absolute inset-x-0 bottom-0 h-[3px] bg-text/10">
+            <span aria-hidden className="absolute inset-x-0 bottom-0 h-1.5 bg-bg/70 md:h-2">
               <span
                 ref={barRef}
-                className={cn('block h-full origin-left bg-primary', !playing && 'opacity-60')}
+                className={cn(
+                  'block h-full origin-left bg-gradient-to-r from-primary-pressed via-primary to-primary-hover shadow-[0_0_12px_rgb(var(--color-primary)/0.7)] transition-opacity duration-base',
+                  !playing && 'opacity-50',
+                )}
                 style={{ transform: 'scaleX(0)' }}
               />
             </span>
