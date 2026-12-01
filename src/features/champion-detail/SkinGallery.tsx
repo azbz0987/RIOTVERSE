@@ -2,7 +2,6 @@ import { AnimatePresence, motion, type PanInfo } from 'framer-motion';
 import { ChevronLeft, ChevronRight, Pause, Play } from 'lucide-react';
 import { useEffect, useRef, useState, type FocusEvent, type ReactNode } from 'react';
 import { SectionTitle } from '@/components/ui/SectionTitle';
-import { EASE_CINEMATIC } from '@/components/motion/tokens';
 import { useDragScroll } from '@/hooks/useDragScroll';
 import { cn } from '@/lib/cn';
 import { loadingArt, splashArt } from '@/lib/ddragon';
@@ -15,10 +14,33 @@ const IDLE_AFTER_INTERACTION_MS = 6000;
 /** Horizontal swipe distance (px) on the stage that changes the slide. */
 const SWIPE_PX = 60;
 
+/** Gentle ease-in-out: starts and ends slowly, no snap. */
+const EASE_SOFT = [0.45, 0, 0.2, 1] as const;
+
+/**
+ * Soft slide: the new skin drifts in a short way (not a full width) while fading in
+ * ON TOP of the previous one, which stays opaque underneath and drifts slightly the
+ * other way. No dark dip between images, no fast whip across the screen.
+ */
 const slide = {
-  enter: (dir: number) => ({ x: dir > 0 ? '100%' : '-100%' }),
-  center: { x: '0%' },
-  exit: (dir: number) => ({ x: dir > 0 ? '-100%' : '100%' }),
+  enter: (dir: number) => ({ x: dir > 0 ? '10%' : '-10%', opacity: 0, scale: 1.03, zIndex: 1 }),
+  center: {
+    x: '0%',
+    opacity: 1,
+    scale: 1,
+    zIndex: 1,
+    transition: {
+      x: { duration: 1.2, ease: EASE_SOFT },
+      scale: { duration: 1.4, ease: EASE_SOFT },
+      opacity: { duration: 0.9, ease: 'easeOut' },
+    },
+  },
+  exit: (dir: number) => ({
+    x: dir > 0 ? '-6%' : '6%',
+    opacity: 1,
+    zIndex: 0,
+    transition: { x: { duration: 1.2, ease: EASE_SOFT }, opacity: { duration: 1.2 } },
+  }),
 };
 
 const prefersReducedMotion = () =>
@@ -171,7 +193,6 @@ export function SkinGallery({ champion, selected, onSelect }: SkinGalleryProps) 
               initial="enter"
               animate="center"
               exit="exit"
-              transition={{ duration: 0.75, ease: EASE_CINEMATIC }}
               className="pointer-events-none absolute inset-0 h-full w-full object-cover"
             />
           </AnimatePresence>
