@@ -9,6 +9,11 @@
       // It rewrites the path into a query string and redirects to index.html,
       // where a small script in index.html restores the original URL for React Router.
       // pathSegmentsToKeep = 1 keeps the "/RIOTVERSE" repository segment.
+      //
+      // "~v=<timestamp>" makes every redirect URL unique. GitHub Pages lets browsers cache
+      // index.html for 10 minutes, and this redirect is a normal navigation (not a reload),
+      // so without it a refresh on a deep link would reopen the cached, older build.
+      // index.html strips the marker again before the app starts.
       var pathSegmentsToKeep = 1;
       var l = window.location;
       l.replace(
@@ -28,6 +33,8 @@
             .join('/')
             .replace(/&/g, '~and~') +
           (l.search ? '&' + l.search.slice(1).replace(/&/g, '~and~') : '') +
+          '&~v=' +
+          Date.now() +
           l.hash,
       );
     </script>
